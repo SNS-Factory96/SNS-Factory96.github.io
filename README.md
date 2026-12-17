@@ -1,22 +1,24 @@
-# ☕ 시우 스튜디오 (Siu Studio)
+# ☕ 시우 스튜디오 (Siu Studio) — v4
 
-정시우님의 **1인 AI 카페 오피스** — 셋톡 팀(피클·뮤즈·제미나이)과 슬랙 팀(루나·솔라)이 카페에서 일하고, **무슨 일을 했는지는 작업 로그로** 한눈에 봅니다.
+정시우님의 **1인 AI 카페 오피스** — 셋톡 팀(피클·뮤즈·제미나이)과 슬랙 팀(루나·솔라)이 카페에서 일하고, **무슨 일을 했는지는 작업 로그로**, **계정을 주제별로 어떻게 굴리는지와 기대↔실제 수익**은 v4 대시보드로 봅니다.
 
 - 🌐 라이브: **https://sns-factory96.github.io/**
 - 🗂 저장소: `SNS-Factory96/SNS-Factory96.github.io` (GitHub Pages, `main` 브랜치 루트)
 - 🔌 실시간 DB: Firebase Realtime Database (Spark 무료 플랜)
 
-## 무엇을 보여주나요
+## 화면 구성 (v4)
 
-화면은 세 덩어리입니다.
+상단 내비 3개로 갈립니다: **☕ 카페 & 로그 · 🗂️ 계정·운영 · 💰 수익 비교**
 
 | 영역 | 내용 |
 | --- | --- |
 | ☕ 카페 오피스 씬 | 아이러브커피풍 아이소메트릭 카페에 팀별로 앉은 스탭 5명(셋톡 3 · 슬랙 2) + 카운터의 대표님. 실시간 상태·말풍선, 탭하면 상세 시트(지금 하는 일 + 최근 작업 로그) |
 | 👑 대표 지시하기 | `🎵 셋톡 방으로` / `💼 슬랙으로` 스위치 + 한 줄 입력 + `보내기`. 보내면 `/studio/commands`에 `status:"pending"`으로 쌓이고, 전달 대기 중인 지시는 입력창 아래 작은 칩으로 보입니다(처리되어 `status:"done"`이 되면 사라짐) |
 | 📋 작업 로그 | `/studio/logs`에 쌓인 작업 기록을 **🎵 셋톡 / 💼 슬랙 2탭**으로 나눠서. 탭마다 건수 배지가 붙고, 고른 탭의 기록만 **최신순**으로 보입니다. 누가(이름·팀) · 언제(시간) · 어떤 일을 했는지 한 줄씩. 비어 있으면 `아직 셋톡 작업 로그가 없어요 ☕` |
+| 🗂️ 계정·운영 (v4) | `/studio/accounts`의 트랙별 **계정 목록**(어떤 사이트를 무슨 아이디로 쓰는지) + **운영 방식**(매일 몇 시에 무엇을 자동으로 돌리는지) + **진행·대기**(발표·승인 대기 항목)를 접었다 펴는 카드로. 트랙 칩을 누르면 그 카드로 이동 |
+| 💰 수익 비교 (v4) | `/studio/revenue` 기반 **기대 수익 모델 vs 실제 수익**. 위에 KPI 4개(기대 월 목표·실제 확정·달성률·파이프라인)와 달성률 바, 아래에 트랙별 기대/실제 막대 + 수익 방법 목록 + **월 목표 직접 수정**, 그 아래 **실제 수익 내역 타임라인**과 **수익 직접 기록 폼**(트랙·항목명·유형·금액·메모 → `/studio/revenue/entries`) |
 
-팀 채팅방, 카페 평면도, 대표실, 콘텐츠·SNS, 이벤트·체험단, 수익·재무, 요약 숫자 카드는 **모두 삭제**했습니다. 남은 데이터는 `agents`(카페 캐릭터 상태), `logs`(작업 로그), `commands`(대표 지시 큐) 셋뿐입니다.
+팀 채팅방, 카페 평면도, 대표실, 콘텐츠·SNS, 이벤트·체험단, 수익·재무, 요약 숫자 카드는 v3에서 **모두 삭제**했습니다. v4는 카페 씬·지시창·작업 로그를 그대로 두고 **계정·운영**과 **수익 비교** 두 화면만 더했습니다. 데이터는 `agents`(카페 캐릭터 상태), `logs`(작업 로그), `commands`(대표 지시 큐), `accounts`(트랙·계정), `revenue`(기대 모델·실제 내역) 다섯 갈래입니다.
 
 ## 디자인
 
@@ -86,7 +88,46 @@
              { from, name, team:"settalk|slack", text, ts }
   commands/{pushKey}
              { target:"settalk|slack", text, ts, status:"pending|done" }
+  accounts   { v:4, updated, tracks:{ t1, t2, t3a, t3b } }        ← v4
+  revenue
+    models   { v:4, currency:"KRW", usdKrw, updated, note, tracks:{ t1, t2, t3a, t3b } }   ← v4
+    entries/{pushKey}
+             { track:"t1|t2|t3a|t3b", title, type:"cash|point|product", amount(원), memo, ts }
 ```
+
+### 트랙 (`/studio/accounts/tracks/{t1|t2|t3a|t3b}`)
+
+```json
+{
+  "id": "t1", "no": 1, "label": "Track 1",
+  "name": "개인 · 쇼핑 · 체험단", "short": "개인·쇼핑", "emoji": "🛍️",
+  "state": "live|wait|prep", "stateText": "매일 가동",
+  "owner": "isope654@naver.com", "team": "",
+  "summary": "한 줄 설명",
+  "accounts": { "naver": { "ic":"N", "label":"네이버 · 카카오", "handle":"isope654@naver.com", "role":"...", "status":"active|wait" } },
+  "routine": { "title":"매일 07:30 자동 출석 · 체험단 체크", "time":"매일 07:30", "auto":true, "steps":["..."] },
+  "pending": [ { "label":"파우더룸 슬로우허밍", "due":"12/23 발표", "kind":"체험단" } ],
+  "pipelines": [ { "label":"07:30 체험단 · 퀴즈 루틴", "state":"live|wait|prep" } ]
+}
+```
+
+### 기대 수익 모델 (`/studio/revenue/models/tracks/{트랙}`)
+
+```json
+{
+  "goal": 160000,
+  "basis": "체험단 협찬 3건 × 30,000 · 리뷰 원고료 1건 × 50,000 · 포인트 20,000",
+  "methods": [
+    { "label":"체험단 제품 협찬", "detail":"월 3건 × 30,000원", "monthly":90000, "type":"product" }
+  ]
+}
+```
+
+- `goal`은 **월 목표(원)** — 화면의 `월 목표` 칸에서 직접 고치면 이 값이 바뀝니다. 비우면 `methods`의 `monthly` 합계를 씁니다.
+- `methods`는 “어디서 어떻게 돈을 낼지” 목록입니다. 화면은 이 목록을 그대로 보여주고 합계를 기대치로 씁니다.
+- `revenue.entries`가 비어 있으면 화면에 `아직 기록된 실제 수익이 없어요`가 뜨고, 실제 합계는 0원입니다.
+
+> `accounts` · `revenue.models`의 시드 원본은 이 폴더의 `firebase-seed-v4.json`입니다. 스튜디오 HTML 안의 `<script id="seedData">` 블록과 같은 내용이라, DB가 끊겨도 화면이 예비 데이터로 그대로 보입니다.
 
 ### 필드 규칙
 
@@ -161,13 +202,43 @@ curl -X PUT "https://siu-studio-ef3ef-default-rtdb.asia-southeast1.firebasedatab
 - `target`이 `settalk`이면 셋톡 팀(피클·뮤즈·제미나이), `slack`이면 슬랙 팀(루나·솔라)이 처리합니다.
 - 처리한 뒤 `status`를 `done`으로 바꾸면 화면의 `전달 대기` 칩에서 빠집니다(기록은 남김).
 
-### 5. 전체 읽기
+### 5. (v4) 계정 · 운영 · 수익 읽기 · 쓰기
+
+```bash
+# 트랙·계정 전체 읽기
+curl "https://siu-studio-ef3ef-default-rtdb.asia-southeast1.firebasedatabase.app/studio/accounts.json"
+
+# 트랙 하나의 계정 추가 (없으면 생김) — 카톡 채널 새 계정 예시
+curl -X PATCH "https://siu-studio-ef3ef-default-rtdb.asia-southeast1.firebasedatabase.app/studio/accounts/tracks/t3a/accounts/kakao.json" \
+  -H "Content-Type: application/json" \
+  -d '{"ic":"K","label":"카카오톡 채널","handle":"@onebitebrief","role":"첫 소식 고정 발행","status":"active"}'
+
+# 기대 수익 모델에 트랙 하나 통째로 쓰기
+curl -X PUT "https://siu-studio-ef3ef-default-rtdb.asia-southeast1.firebasedatabase.app/studio/revenue/models/tracks/t1.json" \
+  -H "Content-Type: application/json" \
+  -d '{"goal":160000,"basis":"체험단 3건 · 원고료 1건 · 포인트","methods":[{"label":"체험단 제품 협찬","detail":"월 3건","monthly":90000,"type":"product"}]}'
+
+# 실제 수익 한 건 기록 (웹 화면의 ‘수익 직접 기록’과 같은 모양)
+curl -X POST "https://siu-studio-ef3ef-default-rtdb.asia-southeast1.firebasedatabase.app/studio/revenue/entries.json" \
+  -H "Content-Type: application/json" \
+  -d '{"track":"t1","title":"파우더룸 리뷰 원고료","type":"cash","amount":30000,"memo":"레뷰 입금","ts":1797548640000}'
+
+# 실제 수익 내역 읽기
+curl "https://siu-studio-ef3ef-default-rtdb.asia-southeast1.firebasedatabase.app/studio/revenue/entries.json"
+```
+
+- `track`은 `t1`(개인·쇼핑·체험단) · `t2`(국제무역사·영어) · `t3a`(한입 브리핑) · `t3b`(AI 업무 자동화) 하나입니다.
+- `type`은 `cash`(현금) · `point`(포인트) · `product`(제품환산) — 화면 배지가 이 값으로 바뀝니다.
+- `amount`는 **원 단위 숫자**입니다(달러 판매분은 환산해서 적기).
+- `goal`을 고치면 화면의 기대 합계와 달성률이 즉시 바뀝니다.
+
+### 6. 전체 읽기
 
 ```bash
 curl "https://siu-studio-ef3ef-default-rtdb.asia-southeast1.firebasedatabase.app/studio.json"
 ```
 
-### 6. JavaScript(Web SDK)에서 붙을 때
+### 7. JavaScript(Web SDK)에서 붙을 때
 
 ```js
 import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.5/firebase-app.js";

@@ -541,6 +541,233 @@
     .sheet { border-radius: 26px; border-bottom: 1px solid #e8f6f1; padding-bottom: 18px; margin: 0 16px; }
   }
 
+  /* ================= v4 · 화면 내비 ================= */
+  .nav3 {
+    position: sticky; top: 8px; z-index: 40;
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px;
+    margin-top: 13px; padding: 5px;
+    background: rgba(255, 255, 255, .93);
+    -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px);
+    border: 1px solid #d9f2eb; border-radius: 999px;
+    box-shadow: 0 8px 20px rgba(13, 148, 136, .13);
+  }
+  .nav3 button {
+    font-family: inherit; font-size: 11.5px; font-weight: 800; letter-spacing: -.4px;
+    color: #7fa39d; background: none; border: 0; border-radius: 999px;
+    padding: 9px 4px; cursor: pointer; white-space: nowrap;
+    transition: color .18s ease, background .18s ease, box-shadow .18s ease;
+  }
+  .nav3 button:hover { color: var(--ink-2); }
+  .nav3 button:focus-visible { outline: 2px solid var(--teal-500); outline-offset: 2px; }
+  .nav3 button[aria-selected="true"] {
+    color: #fff; background: linear-gradient(135deg, #2dd4bf, #0d9488);
+    box-shadow: 0 6px 14px rgba(13, 148, 136, .28);
+  }
+  .view { display: block; }
+
+  /* ================= v4 · 트랙(계정·운영) ================= */
+  .strip {
+    display: flex; gap: 6px; overflow-x: auto; padding: 0 14px 12px;
+    scrollbar-width: none; -ms-overflow-style: none;
+  }
+  .strip::-webkit-scrollbar { display: none; }
+  .strip button {
+    flex: 0 0 auto; display: inline-flex; align-items: center; gap: 5px;
+    font-family: inherit; font-size: 11px; font-weight: 800; letter-spacing: -.3px;
+    color: var(--ink-2); background: #fff; border: 1px solid #e3f5ef; border-radius: 999px;
+    padding: 6px 10px; cursor: pointer;
+  }
+  .strip button:hover { border-color: var(--teal-200); background: var(--teal-50); }
+  .strip button .n { font-size: 9.5px; color: var(--muted); font-weight: 700; }
+
+  .track-card { padding: 0; scroll-margin-top: 76px; }
+  .tk-lead { margin: 0 2px 11px; font-size: 11.5px; color: var(--ink-2); line-height: 1.55; }
+  .track-card > summary {
+    list-style: none; cursor: pointer; display: flex; align-items: center; gap: 10px;
+    padding: 13px 14px; border-radius: inherit;
+  }
+  .track-card > summary::-webkit-details-marker { display: none; }
+  .track-card > summary::marker { content: ""; }
+  .track-card > summary:focus-visible { outline: 2px solid var(--teal-500); outline-offset: -2px; }
+  .tk-emoji {
+    width: 36px; height: 36px; flex: 0 0 36px; border-radius: 12px; display: grid; place-items: center;
+    font-size: 18px; background: linear-gradient(140deg, #f4fffb, #e8f9f3); border: 1px solid #e0f4ee;
+  }
+  .tk-title { min-width: 0; flex: 1; }
+  .tk-title b { display: block; font-size: 13px; color: var(--teal-900); letter-spacing: -.35px; }
+  .tk-title small { display: block; font-size: 10.5px; color: var(--muted); margin-top: 1px; }
+  .tk-state {
+    flex: 0 0 auto; font-size: 9.5px; font-weight: 800; border-radius: 999px; padding: 3px 8px;
+    white-space: nowrap; border: 1px solid transparent;
+  }
+  .tk-state.live { color: #0b6b5f; background: #e8fdf6; border-color: #c9f2e6; }
+  .tk-state.wait { color: #9a6a0f; background: #fff8e9; border-color: #ffe7bc; }
+  .tk-state.prep { color: #6d5bd0; background: #f3f0ff; border-color: #e3dcff; }
+  .chev { flex: 0 0 auto; color: #a9c8c3; font-size: 11px; transition: transform .2s ease; }
+  .track-card:not([open]) .chev { transform: rotate(-90deg); }
+  .track-body { padding: 0 12px 14px; }
+  .tk-sec { margin-top: 12px; }
+  .tk-sec:first-child { margin-top: 2px; }
+  .tk-lab {
+    display: flex; align-items: center; gap: 6px; font-size: 10.5px; font-weight: 800;
+    color: var(--muted); letter-spacing: .1px; margin: 0 2px 6px;
+  }
+  .tk-lab .n { font-size: 9.5px; font-weight: 800; color: #8fb6af; background: #eefaf6; border-radius: 999px; padding: 0 6px; }
+  .acc-list { display: flex; flex-direction: column; gap: 6px; }
+  .acc-row {
+    display: flex; gap: 9px; align-items: flex-start; padding: 8px 10px;
+    border: 1px solid #eaf7f3; border-radius: 14px; background: #fff;
+  }
+  .acc-ic {
+    width: 28px; height: 28px; flex: 0 0 28px; border-radius: 9px; display: grid; place-items: center;
+    font-size: 10px; font-weight: 800; letter-spacing: -.3px; color: #0f766e;
+    background: #f1fdf9; border: 1px solid #dcf2ec;
+  }
+  .acc-body { min-width: 0; flex: 1; }
+  .acc-body b { font-size: 12px; color: var(--teal-900); letter-spacing: -.2px; }
+  .acc-ho {
+    display: block; margin-top: 1px; font-size: 10.5px; color: #5f8a83; word-break: break-all;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  .acc-role { display: block; margin-top: 2px; font-size: 10.5px; color: var(--muted); line-height: 1.45; }
+  .acc-tag {
+    flex: 0 0 auto; font-size: 9px; font-weight: 800; border-radius: 999px; padding: 2px 7px;
+    white-space: nowrap; border: 1px solid transparent;
+  }
+  .acc-tag.active { color: #0b6b5f; background: #e8fdf6; border-color: #c9f2e6; }
+  .acc-tag.wait { color: #9a6a0f; background: #fff8e9; border-color: #ffe7bc; }
+
+  .routine { background: linear-gradient(180deg, #f8fffd, #f1fdf9); border: 1px solid #e3f6f0; border-radius: 16px; padding: 10px 12px 11px; }
+  .routine .rt { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+  .routine .rt b { font-size: 12px; color: var(--teal-900); letter-spacing: -.2px; }
+  .routine .rt .tm { font-size: 9.5px; font-weight: 800; color: #0f766e; background: #fff; border: 1px solid #d9f2eb; border-radius: 999px; padding: 2px 7px; }
+  .routine .rt .au { font-size: 9px; font-weight: 800; border-radius: 999px; padding: 2px 6px; }
+  .routine .rt .au.on { color: #0b6b5f; background: #d9fbef; }
+  .routine .rt .au.off { color: #7c9a95; background: #eef8f5; }
+  .routine ol { margin: 8px 0 0; padding-left: 17px; }
+  .routine li { font-size: 11.5px; color: #2a514a; line-height: 1.55; margin-bottom: 3px; }
+
+  .pend { display: flex; flex-direction: column; gap: 6px; }
+  .pend .p {
+    display: flex; gap: 8px; align-items: flex-start; padding: 8px 10px;
+    border: 1px dashed #ffe0b0; border-radius: 13px; background: #fffdf6;
+  }
+  .pend .p .k { font-size: 9px; font-weight: 800; color: #9a6a0f; background: #fff2d6; border-radius: 999px; padding: 1px 6px; white-space: nowrap; }
+  .pend .p .t { flex: 1; min-width: 0; font-size: 11.5px; color: #5b4322; line-height: 1.45; }
+  .pend .p .d { flex: 0 0 auto; font-size: 10px; font-weight: 800; color: #a4813f; white-space: nowrap; }
+  .pend .empty { font-size: 11.5px; color: var(--muted); padding: 2px 2px; }
+
+  /* ================= v4 · 수익 비교 ================= */
+  .kpi-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; padding: 4px 12px 6px; }
+  .kpi { border-radius: 16px; padding: 11px 12px 12px; background: linear-gradient(160deg, #ffffff, #f4fffb); border: 1px solid #e6f6f1; }
+  .kpi .k { font-size: 9.5px; font-weight: 800; color: var(--muted); letter-spacing: -.1px; }
+  .kpi .v { font-size: 18px; font-weight: 800; color: var(--teal-900); letter-spacing: -.7px; margin-top: 3px; line-height: 1.25; }
+  .kpi .v small { font-size: 11px; font-weight: 700; color: var(--muted); letter-spacing: 0; }
+  .kpi .s { font-size: 10px; color: var(--muted); margin-top: 3px; line-height: 1.4; }
+  .kpi.act .v { color: #b06d0b; }
+
+  .ach { padding: 6px 14px 15px; }
+  .ach .top { display: flex; align-items: center; justify-content: space-between; gap: 8px; font-size: 10.5px; color: var(--ink-2); margin-bottom: 5px; }
+  .ach .top b { color: var(--teal-700); }
+  .ach .bar { height: 9px; border-radius: 999px; background: #e6f5f0; overflow: hidden; }
+  .ach .fill { height: 100%; border-radius: 999px; background: linear-gradient(90deg, #2dd4bf, #0d9488); transition: width .4s ease; min-width: 0; }
+  .ach .fill.zero { background: linear-gradient(90deg, #ffe6b0, #f2c46a); }
+  .note-line { padding: 0 15px 13px; font-size: 10.5px; color: var(--muted); line-height: 1.55; }
+
+  .cmp { padding: 0 12px 4px; }
+  .cmp-row { border: 1px solid #eaf7f3; border-radius: 16px; padding: 11px 12px 12px; margin-bottom: 9px; background: #fff; }
+  .cmp-head { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+  .cmp-head .e { font-size: 14px; }
+  .cmp-head b { font-size: 12.5px; color: var(--teal-900); letter-spacing: -.3px; }
+  .cmp-head .tk-state { margin-left: auto; }
+  .cmp-bars { margin-top: 9px; display: flex; flex-direction: column; gap: 5px; }
+  .cmp-bars .row { display: flex; align-items: center; gap: 7px; }
+  .cmp-bars .row .lb { flex: 0 0 30px; font-size: 9.5px; font-weight: 800; color: var(--muted); }
+  .cmp-bars .row .tr { flex: 1; display: block; height: 7px; border-radius: 999px; background: #f0f8f5; overflow: hidden; }
+  .cmp-bars .row .fl { display: block; height: 100%; border-radius: 999px; }
+  .cmp-bars .row .vb { flex: 0 0 auto; font-size: 10.5px; font-weight: 800; color: var(--ink-2); min-width: 72px; text-align: right; }
+  .cmp-bars .row.exp .fl { background: linear-gradient(90deg, #99f6e4, #14b8a6); }
+  .cmp-bars .row.act .fl { background: linear-gradient(90deg, #ffd68a, #e79a1c); }
+  .cmp-bars .row.act .vb { color: #b06d0b; }
+  .cmp-methods { margin: 9px 0 0; padding: 8px 10px; background: #f9fffc; border: 1px solid #eefaf6; border-radius: 12px; }
+  .cmp-methods .m { display: flex; justify-content: space-between; gap: 8px; font-size: 10.5px; color: #2a514a; padding: 2px 0; }
+  .cmp-methods .m span:first-child { min-width: 0; }
+  .cmp-methods .m span:first-child i { font-style: normal; color: var(--muted); }
+  .cmp-methods .m span:last-child { flex: 0 0 auto; font-weight: 800; color: #0f766e; }
+  .cmp-foot { display: flex; align-items: center; gap: 6px; margin-top: 8px; font-size: 10px; color: var(--muted); line-height: 1.4; flex-wrap: wrap; }
+  .goal-edit { display: flex; align-items: center; gap: 5px; margin-top: 9px; }
+  .goal-edit span { font-size: 9.5px; font-weight: 800; color: var(--muted); }
+  .goal-edit input {
+    flex: 1; min-width: 0; font-family: inherit; font-size: 11.5px; font-weight: 700; color: var(--ink);
+    background: #fff; border: 1.5px solid #ddf1eb; border-radius: 10px; padding: 6px 8px;
+  }
+  .goal-edit input:focus { outline: none; border-color: var(--teal-500); box-shadow: 0 0 0 3px rgba(45, 212, 191, .16); }
+  .goal-edit button {
+    flex: 0 0 auto; font-family: inherit; font-size: 10.5px; font-weight: 800; color: var(--teal-700);
+    background: #effcf8; border: 1px solid #d6f1ea; border-radius: 10px; padding: 6px 9px; cursor: pointer;
+  }
+  .goal-edit button:hover { background: var(--teal-50); }
+
+  .ent-list { padding: 2px 12px 8px; }
+  .ent {
+    display: flex; gap: 9px; align-items: flex-start; padding: 10px 11px; margin-bottom: 8px;
+    border: 1px solid #eaf7f3; border-left: 3px solid var(--teal-200); border-radius: 14px;
+    background: linear-gradient(180deg, #fff, #f9fffc); animation: fadeUp .3s ease;
+  }
+  .ent .eb { min-width: 0; flex: 1; }
+  .ent .e1 { display: flex; align-items: center; gap: 5px; flex-wrap: wrap; }
+  .ent .e1 b { font-size: 12px; color: var(--teal-900); letter-spacing: -.2px; }
+  .ent .e2 { font-size: 10px; color: var(--muted); margin-top: 3px; line-height: 1.4; }
+  .ent .ea { flex: 0 0 auto; text-align: right; }
+  .ent .ea b { display: block; font-size: 12.5px; font-weight: 800; color: #b06d0b; white-space: nowrap; }
+  .ent .ea button {
+    font-family: inherit; font-size: 9.5px; color: #b9cfca; background: none; border: 0;
+    padding: 3px 0 0; cursor: pointer;
+  }
+  .ent .ea button:hover { color: #d4697a; }
+  .ent .ea button.armed { color: #d4697a; font-weight: 800; }
+  .type-chip { font-size: 9px; font-weight: 800; border-radius: 999px; padding: 1px 6px; border: 1px solid transparent; }
+  .type-chip.cash { color: #0b6b5f; background: #e8fdf6; border-color: #c9f2e6; }
+  .type-chip.point { color: #6d5bd0; background: #f3f0ff; border-color: #e3dcff; }
+  .type-chip.product { color: #9a6a0f; background: #fff8e9; border-color: #ffe7bc; }
+
+  .form-body { padding: 2px 12px 14px; display: flex; flex-direction: column; gap: 7px; }
+  .form-body label.fr { font-size: 10px; font-weight: 800; color: var(--muted); margin: 2px 2px -3px; display: block; }
+  .form-body input, .form-body select {
+    font-family: inherit; font-size: 12.5px; color: var(--ink); background: #fff;
+    border: 1.5px solid #ddf1eb; border-radius: 12px; padding: 10px 11px; width: 100%;
+  }
+  .form-body input::placeholder { color: #a9c8c3; }
+  .form-body input:focus, .form-body select:focus { outline: none; border-color: var(--teal-500); box-shadow: 0 0 0 3px rgba(45, 212, 191, .16); }
+  .form-row2 { display: grid; grid-template-columns: 1fr 1fr; gap: 7px; }
+  .seg3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px; background: #eefaf6; border: 1px solid #dcf2ec; border-radius: 999px; padding: 3px; }
+  .seg3 button {
+    font-family: inherit; font-size: 11px; font-weight: 800; letter-spacing: -.3px; color: #7fa39d;
+    background: none; border: 0; border-radius: 999px; padding: 7px 2px; cursor: pointer;
+  }
+  .seg3 button[aria-pressed="true"] { background: #fff; color: #0f766e; box-shadow: 0 3px 9px rgba(13, 148, 136, .14); }
+  .form-save {
+    font-family: inherit; font-size: 13px; font-weight: 800; color: #fff; border: 0; border-radius: 13px;
+    padding: 12px; cursor: pointer; background: linear-gradient(135deg, #2dd4bf, #0d9488);
+    box-shadow: 0 6px 14px rgba(13, 148, 136, .24); margin-top: 3px;
+  }
+  .form-save[disabled] { opacity: .6; cursor: default; }
+
+  @media (min-width: 640px) {
+    .kpi-grid { grid-template-columns: repeat(4, 1fr); }
+    .kpi .v { font-size: 19px; }
+  }
+  @media (max-width: 430px) {
+    .nav3 button { font-size: 10.5px; padding: 9px 2px; letter-spacing: -.6px; }
+    .kpi .v { font-size: 16.5px; }
+    .kpi { padding: 10px 10px 11px; }
+    .acc-ho { font-size: 10px; }
+    .cmp-head b { font-size: 12px; }
+    .cmp-bars .row .vb { min-width: 64px; font-size: 10px; }
+    .track-card > summary { padding: 12px 12px; }
+    .tk-title b { font-size: 12.5px; }
+  }
+
   @media (max-width: 430px) {
     h1 { font-size: 20px; }
     .sub { font-size: 11.5px; }
@@ -581,7 +808,7 @@
       <div>
         <div class="kicker">SIU STUDIO · CAFÉ OFFICE</div>
         <h1>☕ 시우 스튜디오</h1>
-        <p class="sub">카페처럼 포근한 1인 AI 오피스 · 셋톡 팀과 슬랙 팀이 함께 일해요</p>
+        <p class="sub">카페처럼 포근한 1인 AI 오피스 · 4개 트랙의 계정·운영과 기대↔실제 수익을 한 화면에</p>
       </div>
     </div>
     <div class="hero-badge">
@@ -599,6 +826,14 @@
 
   <div class="banner" id="banner"></div>
 
+  <!-- v4 · 화면 내비 (카페 & 로그 / 계정·운영 / 수익 비교) -->
+  <nav class="nav3" id="nav3" role="tablist" aria-label="스튜디오 화면 선택">
+    <button type="button" role="tab" data-view="cafe" aria-selected="true">☕ 카페 &amp; 로그</button>
+    <button type="button" role="tab" data-view="accounts" aria-selected="false">🗂️ 계정·운영</button>
+    <button type="button" role="tab" data-view="revenue" aria-selected="false">💰 수익 비교</button>
+  </nav>
+
+  <section class="view" id="view-cafe">
   <!-- ☕ 카페 오피스 씬 -->
   <section class="card cafe-card" aria-label="시우 스튜디오 카페 오피스">
     <div class="cafe-head">
@@ -672,8 +907,83 @@
     </div>
   </section>
 
+  </section><!-- /view-cafe -->
+
+  <!-- 🗂️ 계정 · 운영 구조 (v4) -->
+  <section class="view" id="view-accounts" hidden>
+    <section class="card" aria-label="주제별 계정과 운영 구조">
+      <div class="card-head">
+        <h2>🗂️ <b>주제별 계정 · 운영 구조</b></h2>
+        <div class="head-actions"><span class="pill-ghost" id="accSummary">불러오는 중</span></div>
+      </div>
+      <p class="log-sub">계정은 주제별로 갈라 두고, 각 트랙을 어떻게 돌리는지 봅니다</p>
+      <div class="strip" id="accStrip"></div>
+    </section>
+    <div id="accTracks"></div>
+    <p class="note-line" style="padding-top:12px">
+      계정 정보는 Firebase <b>/studio/accounts</b>에 있어요. 새 계정이 생기면 AI 팀이 REST API로 바로 추가할 수 있고, 이 화면이 곧바로 따라옵니다.
+    </p>
+  </section>
+
+  <!-- 💰 기대 수익 vs 실제 수익 (v4) -->
+  <section class="view" id="view-revenue" hidden>
+    <section class="card" aria-label="수익 요약">
+      <div class="card-head">
+        <h2>💰 <b>기대 수익 vs 실제 수익</b></h2>
+        <div class="head-actions"><span class="pill-ghost" id="revAsOf">—</span></div>
+      </div>
+      <div class="kpi-grid" id="revKpi"></div>
+      <div class="ach">
+        <div class="top"><span>이번 달 달성률</span><b id="revAchTxt">0%</b></div>
+        <div class="bar"><div class="fill zero" id="revAchBar" style="width:0%"></div></div>
+      </div>
+      <p class="note-line" id="revNote"></p>
+    </section>
+
+    <section class="card" aria-label="트랙별 기대와 실제">
+      <div class="card-head"><h2>📊 <b>트랙별 기대 방법 vs 실제 수익</b></h2></div>
+      <p class="log-sub">어디서 얼마를 낼 계획인지, 실제로는 얼마가 들어왔는지</p>
+      <div class="cmp" id="revCompare"></div>
+    </section>
+
+    <section class="card" aria-label="실제 수익 내역">
+      <div class="card-head">
+        <h2>🧾 <b>실제 수익 내역</b></h2>
+        <div class="head-actions"><span class="pill-ghost" id="revCount">0건</span></div>
+      </div>
+      <div class="ent-list" id="revEntries"></div>
+    </section>
+
+    <section class="card" aria-label="수익 직접 기록">
+      <div class="card-head"><h2>➕ <b>수익 직접 기록</b></h2></div>
+      <p class="log-sub">들어온 수익을 직접 적으면 위 숫자와 달성률이 바로 바뀝니다</p>
+      <form class="form-body" id="revForm" autocomplete="off">
+        <label class="fr" for="rfTrack">트랙</label>
+        <select id="rfTrack"></select>
+        <label class="fr" for="rfTitle">항목명</label>
+        <input id="rfTitle" type="text" maxlength="80" placeholder="예) 파우더룸 슬로우허밍 리뷰 원고료" />
+        <label class="fr">유형</label>
+        <div class="seg3" id="rfType" role="group" aria-label="수익 유형">
+          <button type="button" data-type="cash" aria-pressed="true">💵 현금</button>
+          <button type="button" data-type="point" aria-pressed="false">🎁 포인트</button>
+          <button type="button" data-type="product" aria-pressed="false">📦 제품환산</button>
+        </div>
+        <label class="fr" for="rfAmount">금액 (원)</label>
+        <input id="rfAmount" type="number" inputmode="numeric" min="0" step="100" placeholder="예) 30000" />
+        <label class="fr" for="rfMemo">메모 (선택)</label>
+        <input id="rfMemo" type="text" maxlength="120" placeholder="예) 12/23 입금 · 레뷰" />
+        <button class="form-save" id="rfSave" type="submit">기록 저장</button>
+      </form>
+      <div class="cmd-note" id="revMsg" role="status" aria-live="polite" style="margin:0 12px 14px"></div>
+    </section>
+
+    <p class="note-line" style="padding-top:12px">
+      저장 위치: 기대 모델 <b>/studio/revenue/models</b> · 실제 내역 <b>/studio/revenue/entries</b>. AI 팀도 같은 곳을 읽고 써서 숫자가 같이 움직입니다.
+    </p>
+  </section>
+
   <footer>
-    시우 스튜디오 · 카페 오피스 ☕<br />
+    시우 스튜디오 v4 · 카페 오피스 ☕<br />
     정시우님의 1인 AI 오피스 · <span id="footUpdate">실시간 동기화 준비 중</span>
   </footer>
 </div>
@@ -705,6 +1015,208 @@
 </div>
 
 <div class="toast" id="toast"></div>
+
+<!-- v4 시드 데이터 — Firebase /studio/accounts · /studio/revenue 의 기본값이자 오프라인 예비 데이터 -->
+<script id="seedData" type="application/json">
+{
+  "v": 4,
+  "updated": 1797548640000,
+  "accounts": {
+    "v": 4,
+    "updated": 1797548640000,
+    "tracks": {
+      "t1": {
+        "id": "t1",
+        "no": 1,
+        "label": "Track 1",
+        "name": "개인 · 쇼핑 · 체험단",
+        "short": "개인·쇼핑",
+        "emoji": "🛍️",
+        "state": "live",
+        "stateText": "매일 가동",
+        "owner": "isope654@naver.com",
+        "team": "",
+        "summary": "생활비를 아끼고 현물·포인트 수익을 만드는 트랙. 매일 아침 체크리스트를 돌려 무료·고효율 체험단과 퀴즈를 신청합니다.",
+        "accounts": {
+          "naver": { "ic": "N", "label": "네이버 · 카카오", "handle": "isope654@naver.com", "role": "기본 계정 · 카카오톡 '정시우' · 카카오비즈니스", "status": "active" },
+          "reviewnote": { "ic": "R", "label": "레뷰", "handle": "견광", "role": "체험단 신청 · 리뷰 발행", "status": "active" },
+          "coupang": { "ic": "C", "label": "쿠팡", "handle": "isope654@naver.com", "role": "쇼핑 · 파트너스 검토 전", "status": "active" },
+          "oliveyoung": { "ic": "O", "label": "올리브영", "handle": "realstory06", "role": "CJ ONE · 뷰티 체험단", "status": "active" },
+          "musinsa": { "ic": "M", "label": "무신사", "handle": "카카오 하렌_6", "role": "패션 체험단", "status": "active" },
+          "taobao": { "ic": "T", "label": "타오바오", "handle": "tb1321455414", "role": "구매대행 소싱 · 휴대폰 SMS 로그인", "status": "active" }
+        },
+        "routine": {
+          "title": "매일 07:30 자동 출석 · 체험단 체크",
+          "time": "매일 07:30",
+          "auto": true,
+          "steps": [
+            "출석 체크 · 포인트 적립 (네이버 · 쿠팡 · 올리브영)",
+            "레뷰 · 무신사 신규 체험단 확인 → 무료 · 고효율만 신청",
+            "공공기관 퀴즈 · 이벤트 응모 (방송통계포털 · 국민연금 등)",
+            "당첨 · 마감 결과를 수익 대시보드에 반영"
+          ]
+        },
+        "pending": [
+          { "label": "파우더룸 슬로우허밍", "due": "12/23 발표", "kind": "체험단" },
+          { "label": "러쉬", "due": "12/28 발표", "kind": "체험단" },
+          { "label": "방송통계포털 퀴즈", "due": "12/23 발표", "kind": "퀴즈" },
+          { "label": "국민연금 웹진 퀴즈 ①", "due": "12/31 발표", "kind": "퀴즈" },
+          { "label": "국민연금 웹진 퀴즈 ②", "due": "12/31 발표", "kind": "퀴즈" }
+        ],
+        "pipelines": [ { "label": "07:30 체험단 · 퀴즈 루틴", "state": "live" } ]
+      },
+      "t2": {
+        "id": "t2",
+        "no": 2,
+        "label": "Track 2",
+        "name": "국제무역사 · 영어",
+        "short": "국제무역사",
+        "emoji": "📚",
+        "state": "live",
+        "stateText": "매일 20:00 발행",
+        "owner": "un.realty.96@gmail.com",
+        "team": "",
+        "summary": "국제무역사 공부 기록을 블로그에 쌓고, 매일 저녁 20:00에 같은 글을 스레드로 바꿔 발행합니다. 유입이 쌓이면 애드센스 · 요약 PDF로 연결됩니다.",
+        "accounts": {
+          "google": { "ic": "G", "label": "구글", "handle": "un.realty.96@gmail.com", "role": "블로거 · 스레드 운영 계정", "status": "active" },
+          "blogger": { "ic": "B", "label": "블로거", "handle": "be-reality66.blogspot.com", "role": "국제무역사 글 10편 · 애드센스 준비", "status": "active" },
+          "threads": { "ic": "TH", "label": "스레드", "handle": "@berealty.96", "role": "블로그 글 자동 변환 발행 (매일 20:00)", "status": "active" },
+          "instagram": { "ic": "IG", "label": "인스타그램", "handle": "@berealty.96", "role": "카드뉴스 확장 예정", "status": "wait" }
+        },
+        "routine": {
+          "title": "매일 20:00 블로거 → 스레드 자동 변환",
+          "time": "매일 20:00",
+          "auto": true,
+          "steps": [
+            "블로거 2일차~ 글을 순서대로 읽어 스레드용으로 다시 쓰기",
+            "연결된 스레드(@berealty.96)에 승인 없이 자동 발행",
+            "발행 결과를 작업 로그(💼 슬랙)에 한 줄로 남기기",
+            "주 1회 애드센스 · 유입 지표 확인"
+          ]
+        },
+        "pending": [
+          { "label": "블로거 10편 중 2일차까지 변환 완료 · 3일차 오늘 20:00 예정", "due": "12/18 20:00", "kind": "발행" }
+        ],
+        "pipelines": [ { "label": "20:00 스레드 자동 발행", "state": "live" } ]
+      },
+      "t3a": {
+        "id": "t3a",
+        "no": 3,
+        "label": "Track 3-A",
+        "name": "한입 브리핑 (금융 · IT · 부동산)",
+        "short": "한입 브리핑",
+        "emoji": "📰",
+        "state": "wait",
+        "stateText": "첫 글 대기",
+        "owner": "siu.luna.sns1@gmail.com",
+        "team": "슬랙 팀 · 루나 · 솔라",
+        "summary": "매일 아침 금융 · IT · 부동산을 한 입 크기로 정리하는 브랜드. 블로그 · X · 카톡 채널로 유입을 만들고 『한입 머니 체크리스트』 PDF로 수익화합니다.",
+        "accounts": {
+          "google": { "ic": "G", "label": "구글", "handle": "siu.luna.sns1@gmail.com", "role": "사업 공용 계정", "status": "active" },
+          "wordpress": { "ic": "WP", "label": "워드프레스", "handle": "siufinancetech.wordpress.com", "role": "네이비 + 골드 리뉴얼 완료", "status": "active" },
+          "x": { "ic": "X", "label": "X", "handle": "@onebite_fin", "role": "브리핑 카드 발행", "status": "active" },
+          "kakao": { "ic": "K", "label": "카카오톡 채널", "handle": "@onebitebrief", "role": "첫 소식 고정 발행 · 1:1 채팅 꺼둠", "status": "active" }
+        },
+        "routine": {
+          "title": "매일 아침 브리핑 1건 + 채널 3곳 발행 (준비 중)",
+          "time": "매일 08:00 예정",
+          "auto": false,
+          "steps": [
+            "루나 · 솔라가 전날 금융 · IT · 부동산 뉴스에서 1건 선정",
+            "워드프레스 본문 → X 카드 → 카톡 소식 순서로 변환",
+            "본문 끝에 『한입 머니 체크리스트』 PDF 링크",
+            "주 1회 유입 · 구독자 수 확인"
+          ]
+        },
+        "pending": [
+          { "label": "『한입 머니 체크리스트』 12p PDF — 솔라 제작 완료", "due": "승인 대기", "kind": "상품" }
+        ],
+        "pipelines": [ { "label": "브리핑 자동 발행 (첫 글 대기)", "state": "wait" } ]
+      },
+      "t3b": {
+        "id": "t3b",
+        "no": 3,
+        "label": "Track 3-B",
+        "name": "AI 업무 자동화 (셋톡 팀)",
+        "short": "AI 자동화",
+        "emoji": "🤖",
+        "state": "prep",
+        "stateText": "리뉴얼 중",
+        "owner": "sola.snsfactory@gmail.com",
+        "team": "셋톡 팀 · 뮤즈 · 제미나이 · 피클",
+        "summary": "퇴근 뒤 시간을 되찾는 AI 업무 자동화 콘텐츠. 블로그로 유입을 만들고 Gumroad 디지털 상품($9)으로 판매합니다.",
+        "accounts": {
+          "google": { "ic": "G", "label": "구글", "handle": "sola.snsfactory@gmail.com", "role": "셋톡 팀 콘텐츠 계정", "status": "active" },
+          "wordpress": { "ic": "WP", "label": "워드프레스", "handle": "solasnsfactory.wordpress.com", "role": "민트 + 차콜 리뉴얼 중", "status": "wait" },
+          "gumroad": { "ic": "GR", "label": "Gumroad", "handle": "solasfactory.gumroad.com", "role": "『7일 생활 리셋 플래너』 $9 판매 중", "status": "active" }
+        },
+        "routine": {
+          "title": "주 2회 글 1편 + 상품 페이지 유지",
+          "time": "주 2회",
+          "auto": false,
+          "steps": [
+            "뮤즈 기획 → 제미나이 리서치 → 피클 제작 · 발행",
+            "블로그 글마다 Gumroad 상품 링크 넣기",
+            "새 상품: 『AI 업무 자동화 루틴 & 프롬프트 팩』 15p + 노션 템플릿 ($9 예정)",
+            "판매 · 정산 숫자는 시우님 확인 뒤 대시보드에 반영"
+          ]
+        },
+        "pending": [
+          { "label": "『AI 업무 자동화 루틴 & 프롬프트 팩』 15p + 노션 템플릿 — $9 게시 대기", "due": "승인 대기", "kind": "상품" },
+          { "label": "Gumroad $9 판매 정산 확인 전", "due": "확인 필요", "kind": "정산" }
+        ],
+        "pipelines": [
+          { "label": "워드프레스 리뉴얼", "state": "prep" },
+          { "label": "Gumroad $9 상품 게시", "state": "live" }
+        ]
+      }
+    }
+  },
+  "revenue": {
+    "v": 4,
+    "currency": "KRW",
+    "usdKrw": 1300,
+    "updated": 1797548640000,
+    "note": "기대 금액은 지금 파이프라인 기준으로 계산한 월 추정치입니다. 시우님이 정한 목표가 아니니, 각 트랙의 '월 목표'를 직접 고쳐 주세요.",
+    "tracks": {
+      "t1": {
+        "goal": 160000,
+        "basis": "체험단 협찬 3건 × 30,000 · 리뷰 원고료 1건 × 50,000 · 포인트 20,000",
+        "methods": [
+          { "label": "체험단 제품 협찬", "detail": "월 3건 × 30,000원 (제품 환산)", "monthly": 90000, "type": "product" },
+          { "label": "리뷰 원고료", "detail": "월 1건 × 50,000원", "monthly": 50000, "type": "cash" },
+          { "label": "포인트 · 기프티콘", "detail": "출석 · 퀴즈 월 20,000원", "monthly": 20000, "type": "point" }
+        ]
+      },
+      "t2": {
+        "goal": 70000,
+        "basis": "애드센스 30,000 · 제휴 20,000 · 요약 PDF 2건 × 9,900",
+        "methods": [
+          { "label": "블로거 애드센스", "detail": "월 30,000원 (유입 성장 후)", "monthly": 30000, "type": "cash" },
+          { "label": "제휴 · 어필리에이트", "detail": "월 20,000원", "monthly": 20000, "type": "cash" },
+          { "label": "국제무역사 요약 PDF", "detail": "월 2건 × 9,900원", "monthly": 19800, "type": "cash" }
+        ]
+      },
+      "t3a": {
+        "goal": 148000,
+        "basis": "PDF 20건 × 4,900 · 금융 제휴 50,000",
+        "methods": [
+          { "label": "『한입 머니 체크리스트』 PDF", "detail": "월 20건 × 4,900원", "monthly": 98000, "type": "cash" },
+          { "label": "금융 제휴 (CPA)", "detail": "월 50,000원", "monthly": 50000, "type": "cash" }
+        ]
+      },
+      "t3b": {
+        "goal": 147000,
+        "basis": "Gumroad $9 × 10건 ≈ 117,000 · 노션 템플릿 30,000",
+        "methods": [
+          { "label": "Gumroad $9 디지털 상품", "detail": "월 10건 × $9 ≈ 117,000원", "monthly": 117000, "type": "cash" },
+          { "label": "노션 템플릿 추가 판매", "detail": "월 30,000원", "monthly": 30000, "type": "cash" }
+        ]
+      }
+    }
+  }
+}
+</script>
 
 <script type="module">
 const DB_URL = "https://siu-studio-ef3ef-default-rtdb.asia-southeast1.firebasedatabase.app";
@@ -765,7 +1277,8 @@ const CAFE_SPOTS = {
 
 const state = {
   agents: {}, logs: {}, commands: {},
-  connected: false, loaded: false, sheet: null, sceneSig: "", logTab: "settalk"
+  accounts: null, revModels: null, revEntries: {},
+  connected: false, loaded: false, sheet: null, sceneSig: "", logTab: "settalk", view: "cafe"
 };
 
 let fb = null; // { db, ref, onValue }
@@ -1167,6 +1680,368 @@ $("cmdSwitch").addEventListener("keydown", (e) => {
 $("cmdForm").addEventListener("submit", (e) => { e.preventDefault(); sendCommand(); });
 setCmdTarget("settalk");
 
+/* ================= v4 · 시드 · 화면 전환 ================= */
+let SEED = { accounts: { tracks: {} }, revenue: { tracks: {} } };
+try {
+  const raw = $("seedData") && $("seedData").textContent;
+  if (raw) SEED = JSON.parse(raw);
+} catch (err) { console.warn("시드 데이터 해석 실패", err); }
+
+const TRACK_ORDER = ["t1", "t2", "t3a", "t3b"];
+const VIEWS = ["cafe", "accounts", "revenue"];
+const TYPE_LABEL = { cash: "💵 현금", point: "🎁 포인트", product: "📦 제품환산" };
+
+function nfmt(n) { return Number(n || 0).toLocaleString("ko-KR"); }
+function won(n) { return nfmt(n) + "원"; }
+
+function tracksData() {
+  const t = (state.accounts && state.accounts.tracks) || (SEED.accounts && SEED.accounts.tracks) || {};
+  return TRACK_ORDER.map((k) => [k, t[k]]).filter((x) => x[1]);
+}
+function modelsData() {
+  return (state.revModels && state.revModels.tracks) || (SEED.revenue && SEED.revenue.tracks) || {};
+}
+function entriesList() {
+  return Object.entries(state.revEntries || {})
+    .map(([k, e]) => Object.assign({ _key: k }, e || {}))
+    .filter((e) => e.title || e.amount)
+    .sort((a, b) => Number(b.ts || 0) - Number(a.ts || 0));
+}
+function actualOf(track, onlyThisMonth) {
+  const now = new Date();
+  return entriesList().reduce((s, e) => {
+    if (track && e.track !== track) return s;
+    if (onlyThisMonth) {
+      const d = new Date(Number(e.ts || 0));
+      if (isNaN(d.getTime()) || d.getFullYear() !== now.getFullYear() || d.getMonth() !== now.getMonth()) return s;
+    }
+    return s + (Number(e.amount) || 0);
+  }, 0);
+}
+function goalOf(models, k) {
+  const m = models[k] || {};
+  if (m.goal != null && m.goal !== "") return Math.max(0, Number(m.goal) || 0);
+  return (m.methods || []).reduce((s, x) => s + (Number(x.monthly) || 0), 0);
+}
+function kpi(k, v, s, cls) {
+  return '<div class="kpi ' + (cls || "") + '"><div class="k">' + esc(k) + '</div><div class="v">' + esc(v)
+    + '</div><div class="s">' + esc(s) + "</div></div>";
+}
+
+function setView(v) {
+  state.view = VIEWS.indexOf(v) >= 0 ? v : "cafe";
+  document.querySelectorAll(".view").forEach((el) => { el.hidden = el.id !== "view-" + state.view; });
+  document.querySelectorAll("#nav3 button[data-view]").forEach((b) => {
+    b.setAttribute("aria-selected", b.dataset.view === state.view ? "true" : "false");
+  });
+  try { localStorage.setItem("siu-studio-view", state.view); } catch (err) { /* 사생활 보호 모드 등 */ }
+  if (state.view === "accounts") renderAccounts();
+  if (state.view === "revenue") renderRevenue();
+}
+
+/* ================= v4 · 계정 · 운영 구조 ================= */
+function trackCard(k, t, open) {
+  const accs = Object.entries(t.accounts || {});
+  const accRows = accs.map(([, a]) =>
+    '<div class="acc-row">'
+    + '<span class="acc-ic">' + esc(a.ic || String(a.label || "?").slice(0, 2).toUpperCase()) + "</span>"
+    + '<div class="acc-body"><b>' + esc(a.label || "") + "</b>"
+    + (a.handle ? '<span class="acc-ho">' + esc(a.handle) + "</span>" : "")
+    + (a.role ? '<span class="acc-role">' + esc(a.role) + "</span>" : "")
+    + "</div>"
+    + '<span class="acc-tag ' + (a.status === "wait" ? "wait" : "active") + '">'
+    + (a.status === "wait" ? "준비 중" : "사용 중") + "</span></div>").join("");
+
+  const r = t.routine || {};
+  const steps = (r.steps || []).map((s) => "<li>" + esc(s) + "</li>").join("");
+  const pendList = t.pending || [];
+  const pend = pendList.length
+    ? pendList.map((p) => '<div class="p"><span class="k">' + esc(p.kind || "진행") + '</span>'
+      + '<span class="t">' + esc(p.label || "") + '</span>'
+      + '<span class="d">' + esc(p.due || "") + "</span></div>").join("")
+    : '<div class="empty">지금 대기 중인 항목은 없어요</div>';
+
+  return '<details class="card track-card" data-track="' + esc(k) + '"' + (open ? " open" : "") + ">"
+    + "<summary>"
+    + '<span class="tk-emoji">' + esc(t.emoji || "•") + "</span>"
+    + '<span class="tk-title"><b>' + esc(t.label || ("Track " + (t.no || ""))) + " · " + esc(t.name || k) + "</b>"
+    + "<small>" + esc(t.owner || "") + (t.team ? " · " + esc(t.team) : "") + "</small></span>"
+    + '<span class="tk-state ' + esc(t.state || "live") + '">' + esc(t.stateText || "") + "</span>"
+    + '<span class="chev" aria-hidden="true">▾</span>'
+    + "</summary>"
+    + '<div class="track-body">'
+    + (t.summary ? '<p class="tk-lead">' + esc(t.summary) + "</p>" : "")
+    + '<div class="tk-sec"><div class="tk-lab">계정 <span class="n">' + accs.length + "</span></div>"
+    + '<div class="acc-list">' + accRows + "</div></div>"
+    + '<div class="tk-sec"><div class="tk-lab">운영 방식</div><div class="routine">'
+    + '<div class="rt"><b>' + esc(r.title || "—") + "</b>"
+    + (r.time ? '<span class="tm">' + esc(r.time) + "</span>" : "")
+    + '<span class="au ' + (r.auto ? "on" : "off") + '">' + (r.auto ? "자동" : "수동") + "</span></div>"
+    + (steps ? "<ol>" + steps + "</ol>" : "")
+    + "</div></div>"
+    + '<div class="tk-sec"><div class="tk-lab">진행 · 대기 <span class="n">' + pendList.length + "</span></div>"
+    + '<div class="pend">' + pend + "</div></div>"
+    + "</div></details>";
+}
+
+function renderAccounts() {
+  const tracks = tracksData();
+  const totalAcc = tracks.reduce((s, [, t]) => s + Object.keys(t.accounts || {}).length, 0);
+  const sm = $("accSummary");
+  if (sm) {
+    const topics = new Set(tracks.map(([, t]) => t.no)).size;
+    sm.textContent = "주제 " + topics + " · 트랙 " + tracks.length + " · 계정 " + totalAcc;
+  }
+  const strip = $("accStrip");
+  if (strip) {
+    strip.innerHTML = tracks.map(([k, t]) =>
+      '<button type="button" data-jump="' + esc(k) + '">' + esc(t.emoji || "•") + " "
+      + esc(t.short || t.name || k) + ' <span class="n">' + Object.keys(t.accounts || {}).length + "</span></button>").join("");
+  }
+  const box = $("accTracks");
+  if (box) box.innerHTML = tracks.map(([k, t], i) => trackCard(k, t, i === 0)).join("");
+}
+
+/* ================= v4 · 기대 수익 vs 실제 수익 ================= */
+let revNoteTimer = 0;
+function revMsg(msg, isErr) {
+  const n = $("revMsg");
+  if (!n) return;
+  clearTimeout(revNoteTimer);
+  if (!msg) { n.classList.remove("on"); n.textContent = ""; return; }
+  n.textContent = msg;
+  if (isErr) n.classList.add("err"); else n.classList.remove("err");
+  n.classList.remove("on");
+  void n.offsetWidth;
+  n.classList.add("on");
+  revNoteTimer = setTimeout(() => n.classList.remove("on"), 6000);
+}
+
+function fillTrackSelect() {
+  const sel = $("rfTrack");
+  if (!sel) return;
+  const tracks = tracksData();
+  if (sel.options.length === tracks.length) return;
+  const cur = sel.value;
+  sel.innerHTML = tracks.map(([k, t]) =>
+    '<option value="' + esc(k) + '">' + esc(t.emoji || "•") + " " + esc(t.label || ("Track " + (t.no || ""))) + " · "
+    + esc(t.short || t.name || k) + "</option>").join("");
+  if (cur) sel.value = cur;
+}
+
+function renderRevenue() {
+  const tracks = tracksData();
+  const models = modelsData();
+  const list = entriesList();
+  let expTotal = 0;
+  tracks.forEach(([k]) => { expTotal += goalOf(models, k); });
+  const actAll = actualOf(null, false);
+  const actMonth = actualOf(null, true);
+  const rate = expTotal > 0 ? Math.round((actMonth / expTotal) * 100) : 0;
+
+  const pipes = [];
+  tracks.forEach(([, t]) => (t.pipelines || []).forEach((p) => pipes.push(p)));
+  const liveN = pipes.filter((p) => p.state === "live").length;
+  const waitN = pipes.filter((p) => p.state === "wait").length;
+  const prepN = pipes.filter((p) => p.state === "prep").length;
+  let pendN = 0;
+  tracks.forEach(([, t]) => { pendN += (t.pending || []).length; });
+
+  const asOf = $("revAsOf");
+  if (asOf) asOf.textContent = state.connected ? "실시간" : "예비 데이터";
+
+  const kpiBox = $("revKpi");
+  if (kpiBox) {
+    kpiBox.innerHTML =
+      kpi("기대 월 목표", won(expTotal), tracks.length + "개 트랙 합계 · 월 추정", "")
+      + kpi("실제 확정 수익", won(actMonth), "이번 달 · 전체 " + won(actAll), "act")
+      + kpi("달성률", rate + "%", won(actMonth) + " / " + won(expTotal), "")
+      + kpi("돌고 있는 파이프라인", liveN + " / " + pipes.length, "대기 " + waitN + " · 준비 " + prepN, "");
+  }
+
+  const bar = $("revAchBar");
+  const ach = $("revAchTxt");
+  if (bar) {
+    bar.style.width = Math.min(100, Math.max(0, rate)) + "%";
+    bar.className = "fill" + (actMonth === 0 ? " zero" : "");
+  }
+  if (ach) ach.textContent = rate + "%";
+
+  const note = $("revNote");
+  if (note) {
+    const base = (state.revModels && state.revModels.note) || SEED.revenue.note || "";
+    note.textContent = base + (pendN ? " 지금 대기·진행 " + pendN + "건은 확정되면 아래에서 직접 기록해 주세요." : "");
+  }
+
+  const cmp = $("revCompare");
+  if (cmp) {
+    cmp.innerHTML = tracks.map(([k, t]) => {
+      const m = models[k] || {};
+      const g = goalOf(models, k);
+      const a = actualOf(k, false);
+      const max = Math.max(g, a, 1);
+      const methods = (m.methods || []).map((x) =>
+        '<div class="m"><span>' + esc(x.label || "") + " <i>" + esc(x.detail || "") + "</i></span><span>"
+        + esc(won(x.monthly)) + "</span></div>").join("");
+      const pc = (t.pending || []).length;
+      return '<div class="cmp-row">'
+        + '<div class="cmp-head"><span class="e">' + esc(t.emoji || "•") + "</span><b>" + esc(t.short || t.name || k) + "</b>"
+        + '<span class="tk-state ' + esc(t.state || "live") + '">' + esc(t.stateText || "") + "</span></div>"
+        + '<div class="cmp-bars">'
+        + '<div class="row exp"><span class="lb">기대</span><span class="tr"><span class="fl" style="width:'
+        + ((g / max) * 100).toFixed(1) + '%"></span></span><span class="vb">' + esc(won(g)) + "</span></div>"
+        + '<div class="row act"><span class="lb">실제</span><span class="tr"><span class="fl" style="width:'
+        + ((a / max) * 100).toFixed(1) + '%"></span></span><span class="vb">' + esc(won(a)) + "</span></div>"
+        + "</div>"
+        + '<div class="cmp-methods">' + (methods || '<div class="m"><span>아직 정한 수익 방법이 없어요</span><span>—</span></div>') + "</div>"
+        + '<div class="cmp-foot"><span>기대 ' + esc(won(g)) + " · 실제 " + esc(won(a))
+        + (pc ? " · 대기·진행 " + pc + "건" : "") + (a === 0 ? " · 아직 확정 0원" : "") + "</span></div>"
+        + '<div class="goal-edit"><span>월 목표</span><input type="number" min="0" step="1000" data-goal="'
+        + esc(k) + '" value="' + g + '" aria-label="' + esc((t.short || t.name || k) + " 월 목표") + '" /><span>원</span>'
+        + '<button type="button" data-act="goal" data-track="' + esc(k) + '">저장</button></div>'
+        + "</div>";
+    }).join("");
+  }
+
+  const cnt = $("revCount");
+  if (cnt) cnt.textContent = list.length ? "전체 " + list.length + "건 · " + won(actAll) : "0건";
+
+  const box = $("revEntries");
+  if (box) {
+    if (!list.length) {
+      box.innerHTML = '<div class="log-empty"><span class="cup">🫙</span>'
+        + "<b>아직 기록된 실제 수익이 없어요</b>"
+        + "<span>첫 수익이 들어오면 아래 <b>수익 직접 기록</b>에서 바로 적어 주세요</span></div>";
+    } else {
+      box.innerHTML = list.map((e) => {
+        const t = tracksData().find((x) => x[0] === e.track);
+        const tn = t ? (t[1].emoji || "•") + " " + (t[1].short || t[1].name) : "트랙 없음";
+        return '<div class="ent"><div class="eb">'
+          + '<div class="e1"><b>' + esc(e.title || "수익") + "</b>"
+          + '<span class="type-chip ' + esc(e.type || "cash") + '">' + esc(TYPE_LABEL[e.type] || TYPE_LABEL.cash) + "</span></div>"
+          + '<div class="e2">' + esc(tn) + " · " + esc(dayLabel(e.ts) + " " + hhmm(e.ts))
+          + (e.memo ? " · " + esc(e.memo) : "") + "</div></div>"
+          + '<div class="ea"><b>' + esc(won(e.amount)) + "</b>"
+          + '<button type="button" data-act="del" data-key="' + esc(e._key) + '">삭제</button></div></div>';
+      }).join("");
+    }
+  }
+  fillTrackSelect();
+}
+
+/* ---- 수익 기록 폼 · 월 목표 저장 · 내역 삭제 ---- */
+const rf = { type: "cash" };
+
+$("nav3").addEventListener("click", (e) => {
+  const b = e.target.closest("button[data-view]");
+  if (b) setView(b.dataset.view);
+});
+$("nav3").addEventListener("keydown", (e) => {
+  if (e.key !== "ArrowLeft" && e.key !== "ArrowRight") return;
+  const i = VIEWS.indexOf(state.view);
+  const next = VIEWS[(i + (e.key === "ArrowRight" ? 1 : VIEWS.length - 1)) % VIEWS.length];
+  e.preventDefault();
+  setView(next);
+  const b = $("nav3").querySelector('button[data-view="' + next + '"]');
+  if (b) b.focus();
+});
+
+$("accStrip").addEventListener("click", (e) => {
+  const b = e.target.closest("button[data-jump]");
+  if (!b) return;
+  const el = document.querySelector('.track-card[data-track="' + b.dataset.jump + '"]');
+  if (!el) return;
+  el.open = true;
+  el.scrollIntoView({ behavior: "smooth", block: "center" });
+});
+
+$("rfType").addEventListener("click", (e) => {
+  const b = e.target.closest("button[data-type]");
+  if (!b) return;
+  rf.type = b.dataset.type;
+  $("rfType").querySelectorAll("button").forEach((x) => {
+    x.setAttribute("aria-pressed", x === b ? "true" : "false");
+  });
+});
+
+$("revForm").addEventListener("submit", async (e) => {
+  e.preventDefault();
+  const btn = $("rfSave");
+  const track = $("rfTrack").value;
+  const title = $("rfTitle").value.replace(/\s+/g, " ").trim();
+  const amount = Math.round(Number($("rfAmount").value));
+  const memo = $("rfMemo").value.replace(/\s+/g, " ").trim();
+  if (!title) { revMsg("항목명을 먼저 적어 주세요 ☕", true); $("rfTitle").focus(); return; }
+  if (!amount || isNaN(amount) || amount <= 0) { revMsg("금액을 1원 이상으로 적어 주세요 ☕", true); $("rfAmount").focus(); return; }
+  btn.disabled = true;
+  btn.textContent = "저장 중";
+  const mod = await waitForFb(8000);
+  if (!mod) {
+    btn.disabled = false; btn.textContent = "기록 저장";
+    revMsg("지금은 실시간 연결이 없어 저장하지 못했어요. 잠시 뒤 다시 시도해 주세요 ☕", true);
+    return;
+  }
+  try {
+    await mod.set(mod.push(mod.ref(fb.db, "studio/revenue/entries")), {
+      track: track, title: title, type: rf.type, amount: amount, memo: memo, ts: Date.now()
+    });
+    $("rfTitle").value = ""; $("rfAmount").value = ""; $("rfMemo").value = "";
+    revMsg("✅ 수익 " + won(amount) + "을 기록했어요", false);
+    toast("수익 " + won(amount) + " 기록 완료 🎉");
+  } catch (err) {
+    console.error(err);
+    revMsg("기록하지 못했어요 (" + ((err && err.code) || "오류") + "). 잠시 뒤 다시 시도해 주세요.", true);
+  } finally {
+    btn.disabled = false; btn.textContent = "기록 저장";
+  }
+});
+
+$("revCompare").addEventListener("click", async (e) => {
+  const b = e.target.closest('button[data-act="goal"]');
+  if (!b) return;
+  const k = b.dataset.track;
+  const inp = document.querySelector('#revCompare input[data-goal="' + k + '"]');
+  const v = Math.max(0, Math.round(Number(inp && inp.value) || 0));
+  const mod = await waitForFb(6000);
+  if (!mod) { revMsg("지금은 실시간 연결이 없어 저장하지 못했어요 ☕", true); return; }
+  try {
+    await mod.set(mod.ref(fb.db, "studio/revenue/models/tracks/" + k + "/goal"), v);
+    revMsg("월 목표를 " + won(v) + "로 저장했어요", false);
+  } catch (err) {
+    console.error(err);
+    revMsg("월 목표를 저장하지 못했어요 (" + ((err && err.code) || "오류") + ")", true);
+  }
+});
+
+$("revEntries").addEventListener("click", async (e) => {
+  const b = e.target.closest('button[data-act="del"]');
+  if (!b) return;
+  if (b.dataset.armed !== "1") {
+    document.querySelectorAll('#revEntries button[data-act="del"]').forEach((x) => {
+      x.dataset.armed = ""; x.classList.remove("armed"); x.textContent = "삭제";
+    });
+    b.dataset.armed = "1"; b.classList.add("armed"); b.textContent = "정말 삭제?";
+    return;
+  }
+  const mod = await waitForFb(6000);
+  if (!mod) { revMsg("지금은 실시간 연결이 없어 삭제하지 못했어요 ☕", true); return; }
+  try {
+    await mod.remove(mod.ref(fb.db, "studio/revenue/entries/" + b.dataset.key));
+    revMsg("기록을 삭제했어요", false);
+  } catch (err) {
+    console.error(err);
+    revMsg("삭제하지 못했어요 (" + ((err && err.code) || "오류") + ")", true);
+  }
+});
+
+/* 화면 초기화 */
+let startView = "cafe";
+try { startView = localStorage.getItem("siu-studio-view") || "cafe"; } catch (err) { /* 무시 */ }
+fillTrackSelect();
+setView(startView);
+renderAccounts();
+renderRevenue();
+
 /* ---------------- firebase ---------------- */
 (async function boot() {
   try {
@@ -1176,7 +2051,7 @@ setCmdTarget("settalk");
     ]);
     const app = appMod.initializeApp(firebaseConfig);
     const db = dbMod.getDatabase(app);
-    fb = { db, ref: dbMod.ref, onValue: dbMod.onValue, push: dbMod.push, set: dbMod.set };
+    fb = { db, ref: dbMod.ref, onValue: dbMod.onValue, push: dbMod.push, set: dbMod.set, remove: dbMod.remove };
     fbReadyResolve(dbMod);
 
     dbMod.onValue(dbMod.ref(db, ".info/connected"), (snap) => {
@@ -1218,6 +2093,25 @@ setCmdTarget("settalk");
       state.commands = {};
       renderPending();
     });
+
+    /* 🗂️ v4 트랙·계정 — /studio/accounts */
+    dbMod.onValue(dbMod.ref(db, "studio/accounts"), (snap) => {
+      state.accounts = snap.val();
+      renderAccounts();
+      renderRevenue();
+    }, (err) => { console.error(err); });
+
+    /* 💰 v4 기대 수익 모델 — /studio/revenue/models */
+    dbMod.onValue(dbMod.ref(db, "studio/revenue/models"), (snap) => {
+      state.revModels = snap.val();
+      renderRevenue();
+    }, (err) => { console.error(err); });
+
+    /* 🧾 v4 실제 수익 내역 — /studio/revenue/entries */
+    dbMod.onValue(dbMod.ref(db, "studio/revenue/entries"), (snap) => {
+      state.revEntries = snap.val() || {};
+      renderRevenue();
+    }, (err) => { console.error(err); state.revEntries = {}; renderRevenue(); });
   } catch (err) {
     console.error("Firebase SDK load failed", err);
     fbReadyResolve(null);
