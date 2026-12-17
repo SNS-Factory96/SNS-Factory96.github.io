@@ -180,7 +180,7 @@
   }
 
   .char {
-    position: absolute; width: 10.5%; padding: 0; margin: 0; border: 0; background: none;
+    position: absolute; width: 9.2%; padding: 0; margin: 0; border: 0; background: none;
     transform: translate(-50%, -100%); cursor: pointer; font-family: inherit; line-height: 1;
     -webkit-appearance: none; appearance: none; z-index: 3;
   }
@@ -216,16 +216,23 @@
     border: 5px solid transparent; border-top-color: #fff;
   }
   @keyframes pop { from { opacity: 0; transform: translateX(-50%) translateY(4px) scale(.96); } to { opacity: 1; transform: translateX(-50%) translateY(0) scale(1); } }
-  .char .tag2 {
-    position: absolute; left: 50%; top: 100%; transform: translate(-50%, -42%);
-    display: flex; flex-direction: column; align-items: center; gap: 2px; white-space: nowrap;
+  .char .stbadge {
+    position: absolute; right: -8%; top: -8%; width: 42%; aspect-ratio: 1 / 1; display: grid; place-items: center;
+    background: #fff; border-radius: 50%; box-shadow: 0 2px 6px rgba(16, 60, 52, .22);
+    font-size: clamp(6px, 1.55cqw, 9px); line-height: 1;
   }
-  .char .tag2 b {
-    font-size: clamp(8px, 1.8cqw, 10.5px); font-weight: 800; color: #0b3b36; background: #fff;
-    border-radius: 999px; padding: .1em .55em; box-shadow: 0 3px 8px rgba(16, 60, 52, .16);
+  .char.ceo .stbadge { background: #fff7e6; }
+  .char .tchip {
+    position: absolute; left: 50%; top: 100%; transform: translate(-50%, -32%);
+    display: inline-flex; align-items: center; gap: 2px; white-space: nowrap;
+    font-size: clamp(6.4px, 1.5cqw, 9px); font-weight: 800; letter-spacing: -.2px;
+    border-radius: 999px; padding: .12em .5em; border: 1px solid transparent;
+    box-shadow: 0 3px 8px rgba(16, 60, 52, .16);
   }
-  .char .chiprow { display: flex; align-items: center; gap: 2px; }
-  .char .tbadge { font-size: clamp(6.5px, 1.4cqw, 8.5px); padding: 1px 4px; }
+  .char .tchip b { font-weight: 800; }
+  .char .tchip.settalk { background: #f4f0ff; color: #5b48c0; border-color: #e2d9ff; }
+  .char .tchip.slack { background: #fff6e6; color: #a4690f; border-color: #ffe2b0; }
+  .char .tchip.ceo { background: #fff7e6; color: #7a4f0c; border-color: #ffe2b0; }
   .char .pill2 {
     font-size: clamp(6.5px, 1.4cqw, 8.5px); font-weight: 800; color: #0f766e;
     background: rgba(255, 255, 255, .94); border-radius: 999px; padding: 1px 4px;
@@ -236,7 +243,6 @@
   .char .pill2.idle { color: #7c9a95; background: #f4faf8; }
   .char .pill2.ceo { color: #8a5a12; background: #fff4dd; }
   .char.ceo .av { border-color: #ffe9c2; box-shadow: 0 7px 15px rgba(120, 80, 20, .22), 0 2px 0 rgba(0, 0, 0, .05); }
-  .char.ceo .tag2 b { background: #fff7e6; color: #7a4f0c; }
   .char.s-working .av { box-shadow: 0 0 0 2px rgba(45, 212, 191, .55), 0 7px 16px rgba(16, 60, 52, .22); }
 
   .cafe-foot {
@@ -945,13 +951,13 @@ const NAMES = {
 
 /* 카페 안 자리 (%) — left/top 은 캐릭터 발끝 위치, by/bx 는 말풍선 위치 보정 */
 const CAFE_SPOTS = {
-  pickle: { left: 35.0, top: 57.4, z: 2, by: 122, bx: 0, seat: "창가 테이블" },
-  claude: { left: 44.3, top: 57.0, z: 2, by: 58, bx: 22, seat: "창가 테이블" },
-  gemini: { left: 32.6, top: 63.0, z: 3, by: 74, bx: -14, seat: "가운데 테이블" },
-  muse: { left: 22.6, top: 65.6, z: 4, by: 6, bx: 8, seat: "화분 옆 테이블" },
-  luna: { left: 51.6, top: 67.4, z: 5, by: 6, bx: 0, seat: "러그 테이블" },
-  sola: { left: 61.4, top: 66.0, z: 4, by: 62, bx: 8, seat: "러그 테이블" },
-  siu: { left: 77.4, top: 66.6, z: 6, by: 6, bx: 0, seat: "카운터" }
+  pickle: { left: 34.0, top: 54.6, z: 2, by: 104, bx: 0, seat: "창가 테이블" },
+  claude: { left: 45.5, top: 57.6, z: 2, by: 34, bx: 10, seat: "창가 테이블" },
+  gemini: { left: 39.0, top: 74.4, z: 6, by: 8, bx: 0, seat: "가운데 테이블" },
+  muse: { left: 23.6, top: 63.6, z: 4, by: 8, bx: 6, seat: "화분 옆 테이블" },
+  luna: { left: 55.2, top: 69.6, z: 5, by: 48, bx: 0, seat: "러그 테이블" },
+  sola: { left: 63.6, top: 61.6, z: 4, by: 76, bx: 6, seat: "러그 테이블" },
+  siu: { left: 77.2, top: 66.4, z: 6, by: 8, bx: 0, seat: "카운터" }
 };
 
 /* 방별 문구 */
@@ -1143,20 +1149,20 @@ function renderScene() {
     const st = isCeo ? ceoStatus() : statusOf(a);
     const nm = isCeo ? "정시우" : (a.name || NAMES[k].name);
     const bub = bubbleFor(k, a);
-    const teamChip = isCeo ? ceoBadge() : teamBadge(teamOf(k));
+    const teamCls = isCeo ? "ceo" : teamOf(k);
+    const chipLead = isCeo ? "👑 " : (TEAMS[teamCls] ? TEAMS[teamCls].label + " " : "");
     return '<button type="button" class="char ' + (isCeo ? "ceo " : "") + "s-" + st.cls + '"'
       + ' data-key="' + esc(k) + '"'
       + ' style="left:' + spot.left + "%;top:" + spot.top + "%;z-index:" + spot.z
       + ";--d:" + (3.1 + i * 0.37).toFixed(2) + "s;--dl:" + (i * 0.21).toFixed(2) + "s"
-      + ";--by:" + (spot.by || 6) + "%;--bx:" + (spot.bx || 0) + '%"'
-      + ' aria-label="' + esc(nm + " · " + st.label + " · " + bub) + '">'
+      + ";--by:" + (spot.by || 8) + "%;--bx:" + (spot.bx || 0) + '%"'
+      + ' aria-label="' + esc(nm + " · " + chipLead + " · " + st.label + " · " + bub) + '">'
       + '<span class="bub">' + esc(bub) + "</span>"
       + '<span class="av"><img src="' + esc(avatarOf(k)) + '" alt="' + esc(nm) + '"'
-      + (isCeo ? "" : ' loading="lazy"') + ' /></span>'
-      + '<span class="tag2"><b>' + esc(nm) + '</b>'
-      + '<span class="chiprow">' + teamChip
-      + '<span class="pill2 ' + st.cls + '">' + st.emoji + " " + st.short + "</span></span>"
-      + "</span></button>";
+      + (isCeo ? "" : ' loading="lazy"') + ' />'
+      + '<span class="stbadge ' + st.cls + '">' + st.emoji + "</span></span>"
+      + '<span class="tchip ' + teamCls + '">' + esc(chipLead) + "<b>" + esc(nm) + "</b></span>"
+      + "</button>";
   }).join("");
 }
 
