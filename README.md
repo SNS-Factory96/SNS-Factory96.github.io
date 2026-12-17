@@ -17,6 +17,21 @@
 | 대표실 | 정시우님 차례인 일 + 협업 메모 작성/열람 |
 | 콘텐츠·SNS / 이벤트·체험단 / 수익·재무 | 실제 프로젝트 기준 업무·수익 목록 |
 
+## 디자인
+
+- 청록(teal) 테마: `#f0fdfa → #e6fffa` 배경 그라데이션, `#2dd4bf · #14b8a6 · #0d9488` 포인트, 둥근 필·부드러운 그림자.
+- 프로필은 3D 클레이 아이콘(`assets/avatar-*.png`, 256×256)으로 표시됩니다. 파일을 바꾸면 사이트 전체 아이콘이 함께 바뀝니다.
+
+| 파일 | 대상 |
+| --- | --- |
+| `assets/avatar-luna.png` | 루나 (피클) — 청록 `ㄹ` 캐릭터 |
+| `assets/avatar-muse.png` | 뮤즈 (셋톡 팀장) — 라벤더 로봇 고양이 |
+| `assets/avatar-sola.png` | 솔라 (슬랙) — 노란 해 |
+| `assets/avatar-claude.png` | 클로드 (셋톡) — 안경 쓴 살구색 여우 |
+| `assets/avatar-siu.png` | 대표 정시우 — 왕관 쓴 청록 캐릭터 |
+
+재배포는 `sh deploy.sh "메모"` — `index.html`·`README.md`·`assets/*.png`가 함께 올라갑니다.
+
 ## Firebase
 
 | 항목 | 값 |

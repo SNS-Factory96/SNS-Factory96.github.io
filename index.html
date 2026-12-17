@@ -88,17 +88,19 @@
   .sub { margin: 0; font-size: 12.5px; color: var(--ink-2); }
   .hero-badge {
     position: relative; z-index: 1;
-    margin-top: 14px; display: inline-flex; align-items: center; gap: 7px;
-    background: #fff; border: 1px solid #d9f5ef; border-radius: 999px;
+    margin-top: 14px; display: flex; flex-wrap: wrap; align-items: center; gap: 5px 8px;
+    background: #fff; border: 1px solid #d9f5ef; border-radius: 20px;
     padding: 6px 13px 6px 8px; font-size: 12px; color: var(--ink-2);
     box-shadow: 0 4px 12px rgba(13, 148, 136, .12);
   }
+  .hb-live { display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; }
+  .hb-ceo { white-space: nowrap; color: var(--muted); font-size: 11.5px; }
+  .hero-badge b { color: var(--teal-700); }
   .faces { display: inline-flex; }
   .faces img {
     width: 24px; height: 24px; border-radius: 9px; border: 2px solid #fff; object-fit: cover;
     box-shadow: 0 2px 6px rgba(13, 148, 136, .18); background: #eafffb;
-  }
-  .faces img + img { margin-left: -9px; }
+  }  .faces img + img { margin-left: -9px; }
   .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--teal-500); box-shadow: 0 0 0 3px rgba(45, 212, 191, .22); animation: pulse 1.8s infinite; }
 
   /* ---------- Cards ---------- */
@@ -355,9 +357,16 @@
   }
   .banner.show { display: block; }
 
+  @media (max-width: 420px) {
+    h1 { font-size: 20px; }
+    .sub { font-size: 11.5px; }
+    .card-head h2 { font-size: 12.5px; }
+    .pill-ghost { font-size: 10px; padding: 4px 8px; }
+    .stat .num { font-size: 18px; }
+    .stat .lbl { font-size: 9.5px; letter-spacing: -0.3px; }
+  }
   @media (max-width: 380px) {
     .stat .num { font-size: 17px; }
-    .stat .lbl { font-size: 9.5px; }
     .agents { grid-template-columns: 1fr; }
   }
   @media (prefers-reduced-motion: reduce) {
@@ -383,7 +392,8 @@
         <img src="assets/avatar-sola.png" alt="솔라" />
         <img src="assets/avatar-claude.png" alt="클로드" />
       </span>
-      <span class="dot"></span>함께 일하는 중 <b>&nbsp;<span id="liveCount">4</span>명</b>&nbsp;· 대표 정시우님 👑
+      <span class="hb-live"><span class="dot"></span>함께 일하는 중 <b><span id="liveCount">4</span>명</b></span>
+      <span class="hb-ceo">· 대표 정시우님 👑</span>
     </div>
   </header>
 
