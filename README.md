@@ -23,15 +23,17 @@
 - 청록(teal) 테마 + 크림·우드 카페 팔레트: `#f0fdfa → #e6fffa` 배경, `#2dd4bf · #14b8a6 · #0d9488` 포인트.
 - 팀 컬러: 셋톡 `#6a56cf`(라벤더) · 슬랙 `#a4690f`(앰버).
 - 카페 배경 `assets/cafe-office-bg.png`(1050×744, 228KB) 위에 캐릭터를 % 좌표로 배치 — 캐릭터 자리는 `index.html`의 `CAFE_SPOTS`에서 조정합니다.
-- 프로필은 3D 클레이 아이콘(`assets/avatar-*.png`, 256×256)으로 표시됩니다. 파일을 바꾸면 사이트 전체 아이콘이 함께 바뀝니다.
+- 프로필은 3D 클레이 피규어(`assets/avatar-*.png`, 256×256)로 표시됩니다. 파일을 바꾸면 사이트 전체 아이콘이 함께 바뀝니다.
+- 카페 씬 캐릭터는 Firebase `status`에 따라 모션이 달라집니다 — `working` 통통 튀는 타이핑 + 💻/⚡ + 김 모락모락, `done` 폴짝폴짝 + 🎉/✨, `idle` 천천히 숨쉬는 기울기 + ☕/💤. 상태만 바꿔도 모션이 자동으로 바뀝니다.
 
 | 파일 | 대상 |
 | --- | --- |
-| `assets/avatar-luna.png` | 피클 (셋톡 · 제작/대시보드) **와** 루나 (슬랙 · 자동화)가 함께 사용 |
-| `assets/avatar-muse.png` | 뮤즈 (셋톡 · 팀장) — 라벤더 로봇 고양이 |
-| `assets/avatar-gemini.png` | 제미나이 (셋톡 · 리서치) — 하늘·남색 쌍둥이 별 |
-| `assets/avatar-claude.png` | 클로드 (셋톡 · 검수/코드) — 안경 쓴 살구색 여우 |
-| `assets/avatar-sola.png` | 솔라 (슬랙 · 기획) — 노란 해 |
+| `assets/avatar-pickle.png` | 피클 (셋톡 · 제작/대시보드) — 민트 앞치마 · ㄹ 배지 · 태블릿과 커피 |
+| `assets/avatar-luna.png` | 루나 (슬랙 · 자동화) — 에메랄드 후디 · 헤드셋 · 김 나는 커피 |
+| `assets/avatar-muse.png` | 뮤즈 (셋톡 · 팀장) — 라벤더 베레모 · 민트 헤드폰 · 클립보드 |
+| `assets/avatar-gemini.png` | 제미나이 (셋톡 · 리서치) — 하늘색 머리 · 별 머리핀 · 책과 돋보기 |
+| `assets/avatar-claude.png` | 클로드 (셋톡 · 검수/코드) — 둥근 안경 · 코랄 스웨터 · 노트북 |
+| `assets/avatar-sola.png` | 솔라 (슬랙 · 기획) — 버터 옐로 가디건 · 해 머리핀 · 크루아상과 커피 |
 | `assets/avatar-siu.png` | 대표 정시우 — 3D 클레이 버전 (업로드 이미지 기반) |
 | `assets/cafe-office-bg.png` | 카페 오피스 배경 |
 
