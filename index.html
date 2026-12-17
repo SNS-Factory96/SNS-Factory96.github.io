@@ -610,7 +610,7 @@
         <img src="assets/avatar-sola.png" alt="솔라" />
         <img src="assets/avatar-claude.png" alt="클로드" />
       </span>
-      <span class="hb-live"><span class="dot"></span>함께 일하는 중 <b><span id="liveCount">4</span>명</b></span>
+      <span class="hb-live"><span class="dot"></span>함께 있는 스탭 <b><span id="liveCount">4</span>명</b></span>
       <span class="hb-ceo">· 대표 정시우님 👑</span>
     </div>
   </header>
@@ -647,7 +647,7 @@
 
   <section class="card">
     <div class="card-head">
-      <h2><b>카페 스탭 <span id="agentTotal">4</span>명</b>이 일하고 있어요</h2>
+      <h2><b>카페 스탭 <span id="agentTotal">4</span>명</b><span id="staffVerb">이 기다리고 있어요</span></h2>
       <div class="head-actions">
         <span class="pill-ghost" id="linkChip">🔗 연결 확인 중</span>
       </div>
@@ -950,7 +950,15 @@ function bubbleFor(key, a) {
   const m = latestMessageOf(key);
   const fresh = m && m.text && (Date.now() - Number(m.ts || 0) < 2 * 3600 * 1000);
   if (fresh) return "💬 " + String(m.text).replace(/\s+/g, " ").trim();
-  return (a && a.task) || "다음 지시를 기다리는 중";
+  if (a && a.task) return a.task;
+  const idleLine = {
+    luna: "☕ 커피 한 잔 하며 대기 중",
+    muse: "✨ 오늘 몫은 끝났어요",
+    sola: "☀️ 창밖 구경 중",
+    claude: "💤 조용히 기다리는 중"
+  };
+  if ((a && a.status) === "done") return "✨ 오늘 몫 끝!";
+  return idleLine[key] || "다음 지시를 기다리는 중";
 }
 
 function renderStats() {
@@ -974,7 +982,10 @@ function renderStats() {
   $("turnCount").textContent = tasks.filter(([, t]) => t.assignee === "siu" && t.status !== "done").length + "건";
   $("eventCount").textContent = tasks.filter(([, t]) => ["체험단", "이벤트"].includes(t.project)).length + "건";
 
-  $("cafeSummary").textContent = "스탭 " + agents.length + "명 · 일하는 중 " + working + "명 · 진행 " + doing + "건";
+  $("cafeSummary").textContent = (working === 0 && doing === 0 && today === 0)
+    ? "스탭 " + agents.length + "명 · 지금은 한가해요 ☕"
+    : "스탭 " + agents.length + "명 · 일하는 중 " + working + "명 · 진행 " + doing + "건";
+  $("staffVerb").textContent = working > 0 ? "이 일하고 있어요" : "이 기다리고 있어요";
   $("cafeTasks").textContent = today;
   $("cafeDone").textContent = done;
   $("cafeTurn").textContent = tasks.filter(([, t]) => t.assignee === "siu" && t.status !== "done").length;
@@ -1044,6 +1055,10 @@ function renderMenu() {
   html += '<li><span class="nm">💰 오늘의 매출</span><span class="ln"></span>'
     + '<span class="vl money">' + esc(won(total)) + "</span></li>";
   $("menuList").innerHTML = html;
+  const quiet = doing + done + todo + memos + total === 0;
+  document.querySelector(".mb-note").textContent = quiet
+    ? "아직 주문이 없어요 · 첫 일을 맡겨 주세요 ☕"
+    : "* 가격 대신 오늘의 숫자를 적었어요";
 }
 
 function renderMessages() {
@@ -1051,7 +1066,7 @@ function renderMessages() {
   const box = $("messages");
   const list = Object.entries(state.messages || {}).sort(byTs);
   if (!list.length) {
-    box.innerHTML = '<div class="empty">아직 대화가 없어요. 첫 메모를 남겨 보세요! 🌿</div>';
+    box.innerHTML = '<div class="empty">아직 대화가 없어요 · 커피 한 잔 하며 첫 일을 맡겨 보세요 ☕</div>';
     return;
   }
   let html = "";
@@ -1102,15 +1117,15 @@ function renderTasks() {
   };
   const ceo = tasks.filter(([, t]) => t.assignee === "siu");
   $("ceoTasks").innerHTML = ceo.length ? ceo.sort(sortByStatus).map(taskRow).join("")
-    : '<div class="empty">지금 대표님 차례인 일은 없어요 🌿</div>';
+    : '<div class="empty">지금 대표님 차례인 일은 없어요 · 커피 한 잔 하세요 ☕</div>';
 
   const content = tasks.filter(([, t]) => ["SNS", "디지털 상품", "수익"].includes(t.project));
   $("contentTasks").innerHTML = content.length ? content.sort(sortByStatus).map(taskRow).join("")
-    : '<div class="empty">콘텐츠·SNS 쪽 할 일이 아직 없어요.</div>';
+    : '<div class="empty">아직 맡긴 일이 없어요 · 메뉴판이 조용하네요 ☕</div>';
 
   const events = tasks.filter(([, t]) => ["체험단", "이벤트"].includes(t.project));
   $("eventTasks").innerHTML = events.length ? events.sort(sortByStatus).map(taskRow).join("")
-    : '<div class="empty">체험단·이벤트 할 일이 아직 없어요.</div>';
+    : '<div class="empty">아직 이벤트·체험단 일이 없어요 · 첫 손님을 기다리는 중 🌿</div>';
 }
 
 function renderMemos() {
@@ -1118,7 +1133,7 @@ function renderMemos() {
   $("memoList").innerHTML = list.length ? list.map(([, m]) =>
     '<div class="memo"><div class="by">' + esc(m.by || (NAMES[m.from] || {}).name || m.from || "메모") + "</div>"
     + '<div class="tx">' + esc(m.text) + "</div></div>"
-  ).join("") : '<div class="empty">아직 협업 메모가 없어요.</div>';
+  ).join("") : '<div class="empty">아직 협업 메모가 없어요 · 커피 한 잔 하며 첫 한 줄 적어 보세요 ☕</div>';
 }
 
 function renderFloor() {
@@ -1147,7 +1162,7 @@ function renderFloor() {
 function renderMoney() {
   const items = Object.entries(state.finance || {});
   if (!items.length) {
-    $("moneyList").innerHTML = '<div class="empty">등록된 수익 항목이 없어요.</div>';
+    $("moneyList").innerHTML = '<div class="empty">수익·지출 내역이 아직 비어 있어요 ☕</div>';
     $("moneyTotal").textContent = won(0);
     return;
   }
