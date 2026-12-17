@@ -1068,7 +1068,7 @@ async function sendCommand() {
     return;
   }
   try {
-    await mod.set(mod.push(mod.ref(mod.db, "studio/commands")), {
+    await mod.set(mod.push(mod.ref(fb.db, "studio/commands")), {
       target: cmd.target, text: text, ts: Date.now(), status: "pending"
     });
     input.value = "";
