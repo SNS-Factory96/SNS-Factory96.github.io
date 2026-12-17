@@ -199,12 +199,13 @@
   .char .bub {
     position: absolute; left: calc(50% + var(--bx, 0%)); bottom: calc(100% + var(--by, 6%));
     transform: translateX(-50%);
-    width: max-content; max-width: 240%; z-index: 2;
+    width: max-content; max-width: 190%; z-index: 2;
     background: #fff; color: #1f4a43; border: 1px solid #eaf7f3; border-radius: 11px;
     padding: .34em .6em; font-size: clamp(7px, 1.72cqw, 10px); line-height: 1.3;
     font-weight: 700; text-align: center; letter-spacing: -.2px;
     box-shadow: 0 5px 12px rgba(16, 60, 52, .14);
-    display: block; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+    display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical;
+    white-space: normal; overflow: hidden; overflow-wrap: anywhere;
     opacity: 0; animation: pop .5s ease forwards; animation-delay: .15s;
   }
   .char .bub::after {
@@ -564,7 +565,7 @@
     .char .bub { opacity: 1; }
   }
   @container (max-width: 440px) {
-    .char .bub { font-size: 8px; padding: .38em .52em; max-width: 270%; }
+    .char .bub { font-size: 8px; padding: .38em .52em; max-width: 230%; }
     .char .tchip { font-size: 7px; padding: .2em .45em; }
     .char .stbadge { font-size: 7px; }
   }
@@ -751,12 +752,12 @@ const NAMES = {
 
 /* 카페 안 자리 (%) — left/top 은 캐릭터 발끝 위치, by/bx 는 말풍선 위치 보정 */
 const CAFE_SPOTS = {
-  pickle: { left: 46.5, top: 59.0, z: 3, by: 8, bx: 0, seat: "바 앞 가운데" },
-  muse: { left: 38.0, top: 70.0, z: 5, by: 8, bx: 10, seat: "창가 테이블" },
-  gemini: { left: 56.0, top: 66.0, z: 5, by: 8, bx: 0, seat: "가운데 테이블" },
-  luna: { left: 47.0, top: 79.0, z: 7, by: 8, bx: 0, seat: "앞쪽 오픈 플로어" },
-  sola: { left: 64.5, top: 81.0, z: 7, by: 70, bx: 6, seat: "체크 타일 테이블" },
-  siu: { left: 80.0, top: 60.0, z: 4, by: 8, bx: 0, seat: "카운터" }
+  pickle: { left: 41.5, top: 62.0, z: 4, by: 55, bx: 0, seat: "창가 테이블" },
+  muse: { left: 33.0, top: 73.0, z: 6, by: 8, bx: 6, seat: "창가 소파" },
+  gemini: { left: 52.0, top: 67.0, z: 5, by: 8, bx: 0, seat: "가운데 테이블" },
+  luna: { left: 46.5, top: 80.0, z: 8, by: 8, bx: 0, seat: "앞쪽 오픈 플로어" },
+  sola: { left: 62.0, top: 82.0, z: 8, by: 60, bx: 0, seat: "체크 타일 테이블" },
+  siu: { left: 69.5, top: 58.0, z: 3, by: 8, bx: 0, seat: "카운터" }
 };
 
 const state = {
