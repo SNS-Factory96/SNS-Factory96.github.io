@@ -180,7 +180,7 @@
   }
 
   .char {
-    position: absolute; width: 9.2%; padding: 0; margin: 0; border: 0; background: none;
+    position: absolute; width: 7.6%; padding: 0; margin: 0; border: 0; background: none;
     transform: translate(-50%, -100%); cursor: pointer; font-family: inherit; line-height: 1;
     -webkit-appearance: none; appearance: none; z-index: 3;
   }
@@ -203,9 +203,9 @@
   .char .bub {
     position: absolute; left: calc(50% + var(--bx, 0%)); bottom: calc(100% + var(--by, 6%));
     transform: translateX(-50%);
-    width: max-content; max-width: 210%; z-index: 2;
+    width: max-content; max-width: 240%; z-index: 2;
     background: #fff; color: #1f4a43; border: 1px solid #eaf7f3; border-radius: 11px;
-    padding: .32em .58em; font-size: clamp(7.6px, 1.8cqw, 10.6px); line-height: 1.3;
+    padding: .34em .6em; font-size: clamp(7px, 1.72cqw, 10px); line-height: 1.3;
     font-weight: 700; text-align: center; letter-spacing: -.2px;
     box-shadow: 0 5px 12px rgba(16, 60, 52, .14);
     display: block; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
@@ -951,13 +951,13 @@ const NAMES = {
 
 /* 카페 안 자리 (%) — left/top 은 캐릭터 발끝 위치, by/bx 는 말풍선 위치 보정 */
 const CAFE_SPOTS = {
-  pickle: { left: 34.0, top: 54.6, z: 2, by: 104, bx: 0, seat: "창가 테이블" },
-  claude: { left: 45.5, top: 57.6, z: 2, by: 34, bx: 10, seat: "창가 테이블" },
-  gemini: { left: 39.0, top: 74.4, z: 6, by: 8, bx: 0, seat: "가운데 테이블" },
-  muse: { left: 23.6, top: 63.6, z: 4, by: 8, bx: 6, seat: "화분 옆 테이블" },
-  luna: { left: 55.2, top: 69.6, z: 5, by: 48, bx: 0, seat: "러그 테이블" },
-  sola: { left: 63.6, top: 61.6, z: 4, by: 76, bx: 6, seat: "러그 테이블" },
-  siu: { left: 77.2, top: 66.4, z: 6, by: 8, bx: 0, seat: "카운터" }
+  pickle: { left: 26.0, top: 51.0, z: 2, by: 96, bx: 0, seat: "창가 테이블" },
+  muse: { left: 14.5, top: 57.0, z: 4, by: 8, bx: 8, seat: "화분 옆 테이블" },
+  claude: { left: 36.0, top: 58.0, z: 3, by: 30, bx: 6, seat: "창가 테이블" },
+  gemini: { left: 45.0, top: 70.0, z: 6, by: 8, bx: 0, seat: "가운데 테이블" },
+  luna: { left: 57.0, top: 76.0, z: 7, by: 8, bx: 0, seat: "러그 테이블" },
+  sola: { left: 66.0, top: 62.0, z: 4, by: 70, bx: 6, seat: "러그 테이블" },
+  siu: { left: 79.0, top: 68.0, z: 6, by: 8, bx: 0, seat: "카운터" }
 };
 
 /* 방별 문구 */
@@ -1074,12 +1074,12 @@ function bubbleFor(key, a) {
   if (a && a.task) return a.task;
   if ((a && a.status) === "done") return "✨ 오늘 몫 끝!";
   const idleLine = {
-    pickle: "🥒 커피 한 잔 하며 대기 중",
-    muse: "✨ 오늘 몫은 끝났어요",
-    gemini: "✨ 자료 정리하다 쉬는 중",
-    claude: "💤 조용히 기다리는 중",
+    pickle: "☕ 한 잔 하며 대기",
+    muse: "✨ 오늘 몫 끝!",
+    gemini: "✨ 잠깐 쉬는 중",
+    claude: "💤 대기 중",
     luna: "☕ 창밖 구경 중",
-    sola: "☀️ 메뉴판 보고 있어요"
+    sola: "☀️ 메뉴판 보는 중"
   };
   return idleLine[key] || "다음 지시를 기다리는 중";
 }
