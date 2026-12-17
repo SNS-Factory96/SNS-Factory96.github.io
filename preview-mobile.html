@@ -9,6 +9,9 @@
 </style>
 </head>
 <body>
-  <iframe id="f" src="https://sns-factory96.github.io/?v=m1" title="시우 스튜디오 모바일 미리보기"></iframe>
+  <iframe id="f" title="시우 스튜디오 모바일 미리보기" src="about:blank"></iframe>
+  <script>
+    document.getElementById("f").src = "https://sns-factory96.github.io/" + (location.search || "?v=1");
+  </script>
 </body>
 </html>
