@@ -2268,6 +2268,9 @@ $("revEntries").addEventListener("click", async (e) => {
 /* 화면 초기화 */
 let startView = "cafe";
 try { startView = localStorage.getItem("siu-studio-view") || "cafe"; } catch (err) { /* 무시 */ }
+/* ?view=accounts 처럼 링크로 바로 그 화면을 열 수 있게 */
+const urlView = new URLSearchParams(location.search).get("view");
+if (VIEWS.indexOf(urlView) >= 0) startView = urlView;
 fillTrackSelect();
 setView(startView);
 renderAccounts();
