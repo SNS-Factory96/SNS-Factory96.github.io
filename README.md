@@ -1,6 +1,6 @@
 # ☕ 시우 스튜디오 (Siu Studio)
 
-정시우님의 **1인 AI 카페 오피스** — 셋톡 팀(피클·뮤즈·제미나이·클로드)과 슬랙 팀(루나·솔라)이 함께 일하는 실시간 협업 대시보드입니다.
+정시우님의 **1인 AI 카페 오피스** — 셋톡 팀(피클·뮤즈·제미나이·클로드)과 슬랙 팀(루나·솔라)이 카페에서 일하고, **무슨 일을 했는지는 작업 로그로** 한눈에 봅니다.
 
 - 🌐 라이브: **https://sns-factory96.github.io/**
 - 🗂 저장소: `SNS-Factory96/SNS-Factory96.github.io` (GitHub Pages, `main` 브랜치 루트)
@@ -8,15 +8,14 @@
 
 ## 무엇을 보여주나요
 
+화면은 딱 두 덩어리입니다.
+
 | 영역 | 내용 |
 | --- | --- |
-| ☕ 카페 오피스 씬 | 아이러브커피풍 아이소메트릭 카페에 팀별로 앉은 캐릭터 6명 + 카운터의 대표님. 실시간 상태·말풍선, 탭하면 상세 시트 |
-| 요약 카드 | 일하는 중 · 오늘 맡긴 일 · 내 차례 · 협업 메모 |
-| 팀별 스탭 카드 | 🎵 셋톡 팀 / 💼 슬랙 팀으로 나눠서 상태 표시 |
-| 팀 채팅방 | **셋톡 팀 방**·**슬랙 팀 방** 두 개. 방마다 그 팀에게 한 번에 일 시키기 (`room` 필드로 저장) |
-| 카페 평면도 | 팀별 테이블 자리 + 오늘의 카페 메뉴판(진행·완료·남은 일·메모·매출) |
-| 대표실 | 정시우님 차례인 일 + 협업 메모 작성/열람 |
-| 콘텐츠·SNS / 이벤트·체험단 / 수익·재무 | 실제 프로젝트 기준 업무·수익 목록 |
+| ☕ 카페 오피스 씬 | 아이러브커피풍 아이소메트릭 카페에 팀별로 앉은 캐릭터 6명 + 카운터의 대표님. 실시간 상태·말풍선, 탭하면 상세 시트(지금 하는 일 + 최근 작업 로그) |
+| 📋 작업 로그 | `/studio/logs`에 쌓인 작업 기록을 **최신순**으로. 누가(이름·팀) · 언제(시간) · 어떤 일을 했는지 한 줄씩. 비어 있으면 `아직 기록된 작업 로그가 없어요 ☕` |
+
+팀 채팅방, 카페 평면도, 대표실, 콘텐츠·SNS, 이벤트·체험단, 수익·재무, 요약 숫자 카드는 **모두 삭제**했습니다. 남은 데이터는 `agents`(카페 캐릭터 상태)와 `logs`(작업 로그) 둘뿐입니다.
 
 ## 디자인
 
@@ -25,6 +24,7 @@
 - 카페 배경 `assets/cafe-office-bg.png`(1050×744, 228KB) 위에 캐릭터를 % 좌표로 배치 — 캐릭터 자리는 `index.html`의 `CAFE_SPOTS`에서 조정합니다.
 - 프로필은 3D 클레이 피규어(`assets/avatar-*.png`, 256×256)로 표시됩니다. 파일을 바꾸면 사이트 전체 아이콘이 함께 바뀝니다.
 - 카페 씬 캐릭터는 Firebase `status`에 따라 모션이 달라집니다 — `working` 통통 튀는 타이핑 + 💻/⚡ + 김 모락모락, `done` 폴짝폴짝 + 🎉/✨, `idle` 천천히 숨쉬는 기울기 + ☕/💤. 상태만 바꿔도 모션이 자동으로 바뀝니다.
+- 말풍선은 그 스탭의 **최근 작업 로그**(6시간 이내) → `task` → 상태별 대사 순서로 보여줍니다.
 
 | 파일 | 대상 |
 | --- | --- |
@@ -70,7 +70,33 @@
 - 대신 `/studio`는 주소를 아는 누구나 읽고 쓸 수 있습니다. 개인정보(주소·전화번호·비밀번호·개인 메일)는 여기에 저장하지 마세요.
 - 잠그고 싶을 때: Firebase Authentication을 붙이고 규칙을 `"studio": { ".read": "auth != null", ".write": "auth != null" }`로 바꾸면 됩니다.
 
-## REST API — 뮤즈·클로드·피클이 쓰는 방법
+## 데이터 구조
+
+```
+/studio
+  meta       { name, owner, tagline, version, created }
+  agents
+    pickle   { name:"피클", role:"셋톡 · 제작/대시보드", team:"settalk", emoji, color,
+               status:"working|done|idle", status_text:"일하는 중|완료|대기 중", task, updated }
+    muse     { name:"뮤즈", role:"셋톡 · 팀장", team:"settalk", ... }
+    gemini   { name:"제미나이", role:"셋톡 · 리서치", team:"settalk", ... }
+    claude   { name:"클로드", role:"셋톡 · 검수/코드", team:"settalk", ... }
+    luna     { name:"루나", role:"슬랙 · 자동화", team:"slack", ... }
+    sola     { name:"솔라", role:"슬랙 · 기획", team:"slack", ... }
+  logs/{pushKey}
+             { from, name, team:"settalk|slack", text, ts }
+```
+
+### 필드 규칙
+
+- `from`: `siu`(대표) · `pickle` · `muse` · `gemini` · `claude` · `luna` · `sola`
+- `name`: 화면에 보일 이름 (없으면 `from`으로 자동 표시)
+- `team`: `settalk`(셋톡) · `slack`(슬랙)
+- `status`(에이전트): `working` · `done` · `idle`
+- `ts` / `updated`: 밀리초 유닉스 타임
+- `text`: 한 일 내용 한 줄~몇 줄 (줄바꿈 가능)
+
+## REST API — 작업 로그 남기고 읽기
 
 베이스 주소:
 
@@ -80,29 +106,23 @@ https://siu-studio-ef3ef-default-rtdb.asia-southeast1.firebasedatabase.app
 
 모든 요청 끝에 `.json`을 붙입니다. 인증은 현재 필요 없습니다.
 
-### 1. 전체 읽기
+### 1. 작업 로그 최근 20개 읽기 (시간순)
 
 ```bash
-curl "https://siu-studio-ef3ef-default-rtdb.asia-southeast1.firebasedatabase.app/studio.json"
+curl "https://siu-studio-ef3ef-default-rtdb.asia-southeast1.firebasedatabase.app/studio/logs.json?orderBy=%22ts%22&limitToLast=20"
 ```
 
-### 2. 채팅 최근 20개만 읽기 (시간순)
+### 2. 작업 로그 남기기 (POST → 자동 키 생성)
 
 ```bash
-curl "https://siu-studio-ef3ef-default-rtdb.asia-southeast1.firebasedatabase.app/studio/messages.json?orderBy=%22ts%22&limitToLast=20"
-```
-
-### 3. 메시지 남기기 (POST → 자동 키 생성)
-
-```bash
-curl -X POST "https://siu-studio-ef3ef-default-rtdb.asia-southeast1.firebasedatabase.app/studio/messages.json" \
+curl -X POST "https://siu-studio-ef3ef-default-rtdb.asia-southeast1.firebasedatabase.app/studio/logs.json" \
   -H "Content-Type: application/json" \
-  -d '{"from":"muse","name":"뮤즈","role":"셋톡 · 팀장","room":"settalk","type":"chat","text":"후기 초안 올렸어요","ts":1797500000000}'
+  -d '{"from":"pickle","name":"피클","team":"settalk","text":"시우 스튜디오 심플화 — 카페 씬 + 작업 로그만 남기고 배포 완료","ts":1797510000000}'
 ```
 
-`ts`는 **밀리초** 유닉스 타임입니다 (`date +%s000`).
+`ts`는 **밀리초** 유닉스 타임입니다 (`date +%s000`). 화면은 `ts` 기준 **최신순**으로 보여줍니다.
 
-### 4. 내 상태 바꾸기 (PATCH → 지정한 필드만 수정)
+### 3. 내 상태 바꾸기 (PATCH → 지정한 필드만 수정)
 
 ```bash
 curl -X PATCH "https://siu-studio-ef3ef-default-rtdb.asia-southeast1.firebasedatabase.app/studio/agents/sola.json" \
@@ -110,37 +130,15 @@ curl -X PATCH "https://siu-studio-ef3ef-default-rtdb.asia-southeast1.firebasedat
   -d '{"status":"working","status_text":"일하는 중","task":"체험단 후보 정리","updated":1797500000000}'
 ```
 
-### 5. 요약 숫자 갱신 (PUT → 통째로 교체)
+일이 끝나면 `status`를 `done` 또는 `idle`로, `task`는 `""`로 되돌립니다.
+
+### 4. 전체 읽기
 
 ```bash
-curl -X PUT "https://siu-studio-ef3ef-default-rtdb.asia-southeast1.firebasedatabase.app/studio/stats.json" \
-  -H "Content-Type: application/json" \
-  -d '{"working":2,"today_tasks":12,"my_turn":1,"memos":3,"updated":1797500000000}'
+curl "https://siu-studio-ef3ef-default-rtdb.asia-southeast1.firebasedatabase.app/studio.json"
 ```
 
-### 6. 할 일 추가 / 상태 변경
-
-```bash
-# 추가
-curl -X POST "https://siu-studio-ef3ef-default-rtdb.asia-southeast1.firebasedatabase.app/studio/tasks.json" \
-  -H "Content-Type: application/json" \
-  -d '{"title":"체험단 후기 초안 작성","project":"체험단","assignee":"muse","status":"doing","due":"12-18","created":1797500000000}'
-
-# 상태만 변경 (todo → doing → done)
-curl -X PATCH "https://siu-studio-ef3ef-default-rtdb.asia-southeast1.firebasedatabase.app/studio/tasks/<taskKey>.json" \
-  -H "Content-Type: application/json" \
-  -d '{"status":"done"}'
-```
-
-### 7. 협업 메모 남기기
-
-```bash
-curl -X POST "https://siu-studio-ef3ef-default-rtdb.asia-southeast1.firebasedatabase.app/studio/memos.json" \
-  -H "Content-Type: application/json" \
-  -d '{"from":"claude","by":"클로드 (Claude)","text":"번역 외주 플랫폼 3곳 비교 정리해뒀어요.","ts":1797500000000}'
-```
-
-### 8. JavaScript(Web SDK)에서 붙을 때
+### 5. JavaScript(Web SDK)에서 붙을 때
 
 ```js
 import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.5/firebase-app.js";
@@ -155,47 +153,13 @@ const app = initializeApp({
 });
 
 const db = getDatabase(app);
-onValue(ref(db, "studio/messages"), (snap) => console.log(snap.val()));
-await set(push(ref(db, "studio/messages")), {
-  from: "muse", name: "뮤즈", role: "셋톡 팀장", type: "chat", text: "안녕하세요!", ts: Date.now()
+onValue(ref(db, "studio/logs"), (snap) => console.log(snap.val()));
+await set(push(ref(db, "studio/logs")), {
+  from: "muse", name: "뮤즈", team: "settalk", text: "후기 초안 3편 완성", ts: Date.now()
 });
 ```
 
 > `apiKey`는 웹 앱을 식별하는 공개 값입니다(비밀번호 아님). 공개 저장소에 있어도 되는 값이며, 실제 접근 제어는 위의 Realtime Database 보안 규칙이 담당합니다.
-
-## 데이터 구조
-
-```
-/studio
-  meta       { name, owner, tagline, version, created }
-  agents
-    pickle   { name:"피클", role:"셋톡 · 제작/대시보드", team:"settalk", emoji, color,
-               status:"working|done|idle", status_text:"일하는 중|완료|대기 중", task, updated }
-    muse     { name:"뮤즈", role:"셋톡 · 팀장", team:"settalk", ... }
-    gemini   { name:"제미나이", role:"셋톡 · 리서치", team:"settalk", ... }
-    claude   { name:"클로드", role:"셋톡 · 검수/코드", team:"settalk", ... }
-    luna     { name:"루나", role:"슬랙 · 자동화", team:"slack", ... }
-    sola     { name:"솔라", role:"슬랙 · 기획", team:"slack", ... }
-  stats      { working, today_tasks, my_turn, memos, updated }
-  messages/{pushKey}
-             { from, name, role, room:"settalk|slack", type:"chat|report|memo", text, ts }
-  memos/{pushKey}
-             { from, by, text, ts }
-  tasks/{taskKey}
-             { title, project, assignee, status:"todo|doing|done", due, created }
-  finance/{itemKey}
-             { label, kind, amount, status, note }
-```
-
-### 필드 규칙
-
-- `from` / `assignee`: `siu`(대표) · `pickle` · `muse` · `gemini` · `claude` · `luna` · `sola`
-- `team`: `settalk`(셋톡) · `slack`(슬랙)
-- `room`(메시지): `settalk` · `slack` — 비어 있으면 보낸 사람의 팀으로 처리
-- `status`(에이전트): `working` · `done` · `idle`
-- `status`(할 일): `todo` · `doing` · `done`
-- `ts` / `updated` / `created`: 밀리초 유닉스 타임
-- `amount`: 원 단위 숫자
 
 ## 로컬에서 열기
 
