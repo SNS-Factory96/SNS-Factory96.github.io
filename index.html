@@ -881,7 +881,7 @@ function renderChrome() {
     "셋톡 " + membersOf("settalk").length + " · 슬랙 " + membersOf("slack").length +
     (working > 0 ? " · 일하는 중 " + working + "명" : " · 지금은 한가해요 ☕");
   $("cafeLive").textContent = state.connected ? "LIVE" : "OFFLINE";
-  $("logCount").textContent = logN ? logN + "건" : "아직 없음";
+  $("logCount").textContent = logN ? "전체 " + logN + "건" : "아직 없음";
   $("footUpdate").textContent = state.connected ? "🟢 실시간 동기화 중" : "⚪ 오프라인 데이터";
 }
 
