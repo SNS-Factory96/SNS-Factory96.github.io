@@ -150,8 +150,8 @@ curl -X POST "https://siu-studio-ef3ef-default-rtdb.asia-southeast1.firebasedata
   -H "Content-Type: application/json" \
   -d '{"target":"settalk","text":"오늘 블로그 글 1편 써줘","ts":1797510000000,"status":"pending"}'
 
-# 처리 완료로 바꾸기 (화면의 대기 칩이 사라짐)
-curl -X PATCH "https://siu-studio-ef3ef-default-rtdb.asia-southeast1.firebasedatabase.app/studio/commands/-P934DSqRqG1BrVfSC3c.json" \
+# 처리 완료로 바꾸기 (화면의 대기 칩이 사라짐) — {pushKey} 자리에 위에서 받은 키
+curl -X PATCH "https://siu-studio-ef3ef-default-rtdb.asia-southeast1.firebasedatabase.app/studio/commands/{pushKey}.json" \
   -H "Content-Type: application/json" \
   -d '{"status":"done"}'
 
