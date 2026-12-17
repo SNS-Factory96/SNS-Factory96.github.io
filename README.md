@@ -39,6 +39,8 @@
 
 재배포는 `sh deploy.sh "메모"` — `index.html`·`README.md`·`assets/*.png`가 함께 올라갑니다.
 
+> 아바타 파일을 새로 바꿀 때는 `index.html`의 `assets/avatar-*.png?v=3` 숫자를 올려 주세요. GitHub Pages가 이미지를 10분간 캐시하기 때문에, 숫자를 올려야 보는 사람 화면에 바로 새 그림이 나옵니다.
+
 ## Firebase
 
 | 항목 | 값 |
