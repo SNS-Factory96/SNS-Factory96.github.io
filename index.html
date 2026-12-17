@@ -164,7 +164,7 @@
   }
 
   .char {
-    position: absolute; width: 14.6%; padding: 0; margin: 0; border: 0; background: none;
+    position: absolute; width: 11%; padding: 0; margin: 0; border: 0; background: none;
     transform: translate(-50%, -100%); cursor: pointer; font-family: inherit; line-height: 1;
     -webkit-appearance: none; appearance: none; z-index: 3;
   }
@@ -185,8 +185,8 @@
     50% { transform: translateY(-5%); }
   }
   .char .bub {
-    position: absolute; left: 50%; bottom: calc(100% + 3.5%); transform: translateX(-50%);
-    width: max-content; max-width: 168%; z-index: 2;
+    position: absolute; left: 50%; bottom: calc(100% + var(--by, 6%)); transform: translateX(-50%);
+    width: max-content; max-width: 196%; z-index: 2;
     background: #fff; color: #1f4a43; border: 1px solid #eaf7f3; border-radius: 11px;
     padding: .38em .62em; font-size: clamp(8.5px, 1.98cqw, 11.5px); line-height: 1.35;
     font-weight: 700; text-align: center; letter-spacing: -.2px;
@@ -878,11 +878,11 @@ const NAMES = {
 
 /* 카페 안 자리 (%) — left/top 은 캐릭터 발끝 위치, z 는 겹침 순서 */
 const CAFE_SPOTS = {
-  muse:   { left: 34.4, top: 57.6, z: 3, seat: "창가 테이블" },
-  luna:   { left: 23.2, top: 65.6, z: 4, seat: "화분 옆 테이블" },
-  claude: { left: 50.6, top: 77.4, z: 6, seat: "가운데 테이블" },
-  sola:   { left: 62.2, top: 66.4, z: 4, seat: "러그 테이블" },
-  siu:    { left: 76.4, top: 68.2, z: 5, seat: "카운터" }
+  muse:   { left: 41.5, top: 49.6, z: 2, by: 30, seat: "창가 테이블" },
+  luna:   { left: 28.4, top: 57.2, z: 3, by: 6, seat: "화분 옆 테이블" },
+  sola:   { left: 58.4, top: 59.4, z: 4, by: 34, seat: "러그 테이블" },
+  claude: { left: 46.8, top: 70.2, z: 5, by: 8, seat: "가운데 테이블" },
+  siu:    { left: 75.4, top: 67.6, z: 6, by: 12, seat: "카운터" }
 };
 
 let fb = null; // { db, ref, onValue, push, set, runTransaction }
@@ -1013,7 +1013,7 @@ function renderScene() {
     return '<button type="button" class="char ' + (isCeo ? "ceo " : "") + "s-" + st.cls + '"'
       + ' data-key="' + esc(k) + '"'
       + ' style="left:' + spot.left + "%;top:" + spot.top + "%;z-index:" + spot.z
-      + ";--d:" + (3.1 + i * 0.43).toFixed(2) + "s;--dl:" + (i * 0.24).toFixed(2) + 's"'
+      + ";--d:" + (3.1 + i * 0.43).toFixed(2) + "s;--dl:" + (i * 0.24).toFixed(2) + "s;--by:" + (spot.by || 6) + "%" + '"'
       + ' aria-label="' + esc(nm + " · " + st.label + " · " + bub) + '">'
       + '<span class="bub">' + esc(bub) + "</span>"
       + '<span class="av"><img src="' + esc(avatarOf(k)) + '" alt="' + esc(nm) + '"'
