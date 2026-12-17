@@ -568,6 +568,8 @@
     .char .bub { font-size: 8px; padding: .38em .52em; max-width: 230%; }
     .char .tchip { font-size: 7px; padding: .2em .45em; }
     .char .stbadge { font-size: 7px; }
+    /* 좁은 화면에서는 쉬는 중인 캐릭터의 말풍선은 감춰서 씬을 깔끔하게 (일하는 중·완료만 표시) */
+    .char.s-idle .bub { display: none; }
   }
 </style>
 </head>
@@ -587,6 +589,7 @@
         <img src="assets/avatar-pickle.png?v=3" alt="피클" />
         <img src="assets/avatar-muse.png?v=3" alt="뮤즈" />
         <img src="assets/avatar-gemini.png?v=3" alt="제미나이" />
+        <img src="assets/avatar-luna.png?v=3" alt="루나" />
         <img src="assets/avatar-sola.png?v=3" alt="솔라" />
       </span>
       <span class="hb-live"><span class="dot"></span>함께 있는 스탭 <b><span id="liveCount">5</span>명</b></span>
