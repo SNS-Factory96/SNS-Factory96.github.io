@@ -591,7 +591,8 @@
   .track-card > summary:focus-visible { outline: 2px solid var(--teal-500); outline-offset: -2px; }
   .tk-emoji {
     width: 36px; height: 36px; flex: 0 0 36px; border-radius: 12px; display: grid; place-items: center;
-    font-size: 18px; background: linear-gradient(140deg, #f4fffb, #e8f9f3); border: 1px solid #e0f4ee;
+    font-size: 14px; font-weight: 800; letter-spacing: -.6px; color: #0d9488;
+    background: linear-gradient(140deg, #f4fffb, #e8f9f3); border: 1px solid #e0f4ee;
   }
   .tk-title { min-width: 0; flex: 1; }
   .tk-title b { display: block; font-size: 13px; color: var(--teal-900); letter-spacing: -.35px; }
@@ -678,6 +679,11 @@
   .cmp-row { border: 1px solid #eaf7f3; border-radius: 16px; padding: 11px 12px 12px; margin-bottom: 9px; background: #fff; }
   .cmp-head { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
   .cmp-head .e { font-size: 14px; }
+  .cmp-head .mk {
+    display: inline-grid; place-items: center; min-width: 24px; height: 22px; padding: 0 5px;
+    border-radius: 8px; background: #eefaf6; border: 1px solid #d9f2eb;
+    font-size: 10px; font-weight: 800; color: #0f766e; letter-spacing: -.4px;
+  }
   .cmp-head b { font-size: 12.5px; color: var(--teal-900); letter-spacing: -.3px; }
   .cmp-head .tk-state { margin-left: auto; }
   .cmp-bars { margin-top: 9px; display: flex; flex-direction: column; gap: 5px; }
@@ -829,7 +835,7 @@
   <!-- v4 · 화면 내비 (카페 & 로그 / 계정·운영 / 수익 비교) -->
   <nav class="nav3" id="nav3" role="tablist" aria-label="스튜디오 화면 선택">
     <button type="button" role="tab" data-view="cafe" aria-selected="true">☕ 카페 &amp; 로그</button>
-    <button type="button" role="tab" data-view="accounts" aria-selected="false">🗂️ 계정·운영</button>
+    <button type="button" role="tab" data-view="accounts" aria-selected="false">📁 계정·운영</button>
     <button type="button" role="tab" data-view="revenue" aria-selected="false">💰 수익 비교</button>
   </nav>
 
@@ -913,7 +919,7 @@
   <section class="view" id="view-accounts" hidden>
     <section class="card" aria-label="주제별 계정과 운영 구조">
       <div class="card-head">
-        <h2>🗂️ <b>주제별 계정 · 운영 구조</b></h2>
+        <h2>📁 <b>주제별 계정 · 운영 구조</b></h2>
         <div class="head-actions"><span class="pill-ghost" id="accSummary">불러오는 중</span></div>
       </div>
       <p class="log-sub">계정은 주제별로 갈라 두고, 각 트랙을 어떻게 돌리는지 봅니다</p>
@@ -1031,7 +1037,6 @@
         "label": "Track 1",
         "name": "개인 · 쇼핑 · 체험단",
         "short": "개인·쇼핑",
-        "emoji": "🛍️",
         "state": "live",
         "stateText": "매일 가동",
         "owner": "isope654@naver.com",
@@ -1130,7 +1135,8 @@
             "label": "07:30 체험단 · 퀴즈 루틴",
             "state": "live"
           }
-        ]
+        ],
+        "mark": "1"
       },
       "t2": {
         "id": "t2",
@@ -1138,7 +1144,6 @@
         "label": "Track 2",
         "name": "국제무역사 · 영어",
         "short": "국제무역사",
-        "emoji": "📚",
         "state": "live",
         "stateText": "매일 20:00 발행",
         "owner": "un.realty.96@gmail.com",
@@ -1201,7 +1206,8 @@
             "label": "20:00 스레드 자동 발행",
             "state": "live"
           }
-        ]
+        ],
+        "mark": "2"
       },
       "t3a": {
         "id": "t3a",
@@ -1209,7 +1215,6 @@
         "label": "Track 3-A",
         "name": "한입 브리핑 (금융 · IT · 부동산)",
         "short": "한입 브리핑",
-        "emoji": "📰",
         "state": "wait",
         "stateText": "첫 글 대기",
         "owner": "siu.luna.sns1@gmail.com",
@@ -1272,7 +1277,8 @@
             "label": "브리핑 자동 발행 (첫 글 대기)",
             "state": "wait"
           }
-        ]
+        ],
+        "mark": "3A"
       },
       "t3b": {
         "id": "t3b",
@@ -1280,7 +1286,6 @@
         "label": "Track 3-B",
         "name": "AI 업무 자동화 (셋톡 팀)",
         "short": "AI 자동화",
-        "emoji": "🤖",
         "state": "prep",
         "stateText": "리뉴얼 중",
         "owner": "sola.snsfactory@gmail.com",
@@ -1344,7 +1349,8 @@
             "label": "Gumroad $9 상품 게시",
             "state": "live"
           }
-        ]
+        ],
+        "mark": "3B"
       }
     }
   },
@@ -1989,7 +1995,7 @@ function trackCard(k, t, open) {
 
   return '<details class="card track-card" data-track="' + esc(k) + '"' + (open ? " open" : "") + ">"
     + "<summary>"
-    + '<span class="tk-emoji">' + esc(t.emoji || "•") + "</span>"
+    + '<span class="tk-emoji">' + esc(t.mark || t.no || "•") + "</span>"
     + '<span class="tk-title"><b>' + esc(t.label || ("Track " + (t.no || ""))) + " · " + esc(t.name || k) + "</b>"
     + "<small>" + esc(t.owner || "") + (t.team ? " · " + esc(t.team) : "") + "</small></span>"
     + '<span class="tk-state ' + esc(t.state || "live") + '">' + esc(t.stateText || "") + "</span>"
@@ -2021,7 +2027,7 @@ function renderAccounts() {
   const strip = $("accStrip");
   if (strip) {
     strip.innerHTML = tracks.map(([k, t]) =>
-      '<button type="button" data-jump="' + esc(k) + '">' + esc(t.emoji || "•") + " "
+      '<button type="button" data-jump="' + esc(k) + '">'
       + esc(t.short || t.name || k) + ' <span class="n">' + Object.keys(t.accounts || {}).length + "</span></button>").join("");
   }
   const box = $("accTracks");
@@ -2054,7 +2060,7 @@ function fillTrackSelect() {
   if (sel.options.length === tracks.length) return;
   const cur = sel.value;
   sel.innerHTML = tracks.map(([k, t]) =>
-    '<option value="' + esc(k) + '">' + esc(t.emoji || "•") + " " + esc(t.label || ("Track " + (t.no || ""))) + " · "
+    '<option value="' + esc(k) + '">' + esc(t.label || ("Track " + (t.no || ""))) + " · "
     + esc(t.short || t.name || k) + "</option>").join("");
   if (cur) sel.value = cur;
 }
@@ -2116,7 +2122,7 @@ function renderRevenue() {
         + esc(won(x.monthly)) + "</span></div>").join("");
       const pc = (t.pending || []).length;
       return '<div class="cmp-row">'
-        + '<div class="cmp-head"><span class="e">' + esc(t.emoji || "•") + "</span><b>" + esc(t.short || t.name || k) + "</b>"
+        + '<div class="cmp-head"><span class="mk">' + esc(t.mark || t.no || "•") + "</span><b>" + esc(t.short || t.name || k) + "</b>"
         + '<span class="tk-state ' + esc(t.state || "live") + '">' + esc(t.stateText || "") + "</span></div>"
         + '<div class="cmp-bars">'
         + '<div class="row exp"><span class="lb">기대</span><span class="tr"><span class="fl" style="width:'
@@ -2146,7 +2152,7 @@ function renderRevenue() {
     } else {
       box.innerHTML = list.map((e) => {
         const t = tracksData().find((x) => x[0] === e.track);
-        const tn = t ? (t[1].emoji || "•") + " " + (t[1].short || t[1].name) : "트랙 없음";
+        const tn = t ? "Track " + (t[1].mark || t[1].no || "") + " · " + (t[1].short || t[1].name) : "트랙 없음";
         return '<div class="ent"><div class="eb">'
           + '<div class="e1"><b>' + esc(e.title || "수익") + "</b>"
           + '<span class="type-chip ' + esc(e.type || "cash") + '">' + esc(TYPE_LABEL[e.type] || TYPE_LABEL.cash) + "</span></div>"
