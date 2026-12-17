@@ -1,6 +1,6 @@
 # ☕ 시우 스튜디오 (Siu Studio)
 
-정시우님의 **1인 AI 카페 오피스** — 셋톡 팀(피클·뮤즈·제미나이·클로드)과 슬랙 팀(루나·솔라)이 카페에서 일하고, **무슨 일을 했는지는 작업 로그로** 한눈에 봅니다.
+정시우님의 **1인 AI 카페 오피스** — 셋톡 팀(피클·뮤즈·제미나이)과 슬랙 팀(루나·솔라)이 카페에서 일하고, **무슨 일을 했는지는 작업 로그로** 한눈에 봅니다.
 
 - 🌐 라이브: **https://sns-factory96.github.io/**
 - 🗂 저장소: `SNS-Factory96/SNS-Factory96.github.io` (GitHub Pages, `main` 브랜치 루트)
@@ -12,9 +12,9 @@
 
 | 영역 | 내용 |
 | --- | --- |
-| ☕ 카페 오피스 씬 | 아이러브커피풍 아이소메트릭 카페에 팀별로 앉은 캐릭터 6명 + 카운터의 대표님. 실시간 상태·말풍선, 탭하면 상세 시트(지금 하는 일 + 최근 작업 로그) |
+| ☕ 카페 오피스 씬 | 아이러브커피풍 아이소메트릭 카페에 팀별로 앉은 스탭 5명(셋톡 3 · 슬랙 2) + 카운터의 대표님. 실시간 상태·말풍선, 탭하면 상세 시트(지금 하는 일 + 최근 작업 로그) |
 | 👑 대표 지시하기 | `🎵 셋톡 방으로` / `💼 슬랙으로` 스위치 + 한 줄 입력 + `보내기`. 보내면 `/studio/commands`에 `status:"pending"`으로 쌓이고, 전달 대기 중인 지시는 입력창 아래 작은 칩으로 보입니다(처리되어 `status:"done"`이 되면 사라짐) |
-| 📋 작업 로그 | `/studio/logs`에 쌓인 작업 기록을 **최신순**으로. 누가(이름·팀) · 언제(시간) · 어떤 일을 했는지 한 줄씩. 비어 있으면 `아직 기록된 작업 로그가 없어요 ☕` |
+| 📋 작업 로그 | `/studio/logs`에 쌓인 작업 기록을 **🎵 셋톡 / 💼 슬랙 2탭**으로 나눠서. 탭마다 건수 배지가 붙고, 고른 탭의 기록만 **최신순**으로 보입니다. 누가(이름·팀) · 언제(시간) · 어떤 일을 했는지 한 줄씩. 비어 있으면 `아직 셋톡 작업 로그가 없어요 ☕` |
 
 팀 채팅방, 카페 평면도, 대표실, 콘텐츠·SNS, 이벤트·체험단, 수익·재무, 요약 숫자 카드는 **모두 삭제**했습니다. 남은 데이터는 `agents`(카페 캐릭터 상태), `logs`(작업 로그), `commands`(대표 지시 큐) 셋뿐입니다.
 
@@ -22,7 +22,7 @@
 
 - 청록(teal) 테마 + 크림·우드 카페 팔레트: `#f0fdfa → #e6fffa` 배경, `#2dd4bf · #14b8a6 · #0d9488` 포인트.
 - 팀 컬러: 셋톡 `#6a56cf`(라벤더) · 슬랙 `#a4690f`(앰버).
-- 카페 배경 `assets/cafe-office-bg.png`(1050×744, 228KB) 위에 캐릭터를 % 좌표로 배치 — 캐릭터 자리는 `index.html`의 `CAFE_SPOTS`에서 조정합니다.
+- 카페 배경 `assets/cafe-bg-v3.png`(1248×832) — 딥 포레스트 그린 체크 소파·버건디 리본·크림 벽·원목 바닥의 부티크 카페(첨부 일러스트에서 팔레트를 가져와 확장). 위에 캐릭터를 % 좌표로 배치 — 캐릭터 자리는 `index.html`의 `CAFE_SPOTS`에서 조정합니다.
 - 프로필은 3D 클레이 피규어(`assets/avatar-*.png`, 256×256)로 표시됩니다. 파일을 바꾸면 사이트 전체 아이콘이 함께 바뀝니다.
 - 카페 씬 캐릭터는 Firebase `status`에 따라 모션이 달라집니다 — `working` 통통 튀는 타이핑 + 💻/⚡ + 김 모락모락, `done` 폴짝폴짝 + 🎉/✨, `idle` 천천히 숨쉬는 기울기 + ☕/💤. 상태만 바꿔도 모션이 자동으로 바뀝니다.
 - 말풍선은 그 스탭의 **최근 작업 로그**(6시간 이내) → `task` → 상태별 대사 순서로 보여줍니다.
@@ -33,10 +33,9 @@
 | `assets/avatar-luna.png` | 루나 (슬랙 · 자동화) — 에메랄드 후디 · 헤드셋 · 김 나는 커피 |
 | `assets/avatar-muse.png` | 뮤즈 (셋톡 · 팀장) — 라벤더 베레모 · 민트 헤드폰 · 클립보드 |
 | `assets/avatar-gemini.png` | 제미나이 (셋톡 · 리서치) — 하늘색 머리 · 별 머리핀 · 책과 돋보기 |
-| `assets/avatar-claude.png` | 클로드 (셋톡 · 검수/코드) — 둥근 안경 · 코랄 스웨터 · 노트북 |
 | `assets/avatar-sola.png` | 솔라 (슬랙 · 기획) — 버터 옐로 가디건 · 해 머리핀 · 크루아상과 커피 |
 | `assets/avatar-siu.png` | 대표 정시우 — 3D 클레이 버전 (업로드 이미지 기반) |
-| `assets/cafe-office-bg.png` | 카페 오피스 배경 |
+| `assets/cafe-bg-v3.png` | 카페 오피스 배경 (딥 그린 · 버건디 · 크림 · 원목) |
 
 재배포는 `sh deploy.sh "메모"` — `index.html`·`README.md`·`assets/*.png`가 함께 올라갑니다.
 
@@ -81,7 +80,6 @@
                status:"working|done|idle", status_text:"일하는 중|완료|대기 중", task, updated }
     muse     { name:"뮤즈", role:"셋톡 · 팀장", team:"settalk", ... }
     gemini   { name:"제미나이", role:"셋톡 · 리서치", team:"settalk", ... }
-    claude   { name:"클로드", role:"셋톡 · 검수/코드", team:"settalk", ... }
     luna     { name:"루나", role:"슬랙 · 자동화", team:"slack", ... }
     sola     { name:"솔라", role:"슬랙 · 기획", team:"slack", ... }
   logs/{pushKey}
@@ -92,7 +90,7 @@
 
 ### 필드 규칙
 
-- `from`: `siu`(대표) · `pickle` · `muse` · `gemini` · `claude` · `luna` · `sola`
+- `from`: `siu`(대표) · `pickle` · `muse` · `gemini` · `luna` · `sola`
 - `name`: 화면에 보일 이름 (없으면 `from`으로 자동 표시)
 - `team`: `settalk`(셋톡) · `slack`(슬랙)
 - `status`(에이전트): `working` · `done` · `idle`
@@ -160,7 +158,7 @@ curl -X PUT "https://siu-studio-ef3ef-default-rtdb.asia-southeast1.firebasedatab
   -H "Content-Type: application/json" -d 'null'
 ```
 
-- `target`이 `settalk`이면 셋톡 팀(피클·뮤즈·제미나이·클로드), `slack`이면 슬랙 팀(루나·솔라)이 처리합니다.
+- `target`이 `settalk`이면 셋톡 팀(피클·뮤즈·제미나이), `slack`이면 슬랙 팀(루나·솔라)이 처리합니다.
 - 처리한 뒤 `status`를 `done`으로 바꾸면 화면의 `전달 대기` 칩에서 빠집니다(기록은 남김).
 
 ### 5. 전체 읽기

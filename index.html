@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <title>☕ 시우 스튜디오 · 카페 오피스</title>
-<meta name="description" content="정시우님의 1인 AI 카페 오피스. 셋톡 팀(피클·뮤즈·제미나이·클로드)과 슬랙 팀(루나·솔라)이 카페에서 일하고, 대표님은 셋톡 방이나 슬랙으로 한 줄 지시를 내리고, 무슨 일을 했는지는 작업 로그로 한눈에 봅니다." />
+<meta name="description" content="정시우님의 1인 AI 카페 오피스. 셋톡 팀(피클·뮤즈·제미나이)과 슬랙 팀(루나·솔라)이 카페에서 일하고, 대표님은 셋톡 방이나 슬랙으로 한 줄 지시를 내리고, 무슨 일을 했는지는 작업 로그로 한눈에 봅니다." />
 <meta name="theme-color" content="#e6fffa" />
 <style>
   :root {
@@ -348,6 +348,29 @@
   /* ---------- 작업 로그 ---------- */
   .log-card .card-head { padding-bottom: 4px; }
   .log-sub { margin: 0; padding: 0 16px 10px; font-size: 11.5px; color: var(--muted); letter-spacing: -.2px; }
+
+  /* 작업 로그 2탭 (셋톡 / 슬랙) */
+  .log-tabs {
+    display: flex; gap: 6px; padding: 0 14px 11px;
+  }
+  .log-tabs button {
+    flex: 1 1 0; min-width: 0; display: inline-flex; align-items: center; justify-content: center; gap: 5px;
+    font-family: inherit; font-size: 12px; font-weight: 800; letter-spacing: -.3px;
+    color: #7fa39d; background: #f3fbf8; border: 1px solid #e6f5f0; border-radius: 999px;
+    padding: 7px 9px; cursor: pointer; transition: color .18s ease, background .18s ease, border-color .18s ease, box-shadow .18s ease;
+  }
+  .log-tabs button .cnt {
+    font-size: 10px; font-weight: 800; line-height: 1.5; border-radius: 999px; padding: 0 6px;
+    background: #e7f4f0; color: #7a9c96; transition: background .18s ease, color .18s ease;
+  }
+  .log-tabs button:hover { color: var(--ink-2); }
+  .log-tabs button:focus-visible { outline: 2px solid var(--teal-500); outline-offset: 2px; }
+  .log-tabs button[aria-selected="true"] { background: #fff; box-shadow: 0 4px 12px rgba(13, 148, 136, .14); }
+  .log-tabs button[data-tab="settalk"][aria-selected="true"] { color: #5b48c0; border-color: #e2d9ff; }
+  .log-tabs button[data-tab="settalk"][aria-selected="true"] .cnt { background: #ece4ff; color: #5b48c0; }
+  .log-tabs button[data-tab="slack"][aria-selected="true"] { color: #a4690f; border-color: #ffe2b0; }
+  .log-tabs button[data-tab="slack"][aria-selected="true"] .cnt { background: #ffe9c4; color: #a4690f; }
+
   .log-list { padding: 2px 12px 10px; }
   .log-day {
     display: flex; align-items: center; gap: 10px; color: var(--muted);
@@ -563,10 +586,9 @@
         <img src="assets/avatar-pickle.png?v=3" alt="피클" />
         <img src="assets/avatar-muse.png?v=3" alt="뮤즈" />
         <img src="assets/avatar-gemini.png?v=3" alt="제미나이" />
-        <img src="assets/avatar-claude.png?v=3" alt="클로드" />
         <img src="assets/avatar-sola.png?v=3" alt="솔라" />
       </span>
-      <span class="hb-live"><span class="dot"></span>함께 있는 스탭 <b><span id="liveCount">6</span>명</b></span>
+      <span class="hb-live"><span class="dot"></span>함께 있는 스탭 <b><span id="liveCount">5</span>명</b></span>
       <span class="hb-ceo">· 대표 정시우님 👑</span>
     </div>
   </header>
@@ -579,20 +601,20 @@
       <span class="sign" aria-hidden="true">☕</span>
       <div>
         <b>시우 스튜디오 카페 오피스</b>
-        <small><span id="cafeSummary">셋톡 4 · 슬랙 2 · 지금은 한가해요 ☕</span></small>
+        <small><span id="cafeSummary">셋톡 3 · 슬랙 2 · 지금은 한가해요 ☕</span></small>
       </div>
       <div class="head-actions">
         <span class="live-chip"><span class="dot"></span><span id="cafeLive">LIVE</span></span>
       </div>
     </div>
     <div class="scene" id="scene">
-      <img class="scene-bg" src="assets/cafe-office-bg.png" width="1050" height="744"
-           alt="민트빛 카페 오피스 내부 — 커피 바와 네 개의 테이블" fetchpriority="high" decoding="async" />
+      <img class="scene-bg" src="assets/cafe-bg-v3.png" width="1248" height="832"
+           alt="딥 포레스트 그린 체크 소파와 버건디 리본, 크림 벽과 원목 바닥의 포근한 부티크 카페 — 에스프레소 바와 펜던트 조명, 초록 쿠션 위의 고양이" fetchpriority="high" decoding="async" />
       <div id="sceneLayer"></div>
       <div class="scene-hint">💻 일하는 중 · 🎉 완료 · ☕ 쉬는 중 · 캐릭터를 눌러 보세요</div>
     </div>
     <div class="cafe-foot">
-      <span class="fi">🎵 셋톡 <b id="cafeSettalk">4</b></span>
+      <span class="fi">🎵 셋톡 <b id="cafeSettalk">3</b></span>
       <span class="sep">·</span>
       <span class="fi">💼 슬랙 <b id="cafeSlack">2</b></span>
       <span class="sep">·</span>
@@ -630,7 +652,15 @@
       </div>
     </div>
     <p class="log-sub">누가 · 언제 · 어떤 일을 했는지 한 줄씩 쌓여요</p>
-    <div class="log-list" id="logList">
+    <div class="log-tabs" id="logTabs" role="tablist" aria-label="작업 로그 팀 선택">
+      <button type="button" role="tab" id="tabSettalk" data-tab="settalk" aria-selected="true" aria-controls="logList">
+        <span aria-hidden="true">🎵</span> 셋톡 <b class="cnt" id="tabCntSettalk">0</b>
+      </button>
+      <button type="button" role="tab" id="tabSlack" data-tab="slack" aria-selected="false" aria-controls="logList" tabindex="-1">
+        <span aria-hidden="true">💼</span> 슬랙 <b class="cnt" id="tabCntSlack">0</b>
+      </button>
+    </div>
+    <div class="log-list" id="logList" role="tabpanel" aria-labelledby="tabSettalk">
       <div class="log-empty">
         <span class="cup">☕</span>
         <span>로그를 불러오는 중이에요…</span>
@@ -690,14 +720,13 @@ const DEMO = {
     pickle: { name: "피클", role: "셋톡 · 제작/대시보드", team: "settalk", emoji: "🥒", status: "idle", status_text: "대기 중", task: "" },
     muse: { name: "뮤즈", role: "셋톡 · 팀장", team: "settalk", emoji: "🎵", status: "idle", status_text: "대기 중", task: "" },
     gemini: { name: "제미나이", role: "셋톡 · 리서치", team: "settalk", emoji: "✨", status: "idle", status_text: "대기 중", task: "" },
-    claude: { name: "클로드", role: "셋톡 · 검수/코드", team: "settalk", emoji: "✳️", status: "idle", status_text: "대기 중", task: "" },
     luna: { name: "루나", role: "슬랙 · 자동화", team: "slack", emoji: "🌿", status: "idle", status_text: "대기 중", task: "" },
     sola: { name: "솔라", role: "슬랙 · 기획", team: "slack", emoji: "☀️", status: "idle", status_text: "대기 중", task: "" }
   },
   logs: {}
 };
 
-const AGENT_ORDER = ["pickle", "muse", "gemini", "claude", "luna", "sola"];
+const AGENT_ORDER = ["pickle", "muse", "gemini", "luna", "sola"];
 const TEAMS = {
   settalk: { label: "셋톡", emoji: "🎵", desc: "제작 · 대시보드 · 검수" },
   slack: { label: "슬랙", emoji: "💼", desc: "자동화 · 기획" }
@@ -709,7 +738,6 @@ const AVATAR = {
   muse: "assets/avatar-muse.png?v=3",
   gemini: "assets/avatar-gemini.png?v=3",
   sola: "assets/avatar-sola.png?v=3",
-  claude: "assets/avatar-claude.png?v=3",
   siu: "assets/avatar-siu.png"
 };
 const NAMES = {
@@ -717,25 +745,23 @@ const NAMES = {
   pickle: { name: "피클", role: "셋톡 · 제작/대시보드", emoji: "🥒", team: "settalk" },
   muse: { name: "뮤즈", role: "셋톡 · 팀장", emoji: "🎵", team: "settalk" },
   gemini: { name: "제미나이", role: "셋톡 · 리서치", emoji: "✨", team: "settalk" },
-  claude: { name: "클로드", role: "셋톡 · 검수/코드", emoji: "✳️", team: "settalk" },
   luna: { name: "루나", role: "슬랙 · 자동화", emoji: "🌿", team: "slack" },
   sola: { name: "솔라", role: "슬랙 · 기획", emoji: "☀️", team: "slack" }
 };
 
 /* 카페 안 자리 (%) — left/top 은 캐릭터 발끝 위치, by/bx 는 말풍선 위치 보정 */
 const CAFE_SPOTS = {
-  pickle: { left: 26.0, top: 51.0, z: 2, by: 58, bx: 0, seat: "창가 테이블" },
-  muse: { left: 14.5, top: 57.0, z: 4, by: 8, bx: 8, seat: "화분 옆 테이블" },
-  claude: { left: 36.0, top: 58.0, z: 3, by: 20, bx: 6, seat: "창가 테이블" },
-  gemini: { left: 45.0, top: 70.0, z: 6, by: 8, bx: 0, seat: "가운데 테이블" },
-  luna: { left: 57.0, top: 76.0, z: 7, by: 8, bx: 0, seat: "러그 테이블" },
-  sola: { left: 66.0, top: 62.0, z: 4, by: 70, bx: 6, seat: "러그 테이블" },
-  siu: { left: 79.0, top: 68.0, z: 6, by: 8, bx: 0, seat: "카운터" }
+  pickle: { left: 46.5, top: 59.0, z: 3, by: 8, bx: 0, seat: "바 앞 가운데" },
+  muse: { left: 38.0, top: 70.0, z: 5, by: 8, bx: 10, seat: "창가 테이블" },
+  gemini: { left: 56.0, top: 66.0, z: 5, by: 8, bx: 0, seat: "가운데 테이블" },
+  luna: { left: 47.0, top: 79.0, z: 7, by: 8, bx: 0, seat: "앞쪽 오픈 플로어" },
+  sola: { left: 64.5, top: 81.0, z: 7, by: 70, bx: 6, seat: "체크 타일 테이블" },
+  siu: { left: 80.0, top: 60.0, z: 4, by: 8, bx: 0, seat: "카운터" }
 };
 
 const state = {
   agents: {}, logs: {}, commands: {},
-  connected: false, loaded: false, sheet: null, sceneSig: ""
+  connected: false, loaded: false, sheet: null, sceneSig: "", logTab: "settalk"
 };
 
 let fb = null; // { db, ref, onValue }
@@ -832,7 +858,6 @@ function bubbleFor(key, a) {
     pickle: "☕ 한 잔 하며 대기",
     muse: "✨ 오늘 몫 끝!",
     gemini: "✨ 잠깐 쉬는 중",
-    claude: "💤 대기 중",
     luna: "☕ 창밖 구경 중",
     sola: "☀️ 메뉴판 보는 중"
   };
@@ -895,11 +920,33 @@ function renderScene() {
 function renderLogs() {
   if (!state.loaded) return;
   const box = $("logList");
-  const list = allLogs();
+  const all = allLogs();
+
+  /* 탭별 건수 배지 */
+  const cnt = { settalk: 0, slack: 0 };
+  all.forEach(([, l]) => { cnt[logTeam(l) === "slack" ? "slack" : "settalk"] += 1; });
+  $("tabCntSettalk").textContent = cnt.settalk;
+  $("tabCntSlack").textContent = cnt.slack;
+
+  /* 탭 상태 반영 */
+  const tabs = document.querySelectorAll("#logTabs button[data-tab]");
+  tabs.forEach((b) => {
+    const on = b.dataset.tab === state.logTab;
+    b.setAttribute("aria-selected", on ? "true" : "false");
+    b.tabIndex = on ? 0 : -1;
+  });
+  box.setAttribute("aria-labelledby", state.logTab === "slack" ? "tabSlack" : "tabSettalk");
+
+  const list = all.filter(([, l]) => {
+    const t = logTeam(l);
+    return state.logTab === "slack" ? t === "slack" : t !== "slack";
+  });
+
   if (!list.length) {
+    const teamName = state.logTab === "slack" ? "슬랙" : "셋톡";
     box.innerHTML = '<div class="log-empty"><span class="cup">☕</span>'
-      + "<b>아직 기록된 작업 로그가 없어요 ☕</b>"
-      + "<span>스탭이 일을 마치면 여기에 한 줄씩 쌓여요</span></div>";
+      + "<b>아직 " + teamName + " 작업 로그가 없어요 ☕</b>"
+      + "<span>" + teamName + " 스탭이 일을 마치면 여기에 한 줄씩 쌓여요</span></div>";
     return;
   }
   let html = "";
@@ -990,6 +1037,24 @@ $("sheetMask").addEventListener("click", (e) => {
 });
 document.addEventListener("keydown", (e) => {
   if (e.key === "Escape" && state.sheet) closeSheet();
+});
+
+/* ---------------- 📋 작업 로그 탭 (셋톡 / 슬랙) ---------------- */
+function setLogTab(t) {
+  state.logTab = t === "slack" ? "slack" : "settalk";
+  renderLogs();
+}
+$("logTabs").addEventListener("click", (e) => {
+  const b = e.target.closest("button[data-tab]");
+  if (b) setLogTab(b.dataset.tab);
+});
+$("logTabs").addEventListener("keydown", (e) => {
+  if (e.key !== "ArrowLeft" && e.key !== "ArrowRight") return;
+  e.preventDefault();
+  const next = state.logTab === "settalk" ? "slack" : "settalk";
+  setLogTab(next);
+  const b = $("logTabs").querySelector('button[data-tab="' + next + '"]');
+  if (b) b.focus();
 });
 
 /* ---------------- 👑 대표 지시창 ---------------- */
