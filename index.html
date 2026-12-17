@@ -190,7 +190,10 @@
   }
   .chat-head b { font-size: 13.5px; }
   .chat-head .meta { font-size: 11px; color: var(--muted); margin-left: auto; }
-  .messages { padding: 12px 14px 4px; max-height: 58vh; overflow-y: auto; }
+  .messages { padding: 12px 14px 4px; max-height: 58vh; overflow-y: auto; scrollbar-width: thin; scrollbar-color: #ccece5 transparent; }
+  .messages::-webkit-scrollbar { width: 5px; }
+  .messages::-webkit-scrollbar-thumb { background: #ccece5; border-radius: 999px; }
+  .messages::-webkit-scrollbar-track { background: transparent; }
   .day {
     display: flex; align-items: center; gap: 10px; color: var(--muted);
     font-size: 10.5px; margin: 6px 0 12px;
