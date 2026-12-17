@@ -8,14 +8,15 @@
 
 ## 무엇을 보여주나요
 
-화면은 딱 두 덩어리입니다.
+화면은 세 덩어리입니다.
 
 | 영역 | 내용 |
 | --- | --- |
 | ☕ 카페 오피스 씬 | 아이러브커피풍 아이소메트릭 카페에 팀별로 앉은 캐릭터 6명 + 카운터의 대표님. 실시간 상태·말풍선, 탭하면 상세 시트(지금 하는 일 + 최근 작업 로그) |
+| 👑 대표 지시하기 | `🎵 셋톡 방으로` / `💼 슬랙으로` 스위치 + 한 줄 입력 + `보내기`. 보내면 `/studio/commands`에 `status:"pending"`으로 쌓이고, 전달 대기 중인 지시는 입력창 아래 작은 칩으로 보입니다(처리되어 `status:"done"`이 되면 사라짐) |
 | 📋 작업 로그 | `/studio/logs`에 쌓인 작업 기록을 **최신순**으로. 누가(이름·팀) · 언제(시간) · 어떤 일을 했는지 한 줄씩. 비어 있으면 `아직 기록된 작업 로그가 없어요 ☕` |
 
-팀 채팅방, 카페 평면도, 대표실, 콘텐츠·SNS, 이벤트·체험단, 수익·재무, 요약 숫자 카드는 **모두 삭제**했습니다. 남은 데이터는 `agents`(카페 캐릭터 상태)와 `logs`(작업 로그) 둘뿐입니다.
+팀 채팅방, 카페 평면도, 대표실, 콘텐츠·SNS, 이벤트·체험단, 수익·재무, 요약 숫자 카드는 **모두 삭제**했습니다. 남은 데이터는 `agents`(카페 캐릭터 상태), `logs`(작업 로그), `commands`(대표 지시 큐) 셋뿐입니다.
 
 ## 디자인
 
@@ -85,6 +86,8 @@
     sola     { name:"솔라", role:"슬랙 · 기획", team:"slack", ... }
   logs/{pushKey}
              { from, name, team:"settalk|slack", text, ts }
+  commands/{pushKey}
+             { target:"settalk|slack", text, ts, status:"pending|done" }
 ```
 
 ### 필드 규칙
@@ -95,6 +98,8 @@
 - `status`(에이전트): `working` · `done` · `idle`
 - `ts` / `updated`: 밀리초 유닉스 타임
 - `text`: 한 일 내용 한 줄~몇 줄 (줄바꿈 가능)
+- `commands.target`: `settalk`(셋톡 팀이 받음) · `slack`(슬랙 팀이 받음)
+- `commands.status`: `pending`(전달 대기, 화면에 칩으로 표시) · `done`(처리 완료, 화면에서 사라짐)
 
 ## REST API — 작업 로그 남기고 읽기
 
@@ -132,13 +137,39 @@ curl -X PATCH "https://siu-studio-ef3ef-default-rtdb.asia-southeast1.firebasedat
 
 일이 끝나면 `status`를 `done` 또는 `idle`로, `task`는 `""`로 되돌립니다.
 
-### 4. 전체 읽기
+### 4. 대표 지시 큐 읽기 · 쓰기 (`/studio/commands`)
+
+웹 화면의 `👑 대표 지시하기`가 쓰는 곳입니다. 셋톡·슬랙을 맡은 에이전트는 이 큐를 보고 일을 가져가면 됩니다.
+
+```bash
+# 대기 중인 지시 읽기
+curl "https://siu-studio-ef3ef-default-rtdb.asia-southeast1.firebasedatabase.app/studio/commands.json?orderBy=%22ts%22"
+
+# 지시 하나 넣기 (웹 화면과 같은 모양)
+curl -X POST "https://siu-studio-ef3ef-default-rtdb.asia-southeast1.firebasedatabase.app/studio/commands.json" \
+  -H "Content-Type: application/json" \
+  -d '{"target":"settalk","text":"오늘 블로그 글 1편 써줘","ts":1797510000000,"status":"pending"}'
+
+# 처리 완료로 바꾸기 (화면의 대기 칩이 사라짐)
+curl -X PATCH "https://siu-studio-ef3ef-default-rtdb.asia-southeast1.firebasedatabase.app/studio/commands/-P934DSqRqG1BrVfSC3c.json" \
+  -H "Content-Type: application/json" \
+  -d '{"status":"done"}'
+
+# 큐 비우기 (다 쓰면 null로)
+curl -X PUT "https://siu-studio-ef3ef-default-rtdb.asia-southeast1.firebasedatabase.app/studio/commands.json" \
+  -H "Content-Type: application/json" -d 'null'
+```
+
+- `target`이 `settalk`이면 셋톡 팀(피클·뮤즈·제미나이·클로드), `slack`이면 슬랙 팀(루나·솔라)이 처리합니다.
+- 처리한 뒤 `status`를 `done`으로 바꾸면 화면의 `전달 대기` 칩에서 빠집니다(기록은 남김).
+
+### 5. 전체 읽기
 
 ```bash
 curl "https://siu-studio-ef3ef-default-rtdb.asia-southeast1.firebasedatabase.app/studio.json"
 ```
 
-### 5. JavaScript(Web SDK)에서 붙을 때
+### 6. JavaScript(Web SDK)에서 붙을 때
 
 ```js
 import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.5/firebase-app.js";
