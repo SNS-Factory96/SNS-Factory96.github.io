@@ -348,10 +348,10 @@
       </div>
     </div>
     <div class="stats">
-      <div class="stat"><div class="num" id="stWorking">2<small>/4</small></div><div class="lbl">일하는 중</div></div>
-      <div class="stat"><div class="num" id="stTasks">12</div><div class="lbl">오늘 맡긴 일</div></div>
-      <div class="stat"><div class="num" id="stTurn">1</div><div class="lbl">내 차례</div></div>
-      <div class="stat"><div class="num" id="stMemos">3</div><div class="lbl">협업 메모</div></div>
+      <div class="stat"><div class="num" id="stWorking">·</div><div class="lbl">일하는 중</div></div>
+      <div class="stat"><div class="num" id="stTasks">·</div><div class="lbl">오늘 맡긴 일</div></div>
+      <div class="stat"><div class="num" id="stTurn">·</div><div class="lbl">내 차례</div></div>
+      <div class="stat"><div class="num" id="stMemos">·</div><div class="lbl">협업 메모</div></div>
     </div>
     <div class="agents" id="agentPills"></div>
   </section>
@@ -515,7 +515,7 @@ const DEMO = {
 
 const state = {
   agents: {}, stats: {}, messages: {}, memos: {}, tasks: {}, finance: {},
-  connected: false, me: "siu"
+  connected: false, me: "siu", loaded: false
 };
 const AGENT_ORDER = ["luna", "muse", "sola", "claude"];
 const AVATAR = { luna: "av-pink", muse: "av-purple", sola: "av-amber", claude: "av-blue", siu: "av-siu" };
@@ -566,6 +566,7 @@ function agentList() {
 }
 
 function renderStats() {
+  if (!state.loaded) return;
   const agents = agentList();
   const tasks = Object.entries(state.tasks || {});
   const memos = Object.keys(state.memos || {});
@@ -594,6 +595,7 @@ function renderAgents() {
 }
 
 function renderMessages() {
+  if (!state.loaded) return;
   const box = $("messages");
   const list = Object.entries(state.messages || {}).sort(byTs);
   if (!list.length) {
@@ -830,6 +832,7 @@ document.querySelector(".tabs").addEventListener("click", (e) => {
 
     dbMod.onValue(dbMod.ref(db, "studio"), (snap) => {
       const v = snap.val() || {};
+      state.loaded = true;
       state.agents = v.agents || {};
       state.stats = v.stats || {};
       state.messages = v.messages || {};
@@ -847,6 +850,7 @@ document.querySelector(".tabs").addEventListener("click", (e) => {
       renderAll();
     }, (err) => {
       console.error(err);
+      state.loaded = true;
       $("banner").classList.add("show");
       $("banner").textContent = "실시간 DB를 읽지 못했어요 (" + (err && err.code ? err.code : "오류") + "). 아래 화면은 예비 데이터로 표시됩니다.";
       state.agents = DEMO.agents;
@@ -855,6 +859,7 @@ document.querySelector(".tabs").addEventListener("click", (e) => {
     });
   } catch (err) {
     console.error("Firebase SDK load failed", err);
+    state.loaded = true;
     state.agents = DEMO.agents;
     state.stats = DEMO.stats;
     state.messages = DEMO.messages;
