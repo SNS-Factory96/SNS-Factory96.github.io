@@ -164,7 +164,7 @@
   }
 
   .char {
-    position: absolute; width: 11%; padding: 0; margin: 0; border: 0; background: none;
+    position: absolute; width: 10.5%; padding: 0; margin: 0; border: 0; background: none;
     transform: translate(-50%, -100%); cursor: pointer; font-family: inherit; line-height: 1;
     -webkit-appearance: none; appearance: none; z-index: 3;
   }
@@ -186,12 +186,12 @@
   }
   .char .bub {
     position: absolute; left: 50%; bottom: calc(100% + var(--by, 6%)); transform: translateX(-50%);
-    width: max-content; max-width: 196%; z-index: 2;
+    width: max-content; max-width: 206%; z-index: 2;
     background: #fff; color: #1f4a43; border: 1px solid #eaf7f3; border-radius: 11px;
-    padding: .38em .62em; font-size: clamp(8.5px, 1.98cqw, 11.5px); line-height: 1.35;
+    padding: .32em .58em; font-size: clamp(8px, 1.85cqw, 11px); line-height: 1.3;
     font-weight: 700; text-align: center; letter-spacing: -.2px;
-    box-shadow: 0 6px 14px rgba(16, 60, 52, .16);
-    display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+    box-shadow: 0 5px 12px rgba(16, 60, 52, .14);
+    display: block; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
     opacity: 0; animation: pop .5s ease forwards; animation-delay: .15s;
   }
   .char .bub::after {
@@ -878,11 +878,11 @@ const NAMES = {
 
 /* 카페 안 자리 (%) — left/top 은 캐릭터 발끝 위치, z 는 겹침 순서 */
 const CAFE_SPOTS = {
-  muse:   { left: 41.5, top: 49.6, z: 2, by: 30, seat: "창가 테이블" },
-  luna:   { left: 28.4, top: 57.2, z: 3, by: 6, seat: "화분 옆 테이블" },
-  sola:   { left: 58.4, top: 59.4, z: 4, by: 34, seat: "러그 테이블" },
-  claude: { left: 46.8, top: 70.2, z: 5, by: 8, seat: "가운데 테이블" },
-  siu:    { left: 75.4, top: 67.6, z: 6, by: 12, seat: "카운터" }
+  muse:   { left: 37.6, top: 50.4, z: 2, by: 42, seat: "창가 테이블" },
+  luna:   { left: 24.6, top: 58.6, z: 3, by: 5, seat: "화분 옆 테이블" },
+  sola:   { left: 60.6, top: 59.2, z: 4, by: 44, seat: "러그 테이블" },
+  claude: { left: 49.0, top: 70.6, z: 5, by: 6, seat: "가운데 테이블" },
+  siu:    { left: 77.2, top: 66.6, z: 6, by: 8, seat: "카운터" }
 };
 
 let fb = null; // { db, ref, onValue, push, set, runTransaction }
