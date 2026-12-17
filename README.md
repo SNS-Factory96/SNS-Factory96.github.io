@@ -1,6 +1,6 @@
-# 🏢 시우 스튜디오 (Siu Studio)
+# ☕ 시우 스튜디오 (Siu Studio)
 
-정시우님의 **1인 AI 오피스** — 피클(루나)·뮤즈·솔라·클로드가 함께 일하는 실시간 협업 대시보드입니다.
+정시우님의 **1인 AI 카페 오피스** — 셋톡 팀(피클·뮤즈·제미나이·클로드)과 슬랙 팀(루나·솔라)이 함께 일하는 실시간 협업 대시보드입니다.
 
 - 🌐 라이브: **https://sns-factory96.github.io/**
 - 🗂 저장소: `SNS-Factory96/SNS-Factory96.github.io` (GitHub Pages, `main` 브랜치 루트)
@@ -10,25 +10,30 @@
 
 | 영역 | 내용 |
 | --- | --- |
+| ☕ 카페 오피스 씬 | 아이러브커피풍 아이소메트릭 카페에 팀별로 앉은 캐릭터 6명 + 카운터의 대표님. 실시간 상태·말풍선, 탭하면 상세 시트 |
 | 요약 카드 | 일하는 중 · 오늘 맡긴 일 · 내 차례 · 협업 메모 |
-| AI 비서 상태 | 루나(피클) · 뮤즈(Muse) · 솔라(Sola) · 클로드(Claude)의 실시간 상태 |
-| 사내 채팅방 | Firebase에서 실시간으로 흘러드는 대화, 하단에서 대표(나)/직원 이름으로 메시지 올리기 |
-| 전체 평면도 | AI별 책상과 진행 중인 업무, 대표실 |
+| 팀별 스탭 카드 | 🎵 셋톡 팀 / 💼 슬랙 팀으로 나눠서 상태 표시 |
+| 팀 채팅방 | **셋톡 팀 방**·**슬랙 팀 방** 두 개. 방마다 그 팀에게 한 번에 일 시키기 (`room` 필드로 저장) |
+| 카페 평면도 | 팀별 테이블 자리 + 오늘의 카페 메뉴판(진행·완료·남은 일·메모·매출) |
 | 대표실 | 정시우님 차례인 일 + 협업 메모 작성/열람 |
 | 콘텐츠·SNS / 이벤트·체험단 / 수익·재무 | 실제 프로젝트 기준 업무·수익 목록 |
 
 ## 디자인
 
-- 청록(teal) 테마: `#f0fdfa → #e6fffa` 배경 그라데이션, `#2dd4bf · #14b8a6 · #0d9488` 포인트, 둥근 필·부드러운 그림자.
+- 청록(teal) 테마 + 크림·우드 카페 팔레트: `#f0fdfa → #e6fffa` 배경, `#2dd4bf · #14b8a6 · #0d9488` 포인트.
+- 팀 컬러: 셋톡 `#6a56cf`(라벤더) · 슬랙 `#a4690f`(앰버).
+- 카페 배경 `assets/cafe-office-bg.png`(1050×744, 228KB) 위에 캐릭터를 % 좌표로 배치 — 캐릭터 자리는 `index.html`의 `CAFE_SPOTS`에서 조정합니다.
 - 프로필은 3D 클레이 아이콘(`assets/avatar-*.png`, 256×256)으로 표시됩니다. 파일을 바꾸면 사이트 전체 아이콘이 함께 바뀝니다.
 
 | 파일 | 대상 |
 | --- | --- |
-| `assets/avatar-luna.png` | 루나 (피클) — 청록 `ㄹ` 캐릭터 |
-| `assets/avatar-muse.png` | 뮤즈 (셋톡 팀장) — 라벤더 로봇 고양이 |
-| `assets/avatar-sola.png` | 솔라 (슬랙) — 노란 해 |
-| `assets/avatar-claude.png` | 클로드 (셋톡) — 안경 쓴 살구색 여우 |
-| `assets/avatar-siu.png` | 대표 정시우 — 왕관 쓴 청록 캐릭터 |
+| `assets/avatar-luna.png` | 피클 (셋톡 · 제작/대시보드) **와** 루나 (슬랙 · 자동화)가 함께 사용 |
+| `assets/avatar-muse.png` | 뮤즈 (셋톡 · 팀장) — 라벤더 로봇 고양이 |
+| `assets/avatar-gemini.png` | 제미나이 (셋톡 · 리서치) — 하늘·남색 쌍둥이 별 |
+| `assets/avatar-claude.png` | 클로드 (셋톡 · 검수/코드) — 안경 쓴 살구색 여우 |
+| `assets/avatar-sola.png` | 솔라 (슬랙 · 기획) — 노란 해 |
+| `assets/avatar-siu.png` | 대표 정시우 — 3D 클레이 버전 (업로드 이미지 기반) |
+| `assets/cafe-office-bg.png` | 카페 오피스 배경 |
 
 재배포는 `sh deploy.sh "메모"` — `index.html`·`README.md`·`assets/*.png`가 함께 올라갑니다.
 
@@ -88,7 +93,7 @@ curl "https://siu-studio-ef3ef-default-rtdb.asia-southeast1.firebasedatabase.app
 ```bash
 curl -X POST "https://siu-studio-ef3ef-default-rtdb.asia-southeast1.firebasedatabase.app/studio/messages.json" \
   -H "Content-Type: application/json" \
-  -d '{"from":"muse","name":"뮤즈","role":"셋톡 팀장","type":"chat","text":"후기 초안 올렸어요","ts":1797500000000}'
+  -d '{"from":"muse","name":"뮤즈","role":"셋톡 · 팀장","room":"settalk","type":"chat","text":"후기 초안 올렸어요","ts":1797500000000}'
 ```
 
 `ts`는 **밀리초** 유닉스 타임입니다 (`date +%s000`).
@@ -160,14 +165,16 @@ await set(push(ref(db, "studio/messages")), {
 /studio
   meta       { name, owner, tagline, version, created }
   agents
-    luna     { name:"루나", role:"피클", emoji, color, status:"working|done|idle",
-               status_text:"일하는 중|완료|대기 중", task, updated }
-    muse     { name:"뮤즈", role:"셋톡 팀장", ... }
-    sola     { name:"솔라", role:"슬랙", ... }
-    claude   { name:"클로드", role:"셋톡", ... }
+    pickle   { name:"피클", role:"셋톡 · 제작/대시보드", team:"settalk", emoji, color,
+               status:"working|done|idle", status_text:"일하는 중|완료|대기 중", task, updated }
+    muse     { name:"뮤즈", role:"셋톡 · 팀장", team:"settalk", ... }
+    gemini   { name:"제미나이", role:"셋톡 · 리서치", team:"settalk", ... }
+    claude   { name:"클로드", role:"셋톡 · 검수/코드", team:"settalk", ... }
+    luna     { name:"루나", role:"슬랙 · 자동화", team:"slack", ... }
+    sola     { name:"솔라", role:"슬랙 · 기획", team:"slack", ... }
   stats      { working, today_tasks, my_turn, memos, updated }
   messages/{pushKey}
-             { from, name, role, type:"chat|report|memo", text, ts }
+             { from, name, role, room:"settalk|slack", type:"chat|report|memo", text, ts }
   memos/{pushKey}
              { from, by, text, ts }
   tasks/{taskKey}
@@ -178,7 +185,9 @@ await set(push(ref(db, "studio/messages")), {
 
 ### 필드 규칙
 
-- `from` / `assignee`: `siu`(대표) · `luna` · `muse` · `sola` · `claude`
+- `from` / `assignee`: `siu`(대표) · `pickle` · `muse` · `gemini` · `claude` · `luna` · `sola`
+- `team`: `settalk`(셋톡) · `slack`(슬랙)
+- `room`(메시지): `settalk` · `slack` — 비어 있으면 보낸 사람의 팀으로 처리
 - `status`(에이전트): `working` · `done` · `idle`
 - `status`(할 일): `todo` · `doing` · `done`
 - `ts` / `updated` / `created`: 밀리초 유닉스 타임
