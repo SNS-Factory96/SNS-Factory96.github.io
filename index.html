@@ -2858,9 +2858,7 @@ function ddayOf(item) {
   const today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
   const days0 = Math.round((d - today) / 86400000);
   if (item.time) {
-    const tm = /^(\d{1,2}):(\d{2})$/.exec(item.time);
-    const when = new Date(d.getFullYear(), d.getMonth(), d.getDate(), tm ? Number(tm[1]) : 23, tm ? Number(tm[2]) : 59);
-    if (days0 < 0 || (days0 === 0 && now > when)) return { cls: "past", txt: "지남" };
+    if (days0 < 0) return { cls: "past", txt: "지남" };
     if (days0 === 0) return { cls: "today", txt: item.time };
     return { cls: days0 === 1 ? "soon" : "", txt: "D-" + days0 };
   }
