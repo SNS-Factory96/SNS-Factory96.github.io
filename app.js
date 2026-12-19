@@ -16,8 +16,8 @@
     },
     schedules: [
       { time: '05:00', name: '아침 체험단 체크', short: '체험단 체크', desc: '출석·체험단·이벤트' },
-      { time: '09:00', name: '한입 브리핑 발행', short: '한입 브리핑', desc: '블로그·X·카톡' },
-      { time: '13:00', name: 'AI 오토파일럿 발행', short: '오토파일럿', desc: '노션·AI 자동화 글' },
+      { time: '09:00', name: '한입 브리핑 발행', short: '한입 브리핑', desc: '단독 기획 · 유료 노션 템플릿 + Gumroad 연계 발행 · 블로그·X·카톡' },
+      { time: '13:00', name: 'AI 오토파일럿 발행', short: '오토파일럿', desc: '단독 기획 · 유료 노션 템플릿 + Gumroad 연계 발행' },
       { time: '17:00', name: '국제무역사 스레드', short: '국제무역사', desc: '스레드·인스타' },
       { time: '21:00', name: 'kove 쿠팡 추천', short: 'kove 추천', desc: '쿠팡 링크 변환' }
     ],
@@ -58,7 +58,7 @@
           { label: '한입 머니 체크리스트 $7', url: 'https://solasfactory.gumroad.com/l/exdcfg' }
         ],
         revenue: ['애드센스', '$7 Gumroad'],
-        schedule: '매일 09:00 자동 발행',
+        schedule: '매일 09:00 단독 기획 · 유료 노션 템플릿 + Gumroad 연계 발행',
         status: '블로그 · X · 카톡 3채널 발행 가동',
         bottleneck: '애드센스 심사 중 · @onebite_fin 인스타 미개설',
         badge: { text: '심사 중', tone: 'amber' },
@@ -77,7 +77,7 @@
           { label: '7일 생활 리셋 플래너 $9', url: 'https://solasfactory.gumroad.com/l/otwpwl' }
         ],
         revenue: ['애드센스', '$9 Gumroad'],
-        schedule: '매일 13:00 자동 발행',
+        schedule: '매일 13:00 단독 기획 · 유료 노션 템플릿 + Gumroad 연계 발행',
         status: '매일 1건 발행 가동',
         bottleneck: '애드센스 심사 중',
         badge: { text: '심사 중', tone: 'amber' },
