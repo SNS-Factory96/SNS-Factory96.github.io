@@ -804,6 +804,106 @@
     /* 좁은 화면에서는 쉬는 중인 캐릭터의 말풍선은 감춰서 씬을 깔끔하게 (일하는 중·완료만 표시) */
     .char.s-idle .bub { display: none; }
   }
+
+  /* ================= v5 · 오늘 할 일 & 발표 D-day ================= */
+  .today-card { border-color: #ffe3b8; background: linear-gradient(180deg, #fffdf8, #fff9ee); }
+  .today-card .card-head { padding-bottom: 4px; }
+  .today-block { padding: 0 12px 10px; }
+  .today-block + .today-block { margin-top: 2px; padding-top: 10px; border-top: 1px dashed #f1dfc0; }
+  .today-hint { margin-left: auto; font-size: 9.5px; font-weight: 700; color: #c2a26c; letter-spacing: 0; }
+  .task-list { display: flex; flex-direction: column; gap: 6px; }
+  .task-item {
+    display: flex; align-items: flex-start; gap: 9px; width: 100%; text-align: left; font-family: inherit;
+    min-height: 44px; padding: 10px 11px; cursor: pointer;
+    border: 1px solid #ffe3b8; border-radius: 14px; background: #fff;
+    transition: background .16s ease, border-color .16s ease, transform .12s ease;
+  }
+  .task-item:hover { background: #fffcf5; }
+  .task-item:active { transform: scale(.99); }
+  .task-item:focus-visible { outline: 2px solid var(--teal-500); outline-offset: 2px; }
+  .task-item .chk {
+    flex: 0 0 22px; width: 22px; height: 22px; margin-top: 1px; border-radius: 8px; display: grid; place-items: center;
+    border: 2px solid #f0c987; background: #fffaf0; color: transparent; font-size: 13px; font-weight: 800; line-height: 1;
+    transition: background .16s ease, border-color .16s ease, color .16s ease;
+  }
+  .task-item[aria-pressed="true"] .chk { background: linear-gradient(135deg, #2dd4bf, #0d9488); border-color: #14b8a6; color: #fff; }
+  .task-item .tb { flex: 1; min-width: 0; }
+  .task-item .tb b { display: block; font-size: 12.5px; color: var(--teal-900); letter-spacing: -.25px; line-height: 1.4; }
+  .task-item .tb small { display: block; margin-top: 2px; font-size: 10.5px; color: var(--muted); line-height: 1.45; overflow-wrap: anywhere; }
+  .task-item .tag { flex: 0 0 auto; font-size: 9px; font-weight: 800; border-radius: 999px; padding: 2px 7px; white-space: nowrap; color: #9a6a0f; background: #fff3d9; border: 1px solid #ffe7bc; }
+  .task-item[aria-pressed="true"] { background: #f2fdf9; border-color: #bfeee3; }
+  .task-item[aria-pressed="true"] .tb b { color: #6c9a93; text-decoration: line-through; text-decoration-color: #a9d8cf; }
+  .task-item[aria-pressed="true"] .tag { color: #0b6b5f; background: #e3fbf4; border-color: #c4f0e6; }
+
+  .dday-list { display: flex; flex-direction: column; gap: 6px; }
+  .dday-item { display: flex; align-items: center; gap: 9px; padding: 8px 10px; border: 1px solid #eaf7f3; border-radius: 14px; background: #fff; }
+  .dday-item.past { opacity: .55; }
+  .dday-item .dd-date { flex: 0 0 56px; text-align: center; }
+  .dday-item .dd-date b { display: block; font-size: 11.5px; font-weight: 800; color: var(--teal-900); letter-spacing: -.3px; white-space: nowrap; }
+  .dday-item .dd-date small { display: inline-block; margin-top: 2px; font-size: 9.5px; font-weight: 800; border-radius: 999px; padding: 1px 6px; color: #0f766e; background: #e8fdf6; white-space: nowrap; }
+  .dday-item .dd-date small.today { color: #fff; background: linear-gradient(135deg, #fb7185, #f59e0b); }
+  .dday-item .dd-date small.soon { color: #9a6a0f; background: #fff3d9; }
+  .dday-item .dd-date small.past { color: #8aa9a4; background: #eef6f4; }
+  .dday-item .dd-b { flex: 1; min-width: 0; }
+  .dday-item .dd-b b { display: block; font-size: 12px; color: #1f4a43; line-height: 1.4; letter-spacing: -.2px; }
+  .dday-item .dd-b small { display: block; margin-top: 1px; font-size: 10px; color: var(--muted); line-height: 1.4; overflow-wrap: anywhere; }
+  .dd-kind { flex: 0 0 auto; font-size: 9px; font-weight: 800; border-radius: 999px; padding: 2px 7px; white-space: nowrap; border: 1px solid transparent; color: #6d5bd0; background: #f3f0ff; border-color: #e3dcff; }
+  .dd-kind.gift { color: #6d5bd0; background: #f3f0ff; border-color: #e3dcff; }
+  .dd-kind.quiz { color: #0b6b5f; background: #e8fdf6; border-color: #c9f2e6; }
+  .dd-kind.event { color: #a4690f; background: #fff3dd; border-color: #ffe2b0; }
+  .dd-kind.auto { color: #0f5f8a; background: #e8f5ff; border-color: #c9e6fa; }
+  .today-block .empty, .sav-list .empty { font-size: 11.5px; color: var(--muted); padding: 4px 2px; }
+
+  /* ================= v5 · 수익 채널·트래픽 보드 ================= */
+  .chan-board { display: flex; flex-direction: column; gap: 9px; padding: 0 12px 8px; }
+  .chan { border: 1px solid #eaf7f3; border-radius: 16px; padding: 11px 12px 12px; background: linear-gradient(180deg, #fff, #f9fffc); }
+  .chan-head { display: flex; align-items: center; gap: 8px; }
+  .chan-em { flex: 0 0 30px; width: 30px; height: 30px; border-radius: 10px; display: grid; place-items: center; font-size: 15px; background: #f1fdf9; border: 1px solid #dcf2ec; }
+  .chan-t { flex: 1; min-width: 0; }
+  .chan-t b { display: block; font-size: 12.5px; color: var(--teal-900); letter-spacing: -.25px; }
+  .chan-t small { display: block; margin-top: 1px; font-size: 10.5px; color: var(--muted); line-height: 1.4; }
+  .chan-st { flex: 0 0 auto; font-size: 9.5px; font-weight: 800; border-radius: 999px; padding: 3px 8px; white-space: nowrap; border: 1px solid transparent; }
+  .chan-st.live { color: #0b6b5f; background: #e8fdf6; border-color: #c9f2e6; }
+  .chan-st.wait { color: #9a6a0f; background: #fff8e9; border-color: #ffe7bc; }
+  .chan-detail { margin-top: 7px; font-size: 10.5px; color: var(--ink-2); line-height: 1.5; }
+  .chan-detail b { color: var(--teal-700); }
+  .chan-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; margin-top: 8px; }
+  .chan-stats > div { border: 1px solid #eefaf6; border-radius: 12px; background: #f9fffc; padding: 7px 8px 6px; text-align: center; }
+  .chan-stats b { display: block; font-size: 13px; font-weight: 800; color: var(--teal-900); letter-spacing: -.3px; }
+  .chan-stats span { display: block; margin-top: 1px; font-size: 9px; font-weight: 700; color: var(--muted); }
+  .prod-list { margin-top: 8px; display: flex; flex-direction: column; gap: 5px; }
+  .prod { display: flex; align-items: center; gap: 8px; padding: 7px 9px; border: 1px solid #eefaf6; border-radius: 12px; background: #fff; }
+  .prod .pn { flex: 1; min-width: 0; }
+  .prod .pn b { display: block; font-size: 11.5px; color: #1f4a43; letter-spacing: -.2px; }
+  .prod .pn small { display: block; font-size: 10px; color: var(--muted); }
+  .prod .pn code { display: block; margin-top: 1px; font-size: 9.5px; color: #5f8a83; word-break: break-all; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+  .prod .pp { flex: 0 0 auto; font-size: 12px; font-weight: 800; color: #b06d0b; white-space: nowrap; }
+
+  .tr-sum { display: flex; flex-wrap: wrap; gap: 5px; padding: 0 12px 10px; }
+  .tr-chip { font-size: 10px; font-weight: 700; color: var(--ink-2); background: #f4fffb; border: 1px solid #e3f6f0; border-radius: 999px; padding: 4px 8px; }
+  .tr-chip b { color: var(--teal-700); font-weight: 800; margin-right: 3px; }
+  .tr-empty { font-size: 10.5px; color: var(--muted); padding: 2px 2px; }
+
+  .sav-list { padding: 0 12px 8px; display: flex; flex-direction: column; gap: 10px; }
+  .sav-gh { display: flex; align-items: center; gap: 6px; font-size: 10.5px; font-weight: 800; color: var(--muted); margin: 0 2px 6px; }
+  .sav-gh .n { font-size: 9.5px; font-weight: 800; color: #8fb6af; background: #eefaf6; border-radius: 999px; padding: 0 6px; }
+  .sav-item { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; padding: 8px 10px; border: 1px solid #eaf7f3; border-radius: 13px; background: #fff; margin-bottom: 5px; }
+  .sav-item.won { border-color: #bfeee3; background: #f2fdf9; }
+  .sav-item.lost { opacity: .55; }
+  .sav-b { flex: 1 1 120px; min-width: 0; }
+  .sav-b b { display: block; font-size: 11.5px; color: #1f4a43; letter-spacing: -.2px; line-height: 1.4; }
+  .sav-meta { display: flex; align-items: center; gap: 5px; flex-wrap: wrap; margin-top: 2px; font-size: 10px; color: var(--muted); }
+  .sav-in { flex: 0 0 auto; display: flex; align-items: center; gap: 4px; margin-left: auto; }
+  .sav-in input { width: 86px; font-family: inherit; font-size: 11px; color: var(--ink); border: 1.5px solid #ddf1eb; border-radius: 9px; padding: 6px 7px; background: #fff; }
+  .sav-in input:focus { outline: none; border-color: var(--teal-500); box-shadow: 0 0 0 3px rgba(45, 212, 191, .16); }
+  .sav-in button { flex: 0 0 auto; font-family: inherit; font-size: 10px; font-weight: 800; color: #fff; border: 0; border-radius: 9px; padding: 7px 8px; cursor: pointer; background: linear-gradient(135deg, #2dd4bf, #0d9488); box-shadow: 0 4px 10px rgba(13, 148, 136, .2); white-space: nowrap; }
+  .sav-in button[disabled] { opacity: .6; cursor: default; }
+  .sav-won { flex: 0 0 auto; margin-left: auto; font-size: 10px; font-weight: 800; color: #0b6b5f; white-space: nowrap; }
+
+  @media (max-width: 430px) {
+    .sav-in { width: 100%; }
+    .sav-in input { flex: 1; width: auto; min-width: 0; }
+  }
 </style>
 </head>
 <body>
@@ -814,7 +914,7 @@
       <div>
         <div class="kicker">SIU STUDIO · CAFÉ OFFICE</div>
         <h1>☕ 시우 스튜디오</h1>
-        <p class="sub">카페처럼 포근한 1인 AI 오피스 · 4개 트랙의 계정·운영과 기대↔실제 수익을 한 화면에</p>
+        <p class="sub">카페처럼 포근한 1인 AI 오피스 · 오늘 할 일과 발표 D-day, 수익·트래픽, 계정·운영을 한 화면에</p>
       </div>
     </div>
     <div class="hero-badge">
@@ -832,14 +932,31 @@
 
   <div class="banner" id="banner"></div>
 
-  <!-- v4 · 화면 내비 (카페 & 로그 / 계정·운영 / 수익 비교) -->
+  <!-- v5 · 화면 내비 (카페 & 오늘 / 수익·트래픽 / 계정·운영) -->
   <nav class="nav3" id="nav3" role="tablist" aria-label="스튜디오 화면 선택">
-    <button type="button" role="tab" data-view="cafe" aria-selected="true">☕ 카페 &amp; 로그</button>
+    <button type="button" role="tab" data-view="cafe" aria-selected="true">☕ 카페 &amp; 오늘</button>
+    <button type="button" role="tab" data-view="revenue" aria-selected="false">💰 수익·트래픽</button>
     <button type="button" role="tab" data-view="accounts" aria-selected="false">📁 계정·운영</button>
-    <button type="button" role="tab" data-view="revenue" aria-selected="false">💰 수익 비교</button>
   </nav>
 
   <section class="view" id="view-cafe">
+  <!-- 📌 오늘 시우님 할 일 & 발표 D-day (v5) -->
+  <section class="card today-card" aria-label="오늘 시우님 할 일과 발표 디데이">
+    <div class="card-head">
+      <h2>📌 <b>오늘 시우님 할 일 &amp; 발표 D-day</b></h2>
+      <div class="head-actions"><span class="pill-ghost" id="todaySummary">불러오는 중</span></div>
+    </div>
+    <p class="log-sub" id="todaySub">시우님 몫과 다가오는 발표 일정을 날짜순으로 봅니다</p>
+    <div class="today-block">
+      <div class="tk-lab">시우님 몫 <span class="n" id="taskCount">0/0</span><span class="today-hint">누르면 체크</span></div>
+      <div class="task-list" id="taskList"></div>
+    </div>
+    <div class="today-block">
+      <div class="tk-lab">다가오는 발표 · 자동 실행 <span class="n" id="ddayCount">0</span></div>
+      <div class="dday-list" id="ddayList"></div>
+    </div>
+  </section>
+
   <!-- ☕ 카페 오피스 씬 -->
   <section class="card cafe-card" aria-label="시우 스튜디오 카페 오피스">
     <div class="cafe-head">
@@ -946,6 +1063,50 @@
       <p class="note-line" id="revNote"></p>
     </section>
 
+    <!-- v5 · 수익 채널 보드 -->
+    <section class="card" aria-label="수익 채널 보드">
+      <div class="card-head">
+        <h2>💳 <b>수익 채널 보드</b></h2>
+        <div class="head-actions"><span class="pill-ghost" id="chAsOf">—</span></div>
+      </div>
+      <p class="log-sub">Gumroad · 쿠팡 파트너스 · 체험단·이벤트 절약액 — 지금 어디까지 왔는지</p>
+      <div class="chan-board" id="channelBoard"></div>
+    </section>
+
+    <!-- v5 · 체험단 · 이벤트 절약액 -->
+    <section class="card" aria-label="체험단 이벤트 절약액">
+      <div class="card-head">
+        <h2>🎁 <b>체험단 · 이벤트 절약액</b></h2>
+        <div class="head-actions"><span class="pill-ghost" id="savSummary">—</span></div>
+      </div>
+      <p class="log-sub">응모 중인 체험단·퀴즈·이벤트예요. 당첨되면 절약액을 적어 수익으로 기록하세요</p>
+      <div class="sav-list" id="savList"></div>
+      <div class="cmd-note" id="savMsg" role="status" aria-live="polite" style="margin:0 12px 14px"></div>
+    </section>
+
+    <!-- v5 · 클릭 · 전환 기록 -->
+    <section class="card" aria-label="클릭 전환 기록">
+      <div class="card-head">
+        <h2>📈 <b>클릭 · 전환 기록</b></h2>
+        <div class="head-actions"><span class="pill-ghost" id="trCount">0건</span></div>
+      </div>
+      <p class="log-sub">쿠팡 파트너스 · Gumroad · 인스타 · 링크트리의 클릭·전환 수치를 적으면 채널별로 쌓입니다</p>
+      <div class="tr-sum" id="trSummary"></div>
+      <form class="form-body" id="trForm" autocomplete="off">
+        <label class="fr" for="trChannel">채널</label>
+        <select id="trChannel"></select>
+        <div class="form-row2">
+          <div><label class="fr" for="trClicks">클릭 수</label><input id="trClicks" type="number" inputmode="numeric" min="0" step="1" placeholder="0" /></div>
+          <div><label class="fr" for="trConv">전환 (판매) 수</label><input id="trConv" type="number" inputmode="numeric" min="0" step="1" placeholder="0" /></div>
+        </div>
+        <label class="fr" for="trMemo">메모 (선택)</label>
+        <input id="trMemo" type="text" maxlength="120" placeholder="예) 인스타 @ko.ve_ 게시물 → 링크트리 클릭" />
+        <button class="form-save" id="trSave" type="submit">기록 저장</button>
+      </form>
+      <div class="cmd-note" id="trMsg" role="status" aria-live="polite" style="margin:0 12px 14px"></div>
+      <div class="ent-list" id="trLog"></div>
+    </section>
+
     <section class="card" aria-label="트랙별 기대와 실제">
       <div class="card-head"><h2>📊 <b>트랙별 기대 방법 vs 실제 수익</b></h2></div>
       <p class="log-sub">어디서 얼마를 낼 계획인지, 실제로는 얼마가 들어왔는지</p>
@@ -984,12 +1145,12 @@
     </section>
 
     <p class="note-line" style="padding-top:12px">
-      저장 위치: 기대 모델 <b>/studio/revenue/models</b> · 실제 내역 <b>/studio/revenue/entries</b>. AI 팀도 같은 곳을 읽고 써서 숫자가 같이 움직입니다.
+      저장 위치: 기대 모델 <b>/studio/revenue/models</b> · 실제 내역 <b>/studio/revenue/entries</b> · 채널 <b>/studio/revenue/channels</b> · 클릭·전환 <b>/studio/revenue/traffic</b> · 절약액 <b>/studio/revenue/savings</b>. AI 팀도 같은 곳을 읽고 써서 숫자가 같이 움직입니다.
     </p>
   </section>
 
   <footer>
-    시우 스튜디오 v4 · 카페 오피스 ☕<br />
+    시우 스튜디오 v5 · 카페 오피스 ☕<br />
     정시우님의 1인 AI 오피스 · <span id="footUpdate">실시간 동기화 준비 중</span>
   </footer>
 </div>
@@ -1022,183 +1183,255 @@
 
 <div class="toast" id="toast"></div>
 
-<!-- v4 시드 데이터 — Firebase /studio/accounts · /studio/revenue 의 기본값이자 오프라인 예비 데이터 -->
+<!-- v5 시드 데이터 — Firebase /studio/{accounts,revenue,today} 의 기본값이자 오프라인 예비 데이터 -->
 <script id="seedData" type="application/json">
 {
-  "v": 4,
-  "updated": 1797548640000,
+  "v": 5,
+  "updated": 1797678387726,
   "accounts": {
-    "v": 4,
-    "updated": 1797548640000,
     "tracks": {
       "t1": {
-        "id": "t1",
-        "no": 1,
-        "label": "Track 1",
-        "name": "개인 · 쇼핑 · 체험단",
-        "short": "개인·쇼핑",
-        "state": "live",
-        "stateText": "매일 가동",
-        "owner": "isope654@naver.com",
-        "team": "",
-        "summary": "생활비를 아끼고 현물·포인트 수익을 만드는 트랙. 매일 아침 체크리스트를 돌려 무료·고효율 체험단과 퀴즈를 신청합니다.",
         "accounts": {
-          "naver": {
-            "ic": "N",
-            "label": "네이버 · 카카오",
-            "handle": "isope654@naver.com",
-            "role": "기본 계정 · 카카오톡 '정시우' · 카카오비즈니스",
-            "status": "active",
-            "ord": 1
-          },
-          "reviewnote": {
-            "ic": "R",
-            "label": "레뷰",
-            "handle": "견광",
-            "role": "체험단 신청 · 리뷰 발행",
-            "status": "active",
-            "ord": 2
+          "08liter": {
+            "handle": "08liter.com",
+            "ic": "08",
+            "label": "공팔리터",
+            "ord": 10,
+            "role": "무료 체험단 4건 신청 · 선정 대기 (티켓 TKT-20261219-0012)",
+            "status": "wait"
           },
           "coupang": {
+            "handle": "isope654@naver.com",
             "ic": "C",
             "label": "쿠팡",
-            "handle": "isope654@naver.com",
-            "role": "쇼핑 · 파트너스 검토 전",
-            "status": "active",
-            "ord": 3
+            "ord": 3,
+            "role": "쇼핑 · 쿠팡 파트너스 개인(비사업자) 가입",
+            "status": "active"
           },
-          "oliveyoung": {
-            "ic": "O",
-            "label": "올리브영",
-            "handle": "realstory06",
-            "role": "CJ ONE · 뷰티 체험단",
-            "status": "active",
-            "ord": 4
+          "coupang_partners": {
+            "handle": "isope654@naver.com",
+            "ic": "CP",
+            "label": "쿠팡 파트너스",
+            "ord": 11,
+            "role": "등록 채널 @ko.ve_ · linktr.ee/ko.ve_ · @berealty.96 · 승인 대기",
+            "status": "wait"
+          },
+          "kove": {
+            "handle": "@ko.ve_ · kove",
+            "ic": "KV",
+            "label": "인스타그램 @ko.ve_",
+            "ord": 7,
+            "role": "주제 1번 메인 크리에이터 · 게시물 2 · 리퀴드 실버 프사",
+            "status": "active"
+          },
+          "linktree": {
+            "handle": "linktr.ee/ko.ve_",
+            "ic": "LT",
+            "label": "링크트리",
+            "ord": 8,
+            "role": "쿠팡 파트너스 상품 링크 3개 + 대가성 문구",
+            "status": "active"
           },
           "musinsa": {
+            "handle": "카카오 하렌_6",
             "ic": "M",
             "label": "무신사",
-            "handle": "카카오 하렌_6",
-            "role": "패션 체험단",
-            "status": "active",
-            "ord": 5
+            "ord": 5,
+            "role": "패션 체험단 · 앱 출석·무퀴즈 (Lv.1 웰컴)",
+            "status": "active"
+          },
+          "naver": {
+            "handle": "isope654@naver.com",
+            "ic": "N",
+            "label": "네이버 · 카카오",
+            "ord": 1,
+            "role": "기본 계정 · 카카오톡 '정시우' · 카카오비즈니스",
+            "status": "active"
+          },
+          "oliveyoung": {
+            "handle": "realstory06",
+            "ic": "O",
+            "label": "올리브영",
+            "ord": 4,
+            "role": "CJ ONE · 뷰티 체험단",
+            "status": "active"
+          },
+          "powderroom": {
+            "handle": "@si.u_99 연동",
+            "ic": "PD",
+            "label": "파우더룸",
+            "ord": 13,
+            "role": "릴스 체험단 3건 응모 · 발표 대기 (노에트 12/22 · 슬로우허밍 12/23 · 한율 12/28)",
+            "status": "wait"
+          },
+          "reviewnote": {
+            "handle": "견광",
+            "ic": "R",
+            "label": "레뷰",
+            "ord": 2,
+            "role": "체험단 신청 · 리뷰 발행 (SKT 인증 보류)",
+            "status": "active"
           },
           "taobao": {
+            "handle": "tb1321455414",
             "ic": "T",
             "label": "타오바오",
-            "handle": "tb1321455414",
+            "ord": 6,
             "role": "구매대행 소싱 · 휴대폰 SMS 로그인",
-            "status": "active",
-            "ord": 6
+            "status": "active"
+          },
+          "threads_kove": {
+            "handle": "@ko.ve_",
+            "ic": "TH",
+            "label": "스레드 @ko.ve_",
+            "ord": 9,
+            "role": "개설 중 · SMS 6자리 인증 대기",
+            "status": "wait"
+          },
+          "x_haren": {
+            "handle": "@Haren_476",
+            "ic": "X",
+            "label": "X 개인",
+            "ord": 12,
+            "role": "이디야 × 문대 생일 X 이벤트 응모 (12/22 발표)",
+            "status": "active"
           }
         },
-        "routine": {
-          "title": "매일 07:30 자동 출석 · 체험단 체크",
-          "time": "매일 07:30",
-          "auto": true,
-          "steps": [
-            "출석 체크 · 포인트 적립 (네이버 · 쿠팡 · 올리브영)",
-            "레뷰 · 무신사 신규 체험단 확인 → 무료 · 고효율만 신청",
-            "공공기관 퀴즈 · 이벤트 응모 (방송통계포털 · 국민연금 등)",
-            "당첨 · 마감 결과를 수익 대시보드에 반영"
-          ]
-        },
+        "id": "t1",
+        "label": "Track 1",
+        "mark": "1",
+        "name": "개인 · 쇼핑 · 체험단",
+        "no": 1,
+        "owner": "isope654@naver.com",
         "pending": [
           {
-            "label": "파우더룸 슬로우허밍",
-            "due": "12/23 발표",
-            "kind": "체험단"
+            "due": "12/20~23 발표",
+            "kind": "체험단",
+            "label": "공팔리터 윌슬립"
           },
           {
-            "label": "러쉬",
+            "due": "12/21~24 발표",
+            "kind": "체험단",
+            "label": "공팔리터 귀맥 2종"
+          },
+          {
+            "due": "12/22 발표",
+            "kind": "이벤트",
+            "label": "이디야 × 문대 X 이벤트"
+          },
+          {
+            "due": "12/22 발표",
+            "kind": "체험단",
+            "label": "파우더룸 노에트 치크"
+          },
+          {
+            "due": "12/22~25 발표",
+            "kind": "체험단",
+            "label": "공팔리터 수아이레"
+          },
+          {
+            "due": "12/23 발표 · 후기 12/25~27",
+            "kind": "체험단",
+            "label": "파우더룸 슬로우허밍"
+          },
+          {
+            "due": "12/23 발표",
+            "kind": "퀴즈",
+            "label": "방송통계포털 퀴즈"
+          },
+          {
             "due": "12/28 발표",
-            "kind": "체험단"
+            "kind": "체험단",
+            "label": "파우더룸 한율 쑥떡팩폼"
           },
           {
-            "label": "방송통계포털 퀴즈",
-            "due": "12/23 발표",
-            "kind": "퀴즈"
+            "due": "12/28 발표",
+            "kind": "체험단",
+            "label": "러쉬 체험단"
           },
           {
-            "label": "국민연금 웹진 퀴즈 ①",
             "due": "12/31 발표",
-            "kind": "퀴즈"
-          },
-          {
-            "label": "국민연금 웹진 퀴즈 ②",
-            "due": "12/31 발표",
-            "kind": "퀴즈"
+            "kind": "퀴즈",
+            "label": "국민연금 웹진 퀴즈 2종"
           }
         ],
         "pipelines": [
           {
             "label": "07:30 체험단 · 퀴즈 루틴",
             "state": "live"
+          },
+          {
+            "label": "쿠팡 파트너스 승인 → 클릭/수익 기록",
+            "state": "wait"
+          },
+          {
+            "label": "공팔리터 · 파우더룸 체험단 응모",
+            "state": "wait"
           }
         ],
-        "mark": "1"
-      },
-      "t2": {
-        "id": "t2",
-        "no": 2,
-        "label": "Track 2",
-        "name": "국제무역사 · 영어",
-        "short": "국제무역사",
-        "state": "live",
-        "stateText": "매일 20:00 발행",
-        "owner": "un.realty.96@gmail.com",
-        "team": "",
-        "summary": "국제무역사 공부 기록을 블로그에 쌓고, 매일 저녁 20:00에 같은 글을 스레드로 바꿔 발행합니다. 유입이 쌓이면 애드센스 · 요약 PDF로 연결됩니다.",
-        "accounts": {
-          "google": {
-            "ic": "G",
-            "label": "구글",
-            "handle": "un.realty.96@gmail.com",
-            "role": "블로거 · 스레드 운영 계정",
-            "status": "active",
-            "ord": 1
-          },
-          "blogger": {
-            "ic": "B",
-            "label": "블로거",
-            "handle": "be-reality66.blogspot.com",
-            "role": "국제무역사 글 10편 · 애드센스 준비",
-            "status": "active",
-            "ord": 2
-          },
-          "threads": {
-            "ic": "TH",
-            "label": "스레드",
-            "handle": "@berealty.96",
-            "role": "블로그 글 자동 변환 발행 (매일 20:00)",
-            "status": "active",
-            "ord": 3
-          },
-          "instagram": {
-            "ic": "IG",
-            "label": "인스타그램",
-            "handle": "@berealty.96",
-            "role": "카드뉴스 확장 예정",
-            "status": "wait",
-            "ord": 4
-          }
-        },
         "routine": {
-          "title": "매일 20:00 블로거 → 스레드 자동 변환",
-          "time": "매일 20:00",
           "auto": true,
           "steps": [
-            "블로거 2일차~ 글을 순서대로 읽어 스레드용으로 다시 쓰기",
-            "연결된 스레드(@berealty.96)에 승인 없이 자동 발행",
-            "발행 결과를 작업 로그(💼 슬랙)에 한 줄로 남기기",
-            "주 1회 애드센스 · 유입 지표 확인"
-          ]
+            "출석 체크 · 포인트 적립 (네이버 · 쿠팡 · 올리브영 · 무신사 앱)",
+            "공팔리터 · 파우더룸 · 레뷰 · 무신사 신규 체험단 확인 → 무료 · 고효율만 신청",
+            "공공기관 퀴즈 · 이벤트 응모 (방송통계포털 · 국민연금 · 이디야 등)",
+            "당첨 · 마감 결과를 수익 대시보드에 반영 · 쿠팡 파트너스 클릭/수익 기록"
+          ],
+          "time": "매일 07:30",
+          "title": "매일 07:30 자동 출석 · 체험단 체크"
         },
+        "short": "개인·쇼핑",
+        "state": "live",
+        "stateText": "매일 가동",
+        "summary": "생활비를 아끼고 현물·포인트 수익을 만드는 트랙. @ko.ve_ · 링크트리 · 쿠팡 파트너스로 트래픽을 만들고, 매일 아침 체험단 · 퀴즈를 신청합니다.",
+        "team": ""
+      },
+      "t2": {
+        "accounts": {
+          "blogger": {
+            "handle": "be-reality66.blogspot.com",
+            "ic": "B",
+            "label": "블로거",
+            "ord": 2,
+            "role": "국제무역사 글 10편 · 애드센스 준비",
+            "status": "active"
+          },
+          "google": {
+            "handle": "un.realty.96@gmail.com",
+            "ic": "G",
+            "label": "구글",
+            "ord": 1,
+            "role": "블로거 · 스레드 운영 계정",
+            "status": "active"
+          },
+          "instagram": {
+            "handle": "@berealty.96",
+            "ic": "IG",
+            "label": "인스타그램",
+            "ord": 4,
+            "role": "카드뉴스 확장 예정",
+            "status": "wait"
+          },
+          "threads": {
+            "handle": "@berealty.96",
+            "ic": "TH",
+            "label": "스레드",
+            "ord": 3,
+            "role": "블로그 글 자동 변환 발행 (매일 20:00)",
+            "status": "active"
+          }
+        },
+        "id": "t2",
+        "label": "Track 2",
+        "mark": "2",
+        "name": "국제무역사 · 영어",
+        "no": 2,
+        "owner": "un.realty.96@gmail.com",
         "pending": [
           {
-            "label": "블로거 10편 중 2일차까지 변환 완료 · 3일차 오늘 20:00 예정",
-            "due": "12/18 20:00",
-            "kind": "발행"
+            "due": "12/19 20:00",
+            "kind": "발행",
+            "label": "국제무역사 4일차 스레드 자동 발행 (@berealty.96)"
           }
         ],
         "pipelines": [
@@ -1207,245 +1440,572 @@
             "state": "live"
           }
         ],
-        "mark": "2"
+        "routine": {
+          "auto": true,
+          "steps": [
+            "블로거 2일차~ 글을 순서대로 읽어 스레드용으로 다시 쓰기",
+            "연결된 스레드(@berealty.96)에 승인 없이 자동 발행",
+            "발행 결과를 작업 로그(💼 슬랙)에 한 줄로 남기기",
+            "주 1회 애드센스 · 유입 지표 확인"
+          ],
+          "time": "매일 20:00",
+          "title": "매일 20:00 블로거 → 스레드 자동 변환"
+        },
+        "short": "국제무역사",
+        "state": "live",
+        "stateText": "매일 20:00 발행",
+        "summary": "국제무역사 공부 기록을 블로그에 쌓고, 매일 저녁 20:00에 같은 글을 스레드로 바꿔 발행합니다. 유입이 쌓이면 애드센스 · 요약 PDF로 연결됩니다.",
+        "team": ""
       },
       "t3a": {
-        "id": "t3a",
-        "no": 3,
-        "label": "Track 3-A",
-        "name": "한입 브리핑 (금융 · IT · 부동산)",
-        "short": "한입 브리핑",
-        "state": "wait",
-        "stateText": "첫 글 대기",
-        "owner": "siu.luna.sns1@gmail.com",
-        "team": "슬랙 팀 · 루나 · 솔라",
-        "summary": "매일 아침 금융 · IT · 부동산을 한 입 크기로 정리하는 브랜드. 블로그 · X · 카톡 채널로 유입을 만들고 『한입 머니 체크리스트』 PDF로 수익화합니다.",
         "accounts": {
           "google": {
+            "handle": "siu.luna.sns1@gmail.com",
             "ic": "G",
             "label": "구글",
-            "handle": "siu.luna.sns1@gmail.com",
+            "ord": 1,
             "role": "사업 공용 계정",
-            "status": "active",
-            "ord": 1
-          },
-          "wordpress": {
-            "ic": "WP",
-            "label": "워드프레스",
-            "handle": "siufinancetech.wordpress.com",
-            "role": "네이비 + 골드 리뉴얼 완료",
-            "status": "active",
-            "ord": 2
-          },
-          "x": {
-            "ic": "X",
-            "label": "X",
-            "handle": "@onebite_fin",
-            "role": "브리핑 카드 발행",
-            "status": "active",
-            "ord": 3
+            "status": "active"
           },
           "kakao": {
+            "handle": "@onebitebrief",
             "ic": "K",
             "label": "카카오톡 채널",
-            "handle": "@onebitebrief",
-            "role": "첫 소식 고정 발행 · 1:1 채팅 꺼둠",
-            "status": "active",
-            "ord": 4
-          }
-        },
-        "routine": {
-          "title": "매일 아침 브리핑 1건 + 채널 3곳 발행 (준비 중)",
-          "time": "매일 08:00 예정",
-          "auto": false,
-          "steps": [
-            "루나 · 솔라가 전날 금융 · IT · 부동산 뉴스에서 1건 선정",
-            "워드프레스 본문 → X 카드 → 카톡 소식 순서로 변환",
-            "본문 끝에 『한입 머니 체크리스트』 PDF 링크",
-            "주 1회 유입 · 구독자 수 확인"
-          ]
-        },
-        "pending": [
-          {
-            "label": "『한입 머니 체크리스트』 12p PDF — 솔라 제작 완료",
-            "due": "승인 대기",
-            "kind": "상품"
-          }
-        ],
-        "pipelines": [
-          {
-            "label": "브리핑 자동 발행 (첫 글 대기)",
-            "state": "wait"
-          }
-        ],
-        "mark": "3A"
-      },
-      "t3b": {
-        "id": "t3b",
-        "no": 3,
-        "label": "Track 3-B",
-        "name": "AI 업무 자동화 (셋톡 팀)",
-        "short": "AI 자동화",
-        "state": "prep",
-        "stateText": "리뉴얼 중",
-        "owner": "sola.snsfactory@gmail.com",
-        "team": "셋톡 팀 · 뮤즈 · 제미나이 · 피클",
-        "summary": "퇴근 뒤 시간을 되찾는 AI 업무 자동화 콘텐츠. 블로그로 유입을 만들고 Gumroad 디지털 상품($9)으로 판매합니다.",
-        "accounts": {
-          "google": {
-            "ic": "G",
-            "label": "구글",
-            "handle": "sola.snsfactory@gmail.com",
-            "role": "셋톡 팀 콘텐츠 계정",
-            "status": "active",
-            "ord": 1
+            "ord": 4,
+            "role": "소식 발행 완료 · 블로그 링크 연결 (/115658745)",
+            "status": "active"
           },
           "wordpress": {
+            "handle": "siufinancetech.wordpress.com",
             "ic": "WP",
             "label": "워드프레스",
-            "handle": "solasnsfactory.wordpress.com",
-            "role": "민트 + 차콜 리뉴얼 중",
-            "status": "wait",
-            "ord": 2
+            "ord": 2,
+            "role": "네이비 + 골드 · 「주말 30분, 고정비 다이어트」 발행 (12/19)",
+            "status": "active"
           },
-          "gumroad": {
-            "ic": "GR",
-            "label": "Gumroad",
-            "handle": "solasfactory.gumroad.com",
-            "role": "『7일 생활 리셋 플래너』 $9 판매 중",
-            "status": "active",
-            "ord": 3
+          "x": {
+            "handle": "@onebite_fin",
+            "ic": "X",
+            "label": "X",
+            "ord": 3,
+            "role": "블로그 링크 트윗 발행 완료 · status/2134070901402640757",
+            "status": "active"
           }
         },
-        "routine": {
-          "title": "주 2회 글 1편 + 상품 페이지 유지",
-          "time": "주 2회",
-          "auto": false,
-          "steps": [
-            "뮤즈 기획 → 제미나이 리서치 → 피클 제작 · 발행",
-            "블로그 글마다 Gumroad 상품 링크 넣기",
-            "새 상품: 『AI 업무 자동화 루틴 & 프롬프트 팩』 15p + 노션 템플릿 ($9 예정)",
-            "판매 · 정산 숫자는 시우님 확인 뒤 대시보드에 반영"
-          ]
-        },
+        "id": "t3a",
+        "label": "Track 3-A",
+        "mark": "3A",
+        "name": "한입 브리핑 (금융 · IT · 부동산)",
+        "no": 3,
+        "owner": "siu.luna.sns1@gmail.com",
         "pending": [
           {
-            "label": "『AI 업무 자동화 루틴 & 프롬프트 팩』 15p + 노션 템플릿 — $9 게시 대기",
-            "due": "승인 대기",
-            "kind": "상품"
+            "due": "판매 중",
+            "kind": "상품",
+            "label": "『한입 머니 체크리스트』 12p · $7 → solasfactory.gumroad.com/l/exdcfg"
           },
           {
-            "label": "Gumroad $9 판매 정산 확인 전",
-            "due": "확인 필요",
-            "kind": "정산"
+            "due": "발행 완료",
+            "kind": "글",
+            "label": "12/19 주말 30분, 고정비 다이어트 — siufinancetech.wordpress.com/2026/12/19/weekend-fixed-cost-diet/"
+          },
+          {
+            "due": "발행 완료",
+            "kind": "소식",
+            "label": "X @onebite_fin · 카카오채널 @onebitebrief 동시 발행 (12/19)"
           }
         ],
         "pipelines": [
           {
-            "label": "워드프레스 리뉴얼",
-            "state": "prep"
-          },
-          {
-            "label": "Gumroad $9 상품 게시",
+            "label": "매일 08:30 한입 브리핑 자동 발행",
             "state": "live"
           }
         ],
-        "mark": "3B"
+        "routine": {
+          "auto": true,
+          "time": "매일 08:30",
+          "title": "매일 08:30 한입 브리핑 1건 + 채널 3곳 발행 (자동)"
+        },
+        "short": "한입 브리핑",
+        "state": "live",
+        "stateText": "매일 가동",
+        "summary": "매일 아침 금융 · IT · 부동산을 한 입 크기로 정리하는 브랜드. 블로그 · X · 카톡 채널로 유입을 만들고 『한입 머니 체크리스트』 PDF로 수익화합니다.",
+        "team": "슬랙 팀 · 루나 · 솔라"
+      },
+      "t3b": {
+        "accounts": {
+          "google": {
+            "handle": "sola.snsfactory@gmail.com",
+            "ic": "G",
+            "label": "구글",
+            "ord": 1,
+            "role": "셋톡 팀 콘텐츠 계정",
+            "status": "active"
+          },
+          "gumroad": {
+            "handle": "solasfactory.gumroad.com",
+            "ic": "GR",
+            "label": "Gumroad",
+            "ord": 3,
+            "role": "solasfactory.gumroad.com · 플래너 $9(otwpwl) · 한입 머니 $7(exdcfg) · AI 오토파일럿 $9(mrmxrw) · 신한은행 정산",
+            "status": "active"
+          },
+          "wordpress": {
+            "handle": "solasnsfactory.wordpress.com",
+            "ic": "WP",
+            "label": "워드프레스",
+            "ord": 2,
+            "role": "AI 오토파일럿 · 민트 + 차콜 · 글에 Gumroad 구매 CTA 연결 완료",
+            "status": "active"
+          }
+        },
+        "id": "t3b",
+        "label": "Track 3-B",
+        "mark": "3B",
+        "name": "AI 업무 자동화 (셋톡 팀)",
+        "no": 3,
+        "owner": "sola.snsfactory@gmail.com",
+        "pending": [
+          {
+            "due": "게시 완료",
+            "kind": "상품",
+            "label": "『AI 오토파일럿』 15p + 노션 템플릿 · $9 → solasfactory.gumroad.com/l/mrmxrw"
+          },
+          {
+            "due": "확인 완료",
+            "kind": "정산",
+            "label": "Gumroad 3종 게시 · 신한은행 ******2466 정산 계좌 확인 완료 (매주 · 최소 $100)"
+          }
+        ],
+        "pipelines": [
+          {
+            "label": "매일 08:45 AI 오토파일럿 자동 발행",
+            "state": "live"
+          },
+          {
+            "label": "Gumroad 3종 게시",
+            "state": "live"
+          }
+        ],
+        "routine": {
+          "auto": true,
+          "steps": [
+            "뮤즈 기획 → 제미나이 리서치 → 루나 작성 · 발행",
+            "블로그 글마다 Gumroad 상품 링크($9) 넣기",
+            "한입 브리핑(08:30) · AI 오토파일럿(08:45) 매일 자동 발행",
+            "판매 · 정산 숫자는 시우님 확인 뒤 대시보드에 반영"
+          ],
+          "time": "매일 08:45",
+          "title": "매일 08:45 AI 오토파일럿 1건 발행 (자동)"
+        },
+        "short": "AI 자동화",
+        "state": "live",
+        "stateText": "상품 3종 게시중 · 매일 가동",
+        "summary": "퇴근 뒤 시간을 되찾는 AI 업무 자동화 콘텐츠. 블로그로 유입을 만들고 Gumroad 디지털 상품($9)으로 판매합니다.",
+        "team": "셋톡 팀 · 뮤즈 · 제미나이 · 피클"
       }
-    }
+    },
+    "updated": 1797678387726,
+    "v": 5
   },
   "revenue": {
-    "v": 4,
     "currency": "KRW",
-    "usdKrw": 1300,
-    "updated": 1797548640000,
     "note": "기대 금액은 지금 파이프라인 기준으로 계산한 월 추정치입니다. 시우님이 정한 목표가 아니니, 각 트랙의 '월 목표'를 직접 고쳐 주세요.",
     "tracks": {
       "t1": {
-        "goal": 160000,
         "basis": "체험단 협찬 3건 × 30,000 · 리뷰 원고료 1건 × 50,000 · 포인트 20,000",
+        "goal": 160000,
         "methods": [
           {
-            "label": "체험단 제품 협찬",
             "detail": "월 3건 × 30,000원 (제품 환산)",
+            "label": "체험단 제품 협찬",
             "monthly": 90000,
             "type": "product"
           },
           {
-            "label": "리뷰 원고료",
             "detail": "월 1건 × 50,000원",
+            "label": "리뷰 원고료",
             "monthly": 50000,
             "type": "cash"
           },
           {
-            "label": "포인트 · 기프티콘",
             "detail": "출석 · 퀴즈 월 20,000원",
+            "label": "포인트 · 기프티콘",
             "monthly": 20000,
             "type": "point"
           }
         ]
       },
       "t2": {
-        "goal": 70000,
         "basis": "애드센스 30,000 · 제휴 20,000 · 요약 PDF 2건 × 9,900",
+        "goal": 70000,
         "methods": [
           {
-            "label": "블로거 애드센스",
             "detail": "월 30,000원 (유입 성장 후)",
+            "label": "블로거 애드센스",
             "monthly": 30000,
             "type": "cash"
           },
           {
-            "label": "제휴 · 어필리에이트",
             "detail": "월 20,000원",
+            "label": "제휴 · 어필리에이트",
             "monthly": 20000,
             "type": "cash"
           },
           {
-            "label": "국제무역사 요약 PDF",
             "detail": "월 2건 × 9,900원",
+            "label": "국제무역사 요약 PDF",
             "monthly": 19800,
             "type": "cash"
           }
         ]
       },
       "t3a": {
-        "goal": 148000,
         "basis": "PDF 20건 × 4,900 · 금융 제휴 50,000",
+        "goal": 148000,
         "methods": [
           {
-            "label": "『한입 머니 체크리스트』 PDF",
             "detail": "월 20건 × 4,900원",
+            "label": "『한입 머니 체크리스트』 PDF",
             "monthly": 98000,
             "type": "cash"
           },
           {
-            "label": "금융 제휴 (CPA)",
             "detail": "월 50,000원",
+            "label": "금융 제휴 (CPA)",
             "monthly": 50000,
             "type": "cash"
           }
         ]
       },
       "t3b": {
-        "goal": 147000,
         "basis": "Gumroad $9 × 10건 ≈ 117,000 · 노션 템플릿 30,000",
+        "goal": 147000,
         "methods": [
           {
-            "label": "Gumroad $9 디지털 상품",
             "detail": "월 10건 × $9 ≈ 117,000원",
+            "label": "Gumroad $9 디지털 상품",
             "monthly": 117000,
             "type": "cash"
           },
           {
-            "label": "노션 템플릿 추가 판매",
             "detail": "월 30,000원",
+            "label": "노션 템플릿 추가 판매",
             "monthly": 30000,
             "type": "cash"
           }
         ]
       }
+    },
+    "updated": 1797678387726,
+    "usdKrw": 1300,
+    "v": 4,
+    "channels": {
+      "items": {
+        "coupang": {
+          "detail": "승인용 스크린샷 제출 완료 · 승인되면 링크 클릭·수수료를 기록",
+          "emoji": "🔗",
+          "headline": "@ko.ve_ · linktr.ee/ko.ve_ · @berealty.96",
+          "links": [
+            {
+              "name": "블랙야크 롱패딩",
+              "price": "155,000원",
+              "url": "https://link.coupang.com/a/jBuaFuuFSC"
+            },
+            {
+              "name": "아머렉스 3단 자동 우양산",
+              "price": "9,900원",
+              "url": "https://link.coupang.com/a/jBucHQglC8"
+            },
+            {
+              "name": "프링글스 오리지널 4개입",
+              "price": "4,920원",
+              "url": "https://link.coupang.com/a/jBud1TWGLA"
+            }
+          ],
+          "name": "쿠팡 파트너스",
+          "ord": 2,
+          "status": "승인 대기",
+          "statusCls": "wait"
+        },
+        "gumroad": {
+          "detail": "신한은행 ******2466 · 원화 정산 · 매주 정산 (최소 $100)",
+          "emoji": "🛒",
+          "headline": "디지털 상품 3종 게시중",
+          "name": "Gumroad",
+          "ord": 1,
+          "products": [
+            {
+              "name": "7일 생활 리셋 플래너",
+              "note": "12p PDF 플래너",
+              "price": "$9",
+              "url": "https://solasfactory.gumroad.com/l/otwpwl"
+            },
+            {
+              "name": "한입 머니 체크리스트",
+              "note": "12p PDF · 한입 브리핑 CTA",
+              "price": "$7",
+              "url": "https://solasfactory.gumroad.com/l/exdcfg"
+            },
+            {
+              "name": "AI 오토파일럿",
+              "note": "15p PDF + 노션 템플릿",
+              "price": "$9",
+              "url": "https://solasfactory.gumroad.com/l/mrmxrw"
+            }
+          ],
+          "status": "게시중",
+          "statusCls": "live"
+        }
+      },
+      "updated": 1797678387726,
+      "v": 1
+    },
+    "traffic": {
+      "updated": 1797678387726,
+      "v": 1
+    },
+    "savings": {
+      "items": {
+        "08l_gwimaek_bergamot": {
+          "group": "공팔리터",
+          "kind": "체험단",
+          "label": "귀맥 베르가못 바닐라",
+          "ord": 2,
+          "status": "pending",
+          "type": "product",
+          "window": "12/21~24 발표"
+        },
+        "08l_gwimaek_lavender": {
+          "group": "공팔리터",
+          "kind": "체험단",
+          "label": "귀맥 라벤더",
+          "ord": 3,
+          "status": "pending",
+          "type": "product",
+          "window": "12/21~24 발표"
+        },
+        "08l_suaire": {
+          "group": "공팔리터",
+          "kind": "체험단",
+          "label": "수아이레",
+          "ord": 4,
+          "status": "pending",
+          "type": "product",
+          "window": "12/22~25 발표"
+        },
+        "08l_willslip": {
+          "group": "공팔리터",
+          "kind": "체험단",
+          "label": "윌슬립 (블랙)",
+          "ord": 1,
+          "status": "pending",
+          "type": "product",
+          "window": "12/20~23 발표"
+        },
+        "ediya_mundae": {
+          "group": "이디야",
+          "kind": "이벤트",
+          "label": "이디야 × 문대 생일 X 이벤트 (아크릴 세트)",
+          "ord": 13,
+          "status": "pending",
+          "type": "product",
+          "window": "12/22 발표"
+        },
+        "lush": {
+          "group": "러쉬",
+          "kind": "체험단",
+          "label": "러쉬 체험단",
+          "ord": 8,
+          "status": "pending",
+          "type": "product",
+          "window": "12/28 발표"
+        },
+        "pw_hanyul": {
+          "group": "파우더룸",
+          "kind": "체험단",
+          "label": "한율 쑥떡팩폼 (올리브영 큐레이터)",
+          "ord": 7,
+          "status": "pending",
+          "type": "product",
+          "window": "12/28 발표"
+        },
+        "pw_noet": {
+          "group": "파우더룸",
+          "kind": "체험단",
+          "label": "노에트 베어 멜트 치크",
+          "ord": 5,
+          "status": "pending",
+          "type": "product",
+          "window": "12/22 발표"
+        },
+        "pw_slowhuming": {
+          "group": "파우더룸",
+          "kind": "체험단",
+          "label": "슬로우허밍",
+          "ord": 6,
+          "status": "pending",
+          "type": "product",
+          "window": "12/23 발표 · 후기 12/25~27"
+        },
+        "quiz_broadcast": {
+          "group": "퀴즈",
+          "kind": "퀴즈",
+          "label": "방송통계포털 12월 OX 퀴즈",
+          "ord": 9,
+          "status": "pending",
+          "type": "point",
+          "window": "12/23 발표"
+        },
+        "quiz_nps_cho": {
+          "group": "퀴즈",
+          "kind": "퀴즈",
+          "label": "국민연금 웹진 206호 초성 퀴즈",
+          "ord": 11,
+          "status": "pending",
+          "type": "point",
+          "window": "12/31 발표"
+        },
+        "quiz_nps_onair": {
+          "group": "퀴즈",
+          "kind": "퀴즈",
+          "label": "국민연금 온에어 새 단장 초성 퀴즈",
+          "ord": 12,
+          "status": "pending",
+          "type": "point",
+          "window": "발표일 미확인"
+        },
+        "quiz_nps_ox": {
+          "group": "퀴즈",
+          "kind": "퀴즈",
+          "label": "국민연금 웹진 206호 OX 퀴즈",
+          "ord": 10,
+          "status": "pending",
+          "type": "point",
+          "window": "12/31 발표"
+        }
+      },
+      "updated": 1797678387726,
+      "v": 1
     }
+  },
+  "today": {
+    "date": "2026-12-19",
+    "ddays": {
+      "08l_gwimaek": {
+        "date": "2026-12-21",
+        "end": "2026-12-24",
+        "kind": "체험단",
+        "label": "공팔리터 귀맥 2종 선정 발표",
+        "ord": 3,
+        "where": "공팔리터 · 08liter.com"
+      },
+      "08l_suaire": {
+        "date": "2026-12-22",
+        "end": "2026-12-25",
+        "kind": "체험단",
+        "label": "공팔리터 수아이레 선정 발표",
+        "ord": 6,
+        "where": "공팔리터 · 08liter.com"
+      },
+      "08l_willslip": {
+        "date": "2026-12-20",
+        "end": "2026-12-23",
+        "kind": "체험단",
+        "label": "공팔리터 윌슬립 선정 발표",
+        "ord": 2,
+        "where": "공팔리터 · 08liter.com"
+      },
+      "ediya_mundae": {
+        "date": "2026-12-22",
+        "kind": "이벤트",
+        "label": "이디야 × 문대 X 이벤트 발표",
+        "ord": 4,
+        "where": "@Haren_476"
+      },
+      "lush": {
+        "date": "2026-12-28",
+        "kind": "체험단",
+        "label": "러쉬 체험단 발표",
+        "ord": 10,
+        "where": "러쉬"
+      },
+      "pw_hanyul": {
+        "date": "2026-12-28",
+        "kind": "체험단",
+        "label": "파우더룸 한율 쑥떡팩폼 발표",
+        "ord": 9,
+        "where": "파우더룸 · 올리브영 큐레이터"
+      },
+      "pw_noet": {
+        "date": "2026-12-22",
+        "kind": "체험단",
+        "label": "파우더룸 노에트 치크 발표",
+        "ord": 5,
+        "where": "파우더룸 · @si.u_99"
+      },
+      "pw_slowhuming": {
+        "date": "2026-12-23",
+        "kind": "체험단",
+        "label": "파우더룸 슬로우허밍 발표",
+        "ord": 7,
+        "where": "파우더룸 · 후기 12/25~27"
+      },
+      "quiz_broadcast": {
+        "date": "2026-12-23",
+        "kind": "퀴즈",
+        "label": "방송통계포털 퀴즈 발표",
+        "ord": 8,
+        "where": "방송통계포털"
+      },
+      "quiz_nps": {
+        "date": "2026-12-31",
+        "kind": "퀴즈",
+        "label": "국민연금 웹진 퀴즈 2종 발표",
+        "ord": 11,
+        "where": "국민연금"
+      },
+      "trade_day4": {
+        "date": "2026-12-19",
+        "kind": "자동 발행",
+        "label": "국제무역사 4일차 스레드 자동 발행",
+        "ord": 1,
+        "time": "20:00",
+        "where": "@berealty.96"
+      }
+    },
+    "tasks": {
+      "coupang_proof": {
+        "detail": "@ko.ve_ 인스타 · 링크트리 승인용 스크린샷 2장 업로드 — 승인 대기",
+        "done": false,
+        "label": "쿠팡 파트너스 승인 샷 제출",
+        "ord": 1,
+        "tag": "수익"
+      },
+      "kove_link": {
+        "detail": "인스타 앱 프로필 편집 → 웹사이트 칸에 https://linktr.ee/ko.ve_ (모바일 앱 전용)",
+        "done": false,
+        "label": "@ko.ve_ 인스타 프로필에 링크트리 넣기",
+        "ord": 2,
+        "tag": "계정"
+      },
+      "musinsa": {
+        "detail": "Lv.1 웰컴 — 앱 출석 · 무퀴즈로 포인트 적립 (폰 전용)",
+        "done": false,
+        "label": "무신사 앱 출석 · 무퀴즈",
+        "ord": 3,
+        "tag": "일상"
+      },
+      "threads_kove": {
+        "detail": "캡차 통과 후 6자리 SMS 코드 입력 단계 — 010-9465-1326",
+        "done": false,
+        "label": "스레드 @ko.ve_ SMS 인증 (여유 있을 때)",
+        "ord": 4,
+        "tag": "계정"
+      }
+    },
+    "updated": 1797678387726,
+    "v": 1
   }
 }
 </script>
@@ -1510,6 +2070,7 @@ const CAFE_SPOTS = {
 const state = {
   agents: {}, logs: {}, commands: {},
   accounts: null, revModels: null, revEntries: {},
+  today: null, revChannels: null, revTraffic: null, revSavings: null,
   connected: false, loaded: false, sheet: null, sceneSig: "", logTab: "settalk", view: "cafe"
 };
 
@@ -1720,7 +2281,7 @@ function renderLogs() {
 }
 
 function renderAll() {
-  renderChrome(); renderScene(); renderLogs();
+  renderChrome(); renderScene(); renderLogs(); renderToday();
   if (state.sheet) fillSheet(state.sheet); // 열려 있으면 최신 값으로 갱신
 }
 
@@ -1920,7 +2481,7 @@ try {
 } catch (err) { console.warn("시드 데이터 해석 실패", err); }
 
 const TRACK_ORDER = ["t1", "t2", "t3a", "t3b"];
-const VIEWS = ["cafe", "accounts", "revenue"];
+const VIEWS = ["cafe", "revenue", "accounts"];
 const TYPE_LABEL = { cash: "💵 현금", point: "🎁 포인트", product: "📦 제품환산" };
 
 function nfmt(n) { return Number(n || 0).toLocaleString("ko-KR"); }
@@ -1967,6 +2528,7 @@ function setView(v) {
     b.setAttribute("aria-selected", b.dataset.view === state.view ? "true" : "false");
   });
   try { localStorage.setItem("siu-studio-view", state.view); } catch (err) { /* 사생활 보호 모드 등 */ }
+  if (state.view === "cafe") renderToday();
   if (state.view === "accounts") renderAccounts();
   if (state.view === "revenue") renderRevenue();
 }
@@ -2164,6 +2726,9 @@ function renderRevenue() {
     }
   }
   fillTrackSelect();
+  renderChannels();
+  renderSavings();
+  renderTraffic();
 }
 
 /* ---- 수익 기록 폼 · 월 목표 저장 · 내역 삭제 ---- */
@@ -2271,6 +2836,412 @@ $("revEntries").addEventListener("click", async (e) => {
   }
 });
 
+
+/* ================= v5 · 오늘 할 일 & 발표 D-day ================= */
+const DDAY_KIND_CLS = { "체험단": "gift", "퀴즈": "quiz", "이벤트": "event", "자동 발행": "auto" };
+
+function todayData() { return state.today || SEED.today || { tasks: {}, ddays: {} }; }
+function todayDateStr() {
+  const d = new Date();
+  const wd = ["일", "월", "화", "수", "목", "금", "토"][d.getDay()];
+  return (d.getMonth() + 1) + "월 " + d.getDate() + "일 " + wd + "요일";
+}
+function parseYmd(s) {
+  const m = /^(\d{4})-(\d{1,2})-(\d{1,2})$/.exec(String(s || ""));
+  if (!m) return null;
+  return new Date(Number(m[1]), Number(m[2]) - 1, Number(m[3]));
+}
+function ddayOf(item) {
+  const d = parseYmd(item && item.date);
+  if (!d) return { cls: "", txt: "" };
+  const now = new Date();
+  const today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+  const days0 = Math.round((d - today) / 86400000);
+  if (item.time) {
+    const tm = /^(\d{1,2}):(\d{2})$/.exec(item.time);
+    const when = new Date(d.getFullYear(), d.getMonth(), d.getDate(), tm ? Number(tm[1]) : 23, tm ? Number(tm[2]) : 59);
+    if (days0 < 0 || (days0 === 0 && now > when)) return { cls: "past", txt: "지남" };
+    if (days0 === 0) return { cls: "today", txt: item.time };
+    return { cls: days0 === 1 ? "soon" : "", txt: "D-" + days0 };
+  }
+  if (days0 < 0) return { cls: "past", txt: "지남" };
+  if (days0 === 0) return { cls: "today", txt: "오늘" };
+  return { cls: days0 <= 1 ? "soon" : "", txt: "D-" + days0 };
+}
+let todaySig = "";
+function renderToday() {
+  const box = $("taskList");
+  if (!box) return;
+  const data = todayData();
+  const tasks = Object.entries(data.tasks || {}).map(([k, t]) => [k, t || {}])
+    .sort((a, b) => (Number(a[1].ord) || 99) - (Number(b[1].ord) || 99));
+  const doneN = tasks.filter(([, t]) => t.done === true).length;
+  $("taskCount").textContent = doneN + "/" + tasks.length;
+  $("todaySummary").textContent = tasks.length && doneN === tasks.length
+    ? "오늘 몫 완료 🎉" : "남은 할 일 " + (tasks.length - doneN) + "개";
+  $("todaySub").textContent = todayDateStr() + " · 시우님 몫 " + tasks.length + "가지와 다가오는 발표 일정";
+
+  const taskHtml = tasks.map(([k, t]) => {
+    const on = t.done === true;
+    return '<button type="button" class="task-item" data-task="' + esc(k) + '" aria-pressed="' + (on ? "true" : "false") + '">'
+      + '<span class="chk" aria-hidden="true">✓</span>'
+      + '<span class="tb"><b>' + esc(t.label || k) + "</b>"
+      + (t.detail ? "<small>" + esc(t.detail) + "</small>" : "") + "</span>"
+      + (t.tag ? '<span class="tag">' + esc(t.tag) + "</span>" : "")
+      + "</button>";
+  }).join("") || '<div class="empty">오늘 예정된 시우님 몫이 없어요</div>';
+
+  const days = Object.entries(data.ddays || {}).map(([k, d]) => [k, d || {}])
+    .sort((a, b) => String(a[1].date || "").localeCompare(String(b[1].date || ""))
+      || ((Number(a[1].ord) || 99) - (Number(b[1].ord) || 99)));
+  $("ddayCount").textContent = days.length;
+  const ddayHtml = days.map(([, d]) => {
+    const dd = ddayOf(d);
+    const kindCls = DDAY_KIND_CLS[d.kind] || "";
+    const start = parseYmd(d.date);
+    const end = parseYmd(d.end);
+    let dateTxt = start ? ((start.getMonth() + 1) + "/" + start.getDate()) : (d.date || "");
+    if (end && (!start || end.getTime() !== start.getTime())) dateTxt += "~" + (end.getMonth() + 1) + "/" + end.getDate();
+    return '<div class="dday-item' + (dd.cls === "past" ? " past" : "") + '">'
+      + '<div class="dd-date"><b>' + esc(dateTxt) + "</b>"
+      + '<small class="' + esc(dd.cls) + '">' + esc(dd.txt) + "</small></div>"
+      + '<div class="dd-b"><b>' + esc(d.label || "") + "</b>"
+      + "<small>" + esc(d.where || "") + (d.time ? " · " + esc(d.time) : "") + "</small></div>"
+      + (d.kind ? '<span class="dd-kind ' + esc(kindCls) + '">' + esc(d.kind) + "</span>" : "")
+      + "</div>";
+  }).join("") || '<div class="empty">다가오는 발표 일정이 없어요</div>';
+
+  const sig = taskHtml + "~" + ddayHtml;
+  if (sig === todaySig) return;
+  todaySig = sig;
+  box.innerHTML = taskHtml;
+  $("ddayList").innerHTML = ddayHtml;
+}
+
+$("taskList").addEventListener("click", (e) => {
+  const b = e.target.closest("button[data-task]");
+  if (!b) return;
+  toggleTask(b.dataset.task, b.getAttribute("aria-pressed") !== "true");
+});
+
+/* ================= v5 · 수익 채널 · 절약액 · 트래픽 ================= */
+const TR_CHANNELS = [
+  ["coupang", "🔗 쿠팡 파트너스"],
+  ["gumroad", "🛒 Gumroad"],
+  ["instagram", "📸 인스타 @ko.ve_"],
+  ["threads", "🧵 스레드 @ko.ve_"],
+  ["linktree", "🌳 링크트리 ko.ve_"],
+  ["trade", "📝 블로그·스레드 @berealty.96"],
+  ["other", "• 기타"]
+];
+function trChannelLabel(id) {
+  const f = TR_CHANNELS.find((x) => x[0] === id);
+  return f ? f[1] : (id || "기타");
+}
+function channelData() {
+  const c = state.revChannels || (SEED.revenue && SEED.revenue.channels) || {};
+  return c.items || {};
+}
+function trafficItems() {
+  const src = (state.revTraffic && state.revTraffic.items)
+    || (SEED.revenue && SEED.revenue.traffic && SEED.revenue.traffic.items) || {};
+  return Object.entries(src).map(([k, v]) => Object.assign({ _key: k }, v || {}))
+    .filter((e) => e && (e.channel || e.clicks || e.conversions || e.memo))
+    .sort((a, b) => Number(b.ts || 0) - Number(a.ts || 0));
+}
+function savingsItems() {
+  const src = (state.revSavings && state.revSavings.items)
+    || (SEED.revenue && SEED.revenue.savings && SEED.revenue.savings.items) || {};
+  return Object.entries(src).map(([k, v]) => Object.assign({ _key: k }, v || {}))
+    .filter((e) => e && e.label)
+    .sort((a, b) => (Number(a.ord) || 99) - (Number(b.ord) || 99));
+}
+
+const noteTimers = {};
+function flashNote(id, msg, isErr) {
+  const n = $(id);
+  if (!n) return;
+  clearTimeout(noteTimers[id]);
+  if (!msg) { n.classList.remove("on"); n.textContent = ""; return; }
+  n.textContent = msg;
+  if (isErr) n.classList.add("err"); else n.classList.remove("err");
+  n.classList.remove("on"); void n.offsetWidth; n.classList.add("on");
+  noteTimers[id] = setTimeout(() => n.classList.remove("on"), 6000);
+}
+function savMsg(msg, isErr) { flashNote("savMsg", msg, isErr); }
+function trMsg(msg, isErr) { flashNote("trMsg", msg, isErr); }
+
+let chanSig = "";
+function renderChannels() {
+  const box = $("channelBoard");
+  if (!box) return;
+  const ch = channelData();
+  const g = ch.gumroad || {};
+  const c = ch.coupang || {};
+  const tr = trafficItems();
+  const sumClicks = (id) => tr.filter((e) => e.channel === id).reduce((s, e) => s + (Number(e.clicks) || 0), 0);
+  const sumConv = (id) => tr.filter((e) => e.channel === id).reduce((s, e) => s + (Number(e.conversions) || 0), 0);
+  const sav = savingsItems();
+  const savPending = sav.filter((s) => s.status !== "won" && s.status !== "lost").length;
+  const savWon = sav.filter((s) => s.status === "won");
+  const savWonAmt = savWon.reduce((s, x) => s + (Number(x.amount) || 0), 0);
+  const groups = {};
+  sav.forEach((s) => { if (s.status !== "won" && s.status !== "lost") groups[s.group || "기타"] = (groups[s.group || "기타"] || 0) + 1; });
+  const groupTxt = Object.keys(groups).map((k) => k + " " + groups[k]).join(" · ");
+
+  const products = (g.products || []).map((p) =>
+    '<div class="prod"><span class="pn"><b>' + esc(p.name || "") + "</b>"
+    + (p.note ? "<small>" + esc(p.note) + "</small>" : "")
+    + (p.url ? "<code>" + esc(String(p.url).replace(/^https?:\/\//, "")) + "</code>" : "")
+    + '</span><span class="pp">' + esc(p.price || "") + "</span></div>").join("");
+
+  const links = (c.links || []).map((l) =>
+    '<div class="prod"><span class="pn"><b>' + esc(l.name || "") + "</b>"
+    + (l.url ? "<code>" + esc(String(l.url).replace(/^https?:\/\//, "")) + "</code>" : "")
+    + '</span><span class="pp">' + esc(l.price || "") + "</span></div>").join("");
+
+  const html =
+    '<div class="chan">'
+    + '<div class="chan-head"><span class="chan-em">' + esc(g.emoji || "🛒") + "</span>"
+    + '<div class="chan-t"><b>' + esc(g.name || "Gumroad") + "</b><small>" + esc(g.headline || "") + "</small></div>"
+    + '<span class="chan-st ' + esc(g.statusCls || "live") + '">' + esc(g.status || "") + "</span></div>"
+    + (g.detail ? '<div class="chan-detail">' + esc(g.detail) + "</div>" : "")
+    + (products ? '<div class="prod-list">' + products + "</div>" : "")
+    + "</div>"
+    + '<div class="chan">'
+    + '<div class="chan-head"><span class="chan-em">' + esc(c.emoji || "🔗") + "</span>"
+    + '<div class="chan-t"><b>' + esc(c.name || "쿠팡 파트너스") + "</b><small>" + esc(c.headline || "") + "</small></div>"
+    + '<span class="chan-st ' + esc(c.statusCls || "wait") + '">' + esc(c.status || "") + "</span></div>"
+    + (c.detail ? '<div class="chan-detail">' + esc(c.detail) + "</div>" : "")
+    + '<div class="chan-stats">'
+    + "<div><b>" + nfmt(sumClicks("coupang")) + "</b><span>누적 클릭</span></div>"
+    + "<div><b>" + nfmt(sumConv("coupang")) + "</b><span>전환</span></div>"
+    + "<div><b>" + (c.status === "승인 대기" ? "대기" : "가동") + "</b><span>승인 상태</span></div></div>"
+    + (links ? '<div class="prod-list">' + links + "</div>" : "")
+    + "</div>"
+    + '<div class="chan">'
+    + '<div class="chan-head"><span class="chan-em">🎁</span>'
+    + '<div class="chan-t"><b>체험단 · 이벤트 절약액</b><small>응모중 ' + savPending + "건 · " + esc(groupTxt || "없음") + "</small></div>"
+    + '<span class="chan-st ' + (savPending ? "wait" : "live") + '">' + (savPending ? "응모중" : "완료") + "</span></div>"
+    + '<div class="chan-stats">'
+    + "<div><b>" + savPending + "</b><span>응모중</span></div>"
+    + "<div><b>" + savWon.length + "</b><span>당첨</span></div>"
+    + "<div><b>" + won(savWonAmt) + "</b><span>절약 확정</span></div></div>"
+    + '<div class="chan-detail">당첨되면 아래 <b>체험단 · 이벤트 절약액</b>에서 금액을 적어 수익으로 기록하세요</div>'
+    + "</div>";
+  if (html === chanSig) return;
+  chanSig = html;
+  box.innerHTML = html;
+}
+
+let savSig = "";
+function renderSavings() {
+  const box = $("savList");
+  if (!box) return;
+  const items = savingsItems();
+  const pending = items.filter((s) => s.status !== "won" && s.status !== "lost");
+  const wonItems = items.filter((s) => s.status === "won");
+  const wonAmt = wonItems.reduce((s, x) => s + (Number(x.amount) || 0), 0);
+  $("savSummary").textContent = "응모중 " + pending.length + "건 · 절약 확정 " + won(wonAmt);
+
+  const order = [];
+  const groupMap = {};
+  items.forEach((s) => {
+    const g = s.group || "기타";
+    if (!groupMap[g]) { groupMap[g] = []; order.push(g); }
+    groupMap[g].push(s);
+  });
+  const html = order.map((g) => {
+    const arr = groupMap[g];
+    return '<div class="sav-group">'
+      + '<div class="sav-gh">' + esc(g) + ' <span class="n">' + arr.length + "건</span></div>"
+      + arr.map((s) => {
+        const isWon = s.status === "won";
+        const isLost = s.status === "lost";
+        const kindCls = DDAY_KIND_CLS[s.kind] || "";
+        return '<div class="sav-item' + (isWon ? " won" : "") + (isLost ? " lost" : "") + '" data-sav="' + esc(s._key) + '">'
+          + '<div class="sav-b"><b>' + esc(s.label || "") + "</b>"
+          + '<span class="sav-meta"><span class="dd-kind ' + esc(kindCls) + '">' + esc(s.kind || "체험단") + "</span>"
+          + esc(s.window || "") + "</span></div>"
+          + (isWon
+            ? '<span class="sav-won">당첨 · ' + esc(won(s.amount)) + " 절약</span>"
+            : '<div class="sav-in"><input type="number" inputmode="numeric" min="0" step="1000" placeholder="절약액(원)" aria-label="'
+              + esc((s.label || "") + " 절약액") + '" data-sav-amt="' + esc(s._key) + '" />'
+              + '<button type="button" data-sav-win="' + esc(s._key) + '">당첨 기록</button></div>')
+          + "</div>";
+      }).join("")
+      + "</div>";
+  }).join("");
+  if (html === savSig) return;
+  savSig = html;
+  box.innerHTML = html || '<div class="empty">응모 중인 체험단·이벤트가 없어요</div>';
+}
+
+let trSig = "";
+function renderTraffic() {
+  const sumBox = $("trSummary");
+  const logBox = $("trLog");
+  if (!sumBox || !logBox) return;
+  const list = trafficItems();
+  const sel = $("trChannel");
+  if (sel && !sel.options.length) {
+    sel.innerHTML = TR_CHANNELS.map(([id, label]) => '<option value="' + esc(id) + '">' + esc(label) + "</option>").join("");
+  }
+  const by = {};
+  list.forEach((e) => {
+    const k = e.channel || "other";
+    if (!by[k]) by[k] = { clicks: 0, conversions: 0 };
+    by[k].clicks += Number(e.clicks) || 0;
+    by[k].conversions += Number(e.conversions) || 0;
+  });
+  const keys = Object.keys(by);
+  const totalClicks = keys.reduce((s, k) => s + by[k].clicks, 0);
+  const totalConv = keys.reduce((s, k) => s + by[k].conversions, 0);
+  const cnt = $("trCount");
+  if (cnt) cnt.textContent = list.length ? list.length + "건 · 클릭 " + nfmt(totalClicks) + " · 전환 " + nfmt(totalConv) : "0건";
+  const sumHtml = keys.length
+    ? keys.map((k) => '<span class="tr-chip"><b>' + esc(trChannelLabel(k)) + "</b> 클릭 " + nfmt(by[k].clicks) + " · 전환 " + nfmt(by[k].conversions) + "</span>").join("")
+    : '<span class="tr-empty">아직 기록이 없어요 — 첫 클릭·전환 수치를 적어 보세요</span>';
+  if (sumBox.innerHTML !== sumHtml) sumBox.innerHTML = sumHtml;
+
+  const logHtml = list.length ? list.map((e) => {
+    const bits = [];
+    if (Number(e.clicks)) bits.push("클릭 " + nfmt(e.clicks));
+    if (Number(e.conversions)) bits.push("전환 " + nfmt(e.conversions));
+    return '<div class="ent"><div class="eb">'
+      + '<div class="e1"><b>' + esc(trChannelLabel(e.channel)) + "</b>"
+      + (bits.length ? '<span class="type-chip cash">' + esc(bits.join(" · ")) + "</span>" : "")
+      + "</div>"
+      + '<div class="e2">' + esc(dayLabel(e.ts) + " " + hhmm(e.ts)) + (e.memo ? " · " + esc(e.memo) : "") + "</div></div>"
+      + '<div class="ea"><button type="button" data-tr-del="' + esc(e._key) + '">삭제</button></div></div>';
+  }).join("") : '<div class="log-empty"><span class="cup">📈</span><b>아직 클릭·전환 기록이 없어요</b><span>위 폼에서 첫 수치를 적어 보세요</span></div>';
+  if (logHtml === trSig) return;
+  trSig = logHtml;
+  logBox.innerHTML = logHtml;
+}
+
+$("trForm").addEventListener("submit", async (e) => {
+  e.preventDefault();
+  const btn = $("trSave");
+  const channel = $("trChannel").value || "other";
+  const clicks = Math.max(0, Math.round(Number($("trClicks").value) || 0));
+  const conversions = Math.max(0, Math.round(Number($("trConv").value) || 0));
+  const memo = $("trMemo").value.replace(/\s+/g, " ").trim();
+  if (!clicks && !conversions && !memo) {
+    trMsg("클릭·전환 수치나 메모를 먼저 적어 주세요 ☕", true);
+    $("trMemo").focus();
+    return;
+  }
+  btn.disabled = true; btn.textContent = "저장 중";
+  const err = await addTrafficRecord({ channel: channel, clicks: clicks, conversions: conversions, memo: memo, ts: Date.now() });
+  btn.disabled = false; btn.textContent = "기록 저장";
+  if (err) { trMsg(err, true); return; }
+  $("trClicks").value = ""; $("trConv").value = ""; $("trMemo").value = "";
+  trMsg("✅ " + trChannelLabel(channel) + " 기록을 저장했어요", false);
+  toast("트래픽 기록 저장 완료 📈");
+});
+
+$("trLog").addEventListener("click", async (e) => {
+  const b = e.target.closest("button[data-tr-del]");
+  if (!b) return;
+  if (b.dataset.armed !== "1") {
+    document.querySelectorAll("#trLog button[data-tr-del]").forEach((x) => { x.dataset.armed = ""; x.classList.remove("armed"); x.textContent = "삭제"; });
+    b.dataset.armed = "1"; b.classList.add("armed"); b.textContent = "정말 삭제?";
+    return;
+  }
+  const err = await removeTrafficRecord(b.dataset.trDel);
+  if (err) trMsg(err, true);
+});
+
+$("savList").addEventListener("click", async (e) => {
+  const b = e.target.closest("button[data-sav-win]");
+  if (!b) return;
+  const id = b.dataset.savWin;
+  const inp = document.querySelector('#savList input[data-sav-amt="' + id + '"]');
+  const amount = Math.round(Number(inp && inp.value));
+  const item = savingsItems().find((s) => s._key === id) || {};
+  if (!amount || isNaN(amount) || amount <= 0) {
+    savMsg("절약액을 1원 이상으로 적어 주세요 ☕", true);
+    if (inp) inp.focus();
+    return;
+  }
+  b.disabled = true; b.textContent = "기록 중";
+  const err = await winSavingItem(id, amount, item);
+  if (err) { b.disabled = false; b.textContent = "당첨 기록"; savMsg(err, true); return; }
+  savMsg("🎉 " + (item.label || "") + " 당첨 — 절약액 " + won(amount) + "을 수익으로 기록했어요", false);
+  toast("절약액 " + won(amount) + " 기록 완료 🎉");
+});
+
+
+/* ---- v5 저장 연동 — 웹은 Firebase RTDB 로 바로 씁니다 ---- */
+async function toggleTask(id, done) {
+  const mod = await waitForFb(8000);
+  if (!mod) { toast("지금은 실시간 연결이 없어 저장하지 못했어요 ☕"); return; }
+  try {
+    await mod.update(mod.ref(fb.db), {
+      ["studio/today/tasks/" + id + "/done"]: !!done,
+      "studio/today/updated": Date.now()
+    });
+  } catch (err) {
+    console.error(err);
+    toast("저장하지 못했어요 (" + ((err && err.code) || "오류") + ")");
+  }
+}
+
+async function addTrafficRecord(rec) {
+  const mod = await waitForFb(8000);
+  if (!mod) return "지금은 실시간 연결이 없어 저장하지 못했어요 ☕";
+  try {
+    const key = mod.push(mod.ref(fb.db, "studio/revenue/traffic/items")).key;
+    await mod.update(mod.ref(fb.db), {
+      ["studio/revenue/traffic/items/" + key]: rec,
+      "studio/revenue/traffic/updated": rec.ts
+    });
+    return null;
+  } catch (err) {
+    console.error(err);
+    return "기록하지 못했어요 (" + ((err && err.code) || "오류") + ")";
+  }
+}
+
+async function removeTrafficRecord(key) {
+  const mod = await waitForFb(6000);
+  if (!mod) return "지금은 실시간 연결이 없어 삭제하지 못했어요 ☕";
+  try {
+    await mod.remove(mod.ref(fb.db, "studio/revenue/traffic/items/" + key));
+    return null;
+  } catch (err) {
+    console.error(err);
+    return "삭제하지 못했어요 (" + ((err && err.code) || "오류") + ")";
+  }
+}
+
+async function winSavingItem(id, amount, item) {
+  const mod = await waitForFb(8000);
+  if (!mod) return "지금은 실시간 연결이 없어 저장하지 못했어요 ☕";
+  try {
+    const ek = mod.push(mod.ref(fb.db, "studio/revenue/entries")).key;
+    const ts = Date.now();
+    const kindTxt = item.kind === "체험단" ? "체험단 절약" : (item.kind === "퀴즈" ? "퀴즈 상품" : "이벤트 상품");
+    const entry = {
+      track: "t1", title: kindTxt + " — " + (item.label || id), type: item.type || "product",
+      amount: amount, memo: (item.group || "") + " · " + (item.window || "") + " 절약", ts: ts
+    };
+    await mod.update(mod.ref(fb.db), {
+      ["studio/revenue/entries/" + ek]: entry,
+      ["studio/revenue/savings/items/" + id + "/status"]: "won",
+      ["studio/revenue/savings/items/" + id + "/amount"]: amount,
+      ["studio/revenue/savings/items/" + id + "/ts"]: ts,
+      ["studio/revenue/savings/items/" + id + "/entryKey"]: ek,
+      "studio/revenue/savings/updated": ts
+    });
+    return null;
+  } catch (err) {
+    console.error(err);
+    return "기록하지 못했어요 (" + ((err && err.code) || "오류") + ")";
+  }
+}
+
 /* 화면 초기화 */
 let startView = "cafe";
 try { startView = localStorage.getItem("siu-studio-view") || "cafe"; } catch (err) { /* 무시 */ }
@@ -2281,6 +3252,7 @@ fillTrackSelect();
 setView(startView);
 renderAccounts();
 renderRevenue();
+renderToday();
 
 /* ---------------- firebase ---------------- */
 (async function boot() {
@@ -2291,7 +3263,7 @@ renderRevenue();
     ]);
     const app = appMod.initializeApp(firebaseConfig);
     const db = dbMod.getDatabase(app);
-    fb = { db, ref: dbMod.ref, onValue: dbMod.onValue, push: dbMod.push, set: dbMod.set, remove: dbMod.remove };
+    fb = { db, ref: dbMod.ref, onValue: dbMod.onValue, push: dbMod.push, set: dbMod.set, remove: dbMod.remove, update: dbMod.update };
     fbReadyResolve(dbMod);
 
     dbMod.onValue(dbMod.ref(db, ".info/connected"), (snap) => {
@@ -2352,6 +3324,30 @@ renderRevenue();
       state.revEntries = snap.val() || {};
       renderRevenue();
     }, (err) => { console.error(err); state.revEntries = {}; renderRevenue(); });
+
+    /* 📌 v5 오늘 시우님 할 일 & 발표 D-day — /studio/today */
+    dbMod.onValue(dbMod.ref(db, "studio/today"), (snap) => {
+      state.today = snap.val();
+      renderToday();
+    }, (err) => { console.error(err); });
+
+    /* 💳 v5 수익 채널 — /studio/revenue/channels */
+    dbMod.onValue(dbMod.ref(db, "studio/revenue/channels"), (snap) => {
+      state.revChannels = snap.val();
+      renderRevenue();
+    }, (err) => { console.error(err); });
+
+    /* 📈 v5 클릭·전환 기록 — /studio/revenue/traffic */
+    dbMod.onValue(dbMod.ref(db, "studio/revenue/traffic"), (snap) => {
+      state.revTraffic = snap.val();
+      renderRevenue();
+    }, (err) => { console.error(err); });
+
+    /* 🎁 v5 체험단·이벤트 절약액 — /studio/revenue/savings */
+    dbMod.onValue(dbMod.ref(db, "studio/revenue/savings"), (snap) => {
+      state.revSavings = snap.val();
+      renderRevenue();
+    }, (err) => { console.error(err); });
   } catch (err) {
     console.error("Firebase SDK load failed", err);
     fbReadyResolve(null);

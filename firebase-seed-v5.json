@@ -1,0 +1,825 @@
+{
+  "v": 5,
+  "updated": 1797678387726,
+  "accounts": {
+    "tracks": {
+      "t1": {
+        "accounts": {
+          "08liter": {
+            "handle": "08liter.com",
+            "ic": "08",
+            "label": "공팔리터",
+            "ord": 10,
+            "role": "무료 체험단 4건 신청 · 선정 대기 (티켓 TKT-20261219-0012)",
+            "status": "wait"
+          },
+          "coupang": {
+            "handle": "isope654@naver.com",
+            "ic": "C",
+            "label": "쿠팡",
+            "ord": 3,
+            "role": "쇼핑 · 쿠팡 파트너스 개인(비사업자) 가입",
+            "status": "active"
+          },
+          "coupang_partners": {
+            "handle": "isope654@naver.com",
+            "ic": "CP",
+            "label": "쿠팡 파트너스",
+            "ord": 11,
+            "role": "등록 채널 @ko.ve_ · linktr.ee/ko.ve_ · @berealty.96 · 승인 대기",
+            "status": "wait"
+          },
+          "kove": {
+            "handle": "@ko.ve_ · kove",
+            "ic": "KV",
+            "label": "인스타그램 @ko.ve_",
+            "ord": 7,
+            "role": "주제 1번 메인 크리에이터 · 게시물 2 · 리퀴드 실버 프사",
+            "status": "active"
+          },
+          "linktree": {
+            "handle": "linktr.ee/ko.ve_",
+            "ic": "LT",
+            "label": "링크트리",
+            "ord": 8,
+            "role": "쿠팡 파트너스 상품 링크 3개 + 대가성 문구",
+            "status": "active"
+          },
+          "musinsa": {
+            "handle": "카카오 하렌_6",
+            "ic": "M",
+            "label": "무신사",
+            "ord": 5,
+            "role": "패션 체험단 · 앱 출석·무퀴즈 (Lv.1 웰컴)",
+            "status": "active"
+          },
+          "naver": {
+            "handle": "isope654@naver.com",
+            "ic": "N",
+            "label": "네이버 · 카카오",
+            "ord": 1,
+            "role": "기본 계정 · 카카오톡 '정시우' · 카카오비즈니스",
+            "status": "active"
+          },
+          "oliveyoung": {
+            "handle": "realstory06",
+            "ic": "O",
+            "label": "올리브영",
+            "ord": 4,
+            "role": "CJ ONE · 뷰티 체험단",
+            "status": "active"
+          },
+          "powderroom": {
+            "handle": "@si.u_99 연동",
+            "ic": "PD",
+            "label": "파우더룸",
+            "ord": 13,
+            "role": "릴스 체험단 3건 응모 · 발표 대기 (노에트 12/22 · 슬로우허밍 12/23 · 한율 12/28)",
+            "status": "wait"
+          },
+          "reviewnote": {
+            "handle": "견광",
+            "ic": "R",
+            "label": "레뷰",
+            "ord": 2,
+            "role": "체험단 신청 · 리뷰 발행 (SKT 인증 보류)",
+            "status": "active"
+          },
+          "taobao": {
+            "handle": "tb1321455414",
+            "ic": "T",
+            "label": "타오바오",
+            "ord": 6,
+            "role": "구매대행 소싱 · 휴대폰 SMS 로그인",
+            "status": "active"
+          },
+          "threads_kove": {
+            "handle": "@ko.ve_",
+            "ic": "TH",
+            "label": "스레드 @ko.ve_",
+            "ord": 9,
+            "role": "개설 중 · SMS 6자리 인증 대기",
+            "status": "wait"
+          },
+          "x_haren": {
+            "handle": "@Haren_476",
+            "ic": "X",
+            "label": "X 개인",
+            "ord": 12,
+            "role": "이디야 × 문대 생일 X 이벤트 응모 (12/22 발표)",
+            "status": "active"
+          }
+        },
+        "id": "t1",
+        "label": "Track 1",
+        "mark": "1",
+        "name": "개인 · 쇼핑 · 체험단",
+        "no": 1,
+        "owner": "isope654@naver.com",
+        "pending": [
+          {
+            "due": "12/20~23 발표",
+            "kind": "체험단",
+            "label": "공팔리터 윌슬립"
+          },
+          {
+            "due": "12/21~24 발표",
+            "kind": "체험단",
+            "label": "공팔리터 귀맥 2종"
+          },
+          {
+            "due": "12/22 발표",
+            "kind": "이벤트",
+            "label": "이디야 × 문대 X 이벤트"
+          },
+          {
+            "due": "12/22 발표",
+            "kind": "체험단",
+            "label": "파우더룸 노에트 치크"
+          },
+          {
+            "due": "12/22~25 발표",
+            "kind": "체험단",
+            "label": "공팔리터 수아이레"
+          },
+          {
+            "due": "12/23 발표 · 후기 12/25~27",
+            "kind": "체험단",
+            "label": "파우더룸 슬로우허밍"
+          },
+          {
+            "due": "12/23 발표",
+            "kind": "퀴즈",
+            "label": "방송통계포털 퀴즈"
+          },
+          {
+            "due": "12/28 발표",
+            "kind": "체험단",
+            "label": "파우더룸 한율 쑥떡팩폼"
+          },
+          {
+            "due": "12/28 발표",
+            "kind": "체험단",
+            "label": "러쉬 체험단"
+          },
+          {
+            "due": "12/31 발표",
+            "kind": "퀴즈",
+            "label": "국민연금 웹진 퀴즈 2종"
+          }
+        ],
+        "pipelines": [
+          {
+            "label": "07:30 체험단 · 퀴즈 루틴",
+            "state": "live"
+          },
+          {
+            "label": "쿠팡 파트너스 승인 → 클릭/수익 기록",
+            "state": "wait"
+          },
+          {
+            "label": "공팔리터 · 파우더룸 체험단 응모",
+            "state": "wait"
+          }
+        ],
+        "routine": {
+          "auto": true,
+          "steps": [
+            "출석 체크 · 포인트 적립 (네이버 · 쿠팡 · 올리브영 · 무신사 앱)",
+            "공팔리터 · 파우더룸 · 레뷰 · 무신사 신규 체험단 확인 → 무료 · 고효율만 신청",
+            "공공기관 퀴즈 · 이벤트 응모 (방송통계포털 · 국민연금 · 이디야 등)",
+            "당첨 · 마감 결과를 수익 대시보드에 반영 · 쿠팡 파트너스 클릭/수익 기록"
+          ],
+          "time": "매일 07:30",
+          "title": "매일 07:30 자동 출석 · 체험단 체크"
+        },
+        "short": "개인·쇼핑",
+        "state": "live",
+        "stateText": "매일 가동",
+        "summary": "생활비를 아끼고 현물·포인트 수익을 만드는 트랙. @ko.ve_ · 링크트리 · 쿠팡 파트너스로 트래픽을 만들고, 매일 아침 체험단 · 퀴즈를 신청합니다.",
+        "team": ""
+      },
+      "t2": {
+        "accounts": {
+          "blogger": {
+            "handle": "be-reality66.blogspot.com",
+            "ic": "B",
+            "label": "블로거",
+            "ord": 2,
+            "role": "국제무역사 글 10편 · 애드센스 준비",
+            "status": "active"
+          },
+          "google": {
+            "handle": "un.realty.96@gmail.com",
+            "ic": "G",
+            "label": "구글",
+            "ord": 1,
+            "role": "블로거 · 스레드 운영 계정",
+            "status": "active"
+          },
+          "instagram": {
+            "handle": "@berealty.96",
+            "ic": "IG",
+            "label": "인스타그램",
+            "ord": 4,
+            "role": "카드뉴스 확장 예정",
+            "status": "wait"
+          },
+          "threads": {
+            "handle": "@berealty.96",
+            "ic": "TH",
+            "label": "스레드",
+            "ord": 3,
+            "role": "블로그 글 자동 변환 발행 (매일 20:00)",
+            "status": "active"
+          }
+        },
+        "id": "t2",
+        "label": "Track 2",
+        "mark": "2",
+        "name": "국제무역사 · 영어",
+        "no": 2,
+        "owner": "un.realty.96@gmail.com",
+        "pending": [
+          {
+            "due": "12/19 20:00",
+            "kind": "발행",
+            "label": "국제무역사 4일차 스레드 자동 발행 (@berealty.96)"
+          }
+        ],
+        "pipelines": [
+          {
+            "label": "20:00 스레드 자동 발행",
+            "state": "live"
+          }
+        ],
+        "routine": {
+          "auto": true,
+          "steps": [
+            "블로거 2일차~ 글을 순서대로 읽어 스레드용으로 다시 쓰기",
+            "연결된 스레드(@berealty.96)에 승인 없이 자동 발행",
+            "발행 결과를 작업 로그(💼 슬랙)에 한 줄로 남기기",
+            "주 1회 애드센스 · 유입 지표 확인"
+          ],
+          "time": "매일 20:00",
+          "title": "매일 20:00 블로거 → 스레드 자동 변환"
+        },
+        "short": "국제무역사",
+        "state": "live",
+        "stateText": "매일 20:00 발행",
+        "summary": "국제무역사 공부 기록을 블로그에 쌓고, 매일 저녁 20:00에 같은 글을 스레드로 바꿔 발행합니다. 유입이 쌓이면 애드센스 · 요약 PDF로 연결됩니다.",
+        "team": ""
+      },
+      "t3a": {
+        "accounts": {
+          "google": {
+            "handle": "siu.luna.sns1@gmail.com",
+            "ic": "G",
+            "label": "구글",
+            "ord": 1,
+            "role": "사업 공용 계정",
+            "status": "active"
+          },
+          "kakao": {
+            "handle": "@onebitebrief",
+            "ic": "K",
+            "label": "카카오톡 채널",
+            "ord": 4,
+            "role": "소식 발행 완료 · 블로그 링크 연결 (/115658745)",
+            "status": "active"
+          },
+          "wordpress": {
+            "handle": "siufinancetech.wordpress.com",
+            "ic": "WP",
+            "label": "워드프레스",
+            "ord": 2,
+            "role": "네이비 + 골드 · 「주말 30분, 고정비 다이어트」 발행 (12/19)",
+            "status": "active"
+          },
+          "x": {
+            "handle": "@onebite_fin",
+            "ic": "X",
+            "label": "X",
+            "ord": 3,
+            "role": "블로그 링크 트윗 발행 완료 · status/2134070901402640757",
+            "status": "active"
+          }
+        },
+        "id": "t3a",
+        "label": "Track 3-A",
+        "mark": "3A",
+        "name": "한입 브리핑 (금융 · IT · 부동산)",
+        "no": 3,
+        "owner": "siu.luna.sns1@gmail.com",
+        "pending": [
+          {
+            "due": "판매 중",
+            "kind": "상품",
+            "label": "『한입 머니 체크리스트』 12p · $7 → solasfactory.gumroad.com/l/exdcfg"
+          },
+          {
+            "due": "발행 완료",
+            "kind": "글",
+            "label": "12/19 주말 30분, 고정비 다이어트 — siufinancetech.wordpress.com/2026/12/19/weekend-fixed-cost-diet/"
+          },
+          {
+            "due": "발행 완료",
+            "kind": "소식",
+            "label": "X @onebite_fin · 카카오채널 @onebitebrief 동시 발행 (12/19)"
+          }
+        ],
+        "pipelines": [
+          {
+            "label": "매일 08:30 한입 브리핑 자동 발행",
+            "state": "live"
+          }
+        ],
+        "routine": {
+          "auto": true,
+          "time": "매일 08:30",
+          "title": "매일 08:30 한입 브리핑 1건 + 채널 3곳 발행 (자동)"
+        },
+        "short": "한입 브리핑",
+        "state": "live",
+        "stateText": "매일 가동",
+        "summary": "매일 아침 금융 · IT · 부동산을 한 입 크기로 정리하는 브랜드. 블로그 · X · 카톡 채널로 유입을 만들고 『한입 머니 체크리스트』 PDF로 수익화합니다.",
+        "team": "슬랙 팀 · 루나 · 솔라"
+      },
+      "t3b": {
+        "accounts": {
+          "google": {
+            "handle": "sola.snsfactory@gmail.com",
+            "ic": "G",
+            "label": "구글",
+            "ord": 1,
+            "role": "셋톡 팀 콘텐츠 계정",
+            "status": "active"
+          },
+          "gumroad": {
+            "handle": "solasfactory.gumroad.com",
+            "ic": "GR",
+            "label": "Gumroad",
+            "ord": 3,
+            "role": "solasfactory.gumroad.com · 플래너 $9(otwpwl) · 한입 머니 $7(exdcfg) · AI 오토파일럿 $9(mrmxrw) · 신한은행 정산",
+            "status": "active"
+          },
+          "wordpress": {
+            "handle": "solasnsfactory.wordpress.com",
+            "ic": "WP",
+            "label": "워드프레스",
+            "ord": 2,
+            "role": "AI 오토파일럿 · 민트 + 차콜 · 글에 Gumroad 구매 CTA 연결 완료",
+            "status": "active"
+          }
+        },
+        "id": "t3b",
+        "label": "Track 3-B",
+        "mark": "3B",
+        "name": "AI 업무 자동화 (셋톡 팀)",
+        "no": 3,
+        "owner": "sola.snsfactory@gmail.com",
+        "pending": [
+          {
+            "due": "게시 완료",
+            "kind": "상품",
+            "label": "『AI 오토파일럿』 15p + 노션 템플릿 · $9 → solasfactory.gumroad.com/l/mrmxrw"
+          },
+          {
+            "due": "확인 완료",
+            "kind": "정산",
+            "label": "Gumroad 3종 게시 · 신한은행 ******2466 정산 계좌 확인 완료 (매주 · 최소 $100)"
+          }
+        ],
+        "pipelines": [
+          {
+            "label": "매일 08:45 AI 오토파일럿 자동 발행",
+            "state": "live"
+          },
+          {
+            "label": "Gumroad 3종 게시",
+            "state": "live"
+          }
+        ],
+        "routine": {
+          "auto": true,
+          "steps": [
+            "뮤즈 기획 → 제미나이 리서치 → 루나 작성 · 발행",
+            "블로그 글마다 Gumroad 상품 링크($9) 넣기",
+            "한입 브리핑(08:30) · AI 오토파일럿(08:45) 매일 자동 발행",
+            "판매 · 정산 숫자는 시우님 확인 뒤 대시보드에 반영"
+          ],
+          "time": "매일 08:45",
+          "title": "매일 08:45 AI 오토파일럿 1건 발행 (자동)"
+        },
+        "short": "AI 자동화",
+        "state": "live",
+        "stateText": "상품 3종 게시중 · 매일 가동",
+        "summary": "퇴근 뒤 시간을 되찾는 AI 업무 자동화 콘텐츠. 블로그로 유입을 만들고 Gumroad 디지털 상품($9)으로 판매합니다.",
+        "team": "셋톡 팀 · 뮤즈 · 제미나이 · 피클"
+      }
+    },
+    "updated": 1797678387726,
+    "v": 5
+  },
+  "revenue": {
+    "models": {
+      "currency": "KRW",
+      "note": "기대 금액은 지금 파이프라인 기준으로 계산한 월 추정치입니다. 시우님이 정한 목표가 아니니, 각 트랙의 '월 목표'를 직접 고쳐 주세요.",
+      "tracks": {
+        "t1": {
+          "basis": "체험단 협찬 3건 × 30,000 · 리뷰 원고료 1건 × 50,000 · 포인트 20,000",
+          "goal": 160000,
+          "methods": [
+            {
+              "detail": "월 3건 × 30,000원 (제품 환산)",
+              "label": "체험단 제품 협찬",
+              "monthly": 90000,
+              "type": "product"
+            },
+            {
+              "detail": "월 1건 × 50,000원",
+              "label": "리뷰 원고료",
+              "monthly": 50000,
+              "type": "cash"
+            },
+            {
+              "detail": "출석 · 퀴즈 월 20,000원",
+              "label": "포인트 · 기프티콘",
+              "monthly": 20000,
+              "type": "point"
+            }
+          ]
+        },
+        "t2": {
+          "basis": "애드센스 30,000 · 제휴 20,000 · 요약 PDF 2건 × 9,900",
+          "goal": 70000,
+          "methods": [
+            {
+              "detail": "월 30,000원 (유입 성장 후)",
+              "label": "블로거 애드센스",
+              "monthly": 30000,
+              "type": "cash"
+            },
+            {
+              "detail": "월 20,000원",
+              "label": "제휴 · 어필리에이트",
+              "monthly": 20000,
+              "type": "cash"
+            },
+            {
+              "detail": "월 2건 × 9,900원",
+              "label": "국제무역사 요약 PDF",
+              "monthly": 19800,
+              "type": "cash"
+            }
+          ]
+        },
+        "t3a": {
+          "basis": "PDF 20건 × 4,900 · 금융 제휴 50,000",
+          "goal": 148000,
+          "methods": [
+            {
+              "detail": "월 20건 × 4,900원",
+              "label": "『한입 머니 체크리스트』 PDF",
+              "monthly": 98000,
+              "type": "cash"
+            },
+            {
+              "detail": "월 50,000원",
+              "label": "금융 제휴 (CPA)",
+              "monthly": 50000,
+              "type": "cash"
+            }
+          ]
+        },
+        "t3b": {
+          "basis": "Gumroad $9 × 10건 ≈ 117,000 · 노션 템플릿 30,000",
+          "goal": 147000,
+          "methods": [
+            {
+              "detail": "월 10건 × $9 ≈ 117,000원",
+              "label": "Gumroad $9 디지털 상품",
+              "monthly": 117000,
+              "type": "cash"
+            },
+            {
+              "detail": "월 30,000원",
+              "label": "노션 템플릿 추가 판매",
+              "monthly": 30000,
+              "type": "cash"
+            }
+          ]
+        }
+      },
+      "updated": 1797678387726,
+      "usdKrw": 1300,
+      "v": 4
+    },
+    "channels": {
+      "items": {
+        "coupang": {
+          "detail": "승인용 스크린샷 제출 완료 · 승인되면 링크 클릭·수수료를 기록",
+          "emoji": "🔗",
+          "headline": "@ko.ve_ · linktr.ee/ko.ve_ · @berealty.96",
+          "links": [
+            {
+              "name": "블랙야크 롱패딩",
+              "price": "155,000원",
+              "url": "https://link.coupang.com/a/jBuaFuuFSC"
+            },
+            {
+              "name": "아머렉스 3단 자동 우양산",
+              "price": "9,900원",
+              "url": "https://link.coupang.com/a/jBucHQglC8"
+            },
+            {
+              "name": "프링글스 오리지널 4개입",
+              "price": "4,920원",
+              "url": "https://link.coupang.com/a/jBud1TWGLA"
+            }
+          ],
+          "name": "쿠팡 파트너스",
+          "ord": 2,
+          "status": "승인 대기",
+          "statusCls": "wait"
+        },
+        "gumroad": {
+          "detail": "신한은행 ******2466 · 원화 정산 · 매주 정산 (최소 $100)",
+          "emoji": "🛒",
+          "headline": "디지털 상품 3종 게시중",
+          "name": "Gumroad",
+          "ord": 1,
+          "products": [
+            {
+              "name": "7일 생활 리셋 플래너",
+              "note": "12p PDF 플래너",
+              "price": "$9",
+              "url": "https://solasfactory.gumroad.com/l/otwpwl"
+            },
+            {
+              "name": "한입 머니 체크리스트",
+              "note": "12p PDF · 한입 브리핑 CTA",
+              "price": "$7",
+              "url": "https://solasfactory.gumroad.com/l/exdcfg"
+            },
+            {
+              "name": "AI 오토파일럿",
+              "note": "15p PDF + 노션 템플릿",
+              "price": "$9",
+              "url": "https://solasfactory.gumroad.com/l/mrmxrw"
+            }
+          ],
+          "status": "게시중",
+          "statusCls": "live"
+        }
+      },
+      "updated": 1797678387726,
+      "v": 1
+    },
+    "traffic": {
+      "updated": 1797678387726,
+      "v": 1
+    },
+    "savings": {
+      "items": {
+        "08l_gwimaek_bergamot": {
+          "group": "공팔리터",
+          "kind": "체험단",
+          "label": "귀맥 베르가못 바닐라",
+          "ord": 2,
+          "status": "pending",
+          "type": "product",
+          "window": "12/21~24 발표"
+        },
+        "08l_gwimaek_lavender": {
+          "group": "공팔리터",
+          "kind": "체험단",
+          "label": "귀맥 라벤더",
+          "ord": 3,
+          "status": "pending",
+          "type": "product",
+          "window": "12/21~24 발표"
+        },
+        "08l_suaire": {
+          "group": "공팔리터",
+          "kind": "체험단",
+          "label": "수아이레",
+          "ord": 4,
+          "status": "pending",
+          "type": "product",
+          "window": "12/22~25 발표"
+        },
+        "08l_willslip": {
+          "group": "공팔리터",
+          "kind": "체험단",
+          "label": "윌슬립 (블랙)",
+          "ord": 1,
+          "status": "pending",
+          "type": "product",
+          "window": "12/20~23 발표"
+        },
+        "ediya_mundae": {
+          "group": "이디야",
+          "kind": "이벤트",
+          "label": "이디야 × 문대 생일 X 이벤트 (아크릴 세트)",
+          "ord": 13,
+          "status": "pending",
+          "type": "product",
+          "window": "12/22 발표"
+        },
+        "lush": {
+          "group": "러쉬",
+          "kind": "체험단",
+          "label": "러쉬 체험단",
+          "ord": 8,
+          "status": "pending",
+          "type": "product",
+          "window": "12/28 발표"
+        },
+        "pw_hanyul": {
+          "group": "파우더룸",
+          "kind": "체험단",
+          "label": "한율 쑥떡팩폼 (올리브영 큐레이터)",
+          "ord": 7,
+          "status": "pending",
+          "type": "product",
+          "window": "12/28 발표"
+        },
+        "pw_noet": {
+          "group": "파우더룸",
+          "kind": "체험단",
+          "label": "노에트 베어 멜트 치크",
+          "ord": 5,
+          "status": "pending",
+          "type": "product",
+          "window": "12/22 발표"
+        },
+        "pw_slowhuming": {
+          "group": "파우더룸",
+          "kind": "체험단",
+          "label": "슬로우허밍",
+          "ord": 6,
+          "status": "pending",
+          "type": "product",
+          "window": "12/23 발표 · 후기 12/25~27"
+        },
+        "quiz_broadcast": {
+          "group": "퀴즈",
+          "kind": "퀴즈",
+          "label": "방송통계포털 12월 OX 퀴즈",
+          "ord": 9,
+          "status": "pending",
+          "type": "point",
+          "window": "12/23 발표"
+        },
+        "quiz_nps_cho": {
+          "group": "퀴즈",
+          "kind": "퀴즈",
+          "label": "국민연금 웹진 206호 초성 퀴즈",
+          "ord": 11,
+          "status": "pending",
+          "type": "point",
+          "window": "12/31 발표"
+        },
+        "quiz_nps_onair": {
+          "group": "퀴즈",
+          "kind": "퀴즈",
+          "label": "국민연금 온에어 새 단장 초성 퀴즈",
+          "ord": 12,
+          "status": "pending",
+          "type": "point",
+          "window": "발표일 미확인"
+        },
+        "quiz_nps_ox": {
+          "group": "퀴즈",
+          "kind": "퀴즈",
+          "label": "국민연금 웹진 206호 OX 퀴즈",
+          "ord": 10,
+          "status": "pending",
+          "type": "point",
+          "window": "12/31 발표"
+        }
+      },
+      "updated": 1797678387726,
+      "v": 1
+    }
+  },
+  "today": {
+    "date": "2026-12-19",
+    "ddays": {
+      "08l_gwimaek": {
+        "date": "2026-12-21",
+        "end": "2026-12-24",
+        "kind": "체험단",
+        "label": "공팔리터 귀맥 2종 선정 발표",
+        "ord": 3,
+        "where": "공팔리터 · 08liter.com"
+      },
+      "08l_suaire": {
+        "date": "2026-12-22",
+        "end": "2026-12-25",
+        "kind": "체험단",
+        "label": "공팔리터 수아이레 선정 발표",
+        "ord": 6,
+        "where": "공팔리터 · 08liter.com"
+      },
+      "08l_willslip": {
+        "date": "2026-12-20",
+        "end": "2026-12-23",
+        "kind": "체험단",
+        "label": "공팔리터 윌슬립 선정 발표",
+        "ord": 2,
+        "where": "공팔리터 · 08liter.com"
+      },
+      "ediya_mundae": {
+        "date": "2026-12-22",
+        "kind": "이벤트",
+        "label": "이디야 × 문대 X 이벤트 발표",
+        "ord": 4,
+        "where": "@Haren_476"
+      },
+      "lush": {
+        "date": "2026-12-28",
+        "kind": "체험단",
+        "label": "러쉬 체험단 발표",
+        "ord": 10,
+        "where": "러쉬"
+      },
+      "pw_hanyul": {
+        "date": "2026-12-28",
+        "kind": "체험단",
+        "label": "파우더룸 한율 쑥떡팩폼 발표",
+        "ord": 9,
+        "where": "파우더룸 · 올리브영 큐레이터"
+      },
+      "pw_noet": {
+        "date": "2026-12-22",
+        "kind": "체험단",
+        "label": "파우더룸 노에트 치크 발표",
+        "ord": 5,
+        "where": "파우더룸 · @si.u_99"
+      },
+      "pw_slowhuming": {
+        "date": "2026-12-23",
+        "kind": "체험단",
+        "label": "파우더룸 슬로우허밍 발표",
+        "ord": 7,
+        "where": "파우더룸 · 후기 12/25~27"
+      },
+      "quiz_broadcast": {
+        "date": "2026-12-23",
+        "kind": "퀴즈",
+        "label": "방송통계포털 퀴즈 발표",
+        "ord": 8,
+        "where": "방송통계포털"
+      },
+      "quiz_nps": {
+        "date": "2026-12-31",
+        "kind": "퀴즈",
+        "label": "국민연금 웹진 퀴즈 2종 발표",
+        "ord": 11,
+        "where": "국민연금"
+      },
+      "trade_day4": {
+        "date": "2026-12-19",
+        "kind": "자동 발행",
+        "label": "국제무역사 4일차 스레드 자동 발행",
+        "ord": 1,
+        "time": "20:00",
+        "where": "@berealty.96"
+      }
+    },
+    "tasks": {
+      "coupang_proof": {
+        "detail": "@ko.ve_ 인스타 · 링크트리 승인용 스크린샷 2장 업로드 — 승인 대기",
+        "done": false,
+        "label": "쿠팡 파트너스 승인 샷 제출",
+        "ord": 1,
+        "tag": "수익"
+      },
+      "kove_link": {
+        "detail": "인스타 앱 프로필 편집 → 웹사이트 칸에 https://linktr.ee/ko.ve_ (모바일 앱 전용)",
+        "done": false,
+        "label": "@ko.ve_ 인스타 프로필에 링크트리 넣기",
+        "ord": 2,
+        "tag": "계정"
+      },
+      "musinsa": {
+        "detail": "Lv.1 웰컴 — 앱 출석 · 무퀴즈로 포인트 적립 (폰 전용)",
+        "done": false,
+        "label": "무신사 앱 출석 · 무퀴즈",
+        "ord": 3,
+        "tag": "일상"
+      },
+      "threads_kove": {
+        "detail": "캡차 통과 후 6자리 SMS 코드 입력 단계 — 010-9465-1326",
+        "done": false,
+        "label": "스레드 @ko.ve_ SMS 인증 (여유 있을 때)",
+        "ord": 4,
+        "tag": "계정"
+      }
+    },
+    "updated": 1797678387726,
+    "v": 1
+  }
+}

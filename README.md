@@ -1,24 +1,25 @@
-# ☕ 시우 스튜디오 (Siu Studio) — v4
+# ☕ 시우 스튜디오 (Siu Studio) — v5
 
-정시우님의 **1인 AI 카페 오피스** — 셋톡 팀(피클·뮤즈·제미나이)과 슬랙 팀(루나·솔라)이 카페에서 일하고, **무슨 일을 했는지는 작업 로그로**, **계정을 주제별로 어떻게 굴리는지와 기대↔실제 수익**은 v4 대시보드로 봅니다.
+정시우님의 **1인 AI 카페 오피스** — 셋톡 팀(피클·뮤즈·제미나이)과 슬랙 팀(루나·솔라)이 카페에서 일하고, **무슨 일을 했는지는 작업 로그로**, **오늘 시우님 할 일·발표 D-day·수익·트래픽·계정·운영**은 v5 대시보드로 봅니다.
 
 - 🌐 라이브: **https://sns-factory96.github.io/**
 - 🗂 저장소: `SNS-Factory96/SNS-Factory96.github.io` (GitHub Pages, `main` 브랜치 루트)
 - 🔌 실시간 DB: Firebase Realtime Database (Spark 무료 플랜)
 
-## 화면 구성 (v4)
+## 화면 구성 (v5)
 
-상단 내비 3개로 갈립니다: **☕ 카페 & 로그 · 🗂️ 계정·운영 · 💰 수익 비교**
+상단 내비 3개로 갈립니다: **☕ 카페 & 오늘 · 💰 수익·트래픽 · 📁 계정·운영**
 
 | 영역 | 내용 |
 | --- | --- |
+| 📌 오늘 시우님 할 일 & 발표 D-day | `/studio/today` — **시우님 몫**(네모를 누르면 체크 → `/studio/today/tasks/<id>/done`)과 **다가오는 발표·자동 실행 일정**(날짜순, D-day 자동 계산). 예: 쿠팡 파트너스 승인 샷 제출 · @ko.ve_ 링크트리 넣기 · 무신사 앱 출석·무퀴즈 · 스레드 @ko.ve_ SMS 인증 / 국제무역사 4일차 스레드 20:00 · 공팔리터·파우더룸·러쉬·퀴즈·이디야 발표 |
 | ☕ 카페 오피스 씬 | 아이러브커피풍 아이소메트릭 카페에 팀별로 앉은 스탭 5명(셋톡 3 · 슬랙 2) + 카운터의 대표님. 실시간 상태·말풍선, 탭하면 상세 시트(지금 하는 일 + 최근 작업 로그) |
 | 👑 대표 지시하기 | `🎵 셋톡 방으로` / `💼 슬랙으로` 스위치 + 한 줄 입력 + `보내기`. 보내면 `/studio/commands`에 `status:"pending"`으로 쌓이고, 전달 대기 중인 지시는 입력창 아래 작은 칩으로 보입니다(처리되어 `status:"done"`이 되면 사라짐) |
 | 📋 작업 로그 | `/studio/logs`에 쌓인 작업 기록을 **🎵 셋톡 / 💼 슬랙 2탭**으로 나눠서. 탭마다 건수 배지가 붙고, 고른 탭의 기록만 **최신순**으로 보입니다. 누가(이름·팀) · 언제(시간) · 어떤 일을 했는지 한 줄씩. 비어 있으면 `아직 셋톡 작업 로그가 없어요 ☕` |
-| 🗂️ 계정·운영 (v4) | `/studio/accounts`의 트랙별 **계정 목록**(어떤 사이트를 무슨 아이디로 쓰는지) + **운영 방식**(매일 몇 시에 무엇을 자동으로 돌리는지) + **진행·대기**(발표·승인 대기 항목)를 접었다 펴는 카드로. 트랙 칩을 누르면 그 카드로 이동 |
-| 💰 수익 비교 (v4) | `/studio/revenue` 기반 **기대 수익 모델 vs 실제 수익**. 위에 KPI 4개(기대 월 목표·실제 확정·달성률·파이프라인)와 달성률 바, 아래에 트랙별 기대/실제 막대 + 수익 방법 목록 + **월 목표 직접 수정**, 그 아래 **실제 수익 내역 타임라인**과 **수익 직접 기록 폼**(트랙·항목명·유형·금액·메모 → `/studio/revenue/entries`) |
+| 📁 계정·운영 (v5) | `/studio/accounts`의 트랙별 **계정 목록**(어떤 사이트를 무슨 아이디로 쓰는지) + **운영 방식**(매일 몇 시에 무엇을 자동으로 돌리는지) + **진행·대기**(발표·승인 대기 항목)를 접었다 펴는 카드로. 트랙 칩을 누르면 그 카드로 이동 |
+| 💰 수익·트래픽 보드 (v5) | `/studio/revenue` 기반. 위에 KPI 4개(기대 월 목표·실제 확정·달성률·파이프라인)와 달성률 바 → **💳 수익 채널 보드**(Gumroad 3종 · 쿠팡 파트너스 · 체험단·이벤트 절약액 → `/studio/revenue/channels`) → **🎁 체험단·이벤트 절약액**(응모 13건, 당첨 시 절약액 입력 → `/studio/revenue/savings`) → **📈 클릭·전환 기록**(채널·클릭·전환·메모 → `/studio/revenue/traffic/items`) → 트랙별 기대/실제 막대 + 월 목표 수정 → **실제 수익 내역** 타임라인 → **수익 직접 기록 폼**(`/studio/revenue/entries`) |
 
-팀 채팅방, 카페 평면도, 대표실, 콘텐츠·SNS, 이벤트·체험단, 수익·재무, 요약 숫자 카드는 v3에서 **모두 삭제**했습니다. v4는 카페 씬·지시창·작업 로그를 그대로 두고 **계정·운영**과 **수익 비교** 두 화면만 더했습니다. 데이터는 `agents`(카페 캐릭터 상태), `logs`(작업 로그), `commands`(대표 지시 큐), `accounts`(트랙·계정), `revenue`(기대 모델·실제 내역) 다섯 갈래입니다.
+팀 채팅방, 카페 평면도, 대표실, 콘텐츠·SNS, 이벤트·체험단, 수익·재무, 요약 숫자 카드는 v3에서 **모두 삭제**했습니다. v4는 카페 씬·지시창·작업 로그를 그대로 두고 **계정·운영**과 **수익 비교** 두 화면만 더했습니다. v5는 **1번(오늘 할 일·발표 D-day 중심) + 2번(수익·트래픽 보드)** 결합 개편으로 `today` 를 더하고 `revenue` 에 `channels`·`traffic`·`savings` 를 붙였습니다. 데이터는 `agents`(카페 캐릭터 상태), `logs`(작업 로그), `commands`(대표 지시 큐), `accounts`(트랙·계정), `revenue`(기대 모델·실제 내역·채널·트래픽·절약액), `today`(오늘 할 일·D-day) 여섯 갈래입니다.
 
 ## 디자인
 
@@ -88,11 +89,17 @@
              { from, name, team:"settalk|slack", text, ts }
   commands/{pushKey}
              { target:"settalk|slack", text, ts, status:"pending|done" }
-  accounts   { v:4, updated, tracks:{ t1, t2, t3a, t3b } }        ← v4
+  accounts   { v:5, updated, tracks:{ t1, t2, t3a, t3b } }        ← v4 · v5
   revenue
     models   { v:4, currency:"KRW", usdKrw, updated, note, tracks:{ t1, t2, t3a, t3b } }   ← v4
     entries/{pushKey}
              { track:"t1|t2|t3a|t3b", title, type:"cash|point|product", amount(원), memo, ts }
+    channels { v:1, updated, items:{ gumroad:{...products[]}, coupang:{...links[]} } }   ← v5
+    traffic  { v:1, updated, items/{pushKey}: { channel, clicks, conversions, memo, ts } }   ← v5
+    savings  { v:1, updated, items/{id}: { ord, group, label, kind, window, type, status:"pending|won", amount, ts } }   ← v5
+  today      { v:1, date, updated,
+               tasks/{id}: { ord, label, detail, tag, done },
+               ddays/{id}: { ord, date, end?, time?, label, where, kind } }   ← v5
 ```
 
 ### 트랙 (`/studio/accounts/tracks/{t1|t2|t3a|t3b}`)
@@ -127,7 +134,7 @@
 - `methods`는 “어디서 어떻게 돈을 낼지” 목록입니다. 화면은 이 목록을 그대로 보여주고 합계를 기대치로 씁니다.
 - `revenue.entries`가 비어 있으면 화면에 `아직 기록된 실제 수익이 없어요`가 뜨고, 실제 합계는 0원입니다.
 
-> `accounts` · `revenue.models`의 시드 원본은 이 폴더의 `firebase-seed-v4.json`입니다. 스튜디오 HTML 안의 `<script id="seedData">` 블록과 같은 내용이라, DB가 끊겨도 화면이 예비 데이터로 그대로 보입니다.
+> `accounts` · `revenue`(models·channels·traffic·savings) · `today` 시드 원본은 이 폴더의 `firebase-seed-v5.json`(이전 v4는 `firebase-seed-v4.json`)입니다. 스튜디오 HTML 안의 `<script id="seedData">` 블록과 같은 내용이라, DB가 끊겨도 화면이 예비 데이터로 그대로 보입니다.
 
 ### 필드 규칙
 
@@ -232,13 +239,41 @@ curl "https://siu-studio-ef3ef-default-rtdb.asia-southeast1.firebasedatabase.app
 - `amount`는 **원 단위 숫자**입니다(달러 판매분은 환산해서 적기).
 - `goal`을 고치면 화면의 기대 합계와 달성률이 즉시 바뀝니다.
 
-### 6. 전체 읽기
+### 6. (v5) 오늘 할 일 · 채널 · 트래픽 · 절약액
+
+```bash
+# 오늘 할 일 체크 (PATCH 병합 — label·detail 등 다른 필드는 그대로 남습니다)
+curl -X PATCH "https://siu-studio-ef3ef-default-rtdb.asia-southeast1.firebasedatabase.app/studio/today/tasks/coupang_proof.json" \
+  -H "Content-Type: application/json" -d '{"done":true}'
+
+# 클릭·전환 기록 추가 (POST → 자동 키) / 삭제
+curl -X POST "https://siu-studio-ef3ef-default-rtdb.asia-southeast1.firebasedatabase.app/studio/revenue/traffic/items.json" \
+  -H "Content-Type: application/json" \
+  -d '{"channel":"coupang","clicks":12,"conversions":1,"memo":"인스타 @ko.ve_ 게시 → 링크트리","ts":1797678000000}'
+curl -X DELETE "https://siu-studio-ef3ef-default-rtdb.asia-southeast1.firebasedatabase.app/studio/revenue/traffic/items/{pushKey}.json"
+
+# 체험단·이벤트 당첨 → 절약액 기록 (savings/items/<id> 를 won 으로 + entries 에 한 건 추가)
+curl -X PATCH "https://siu-studio-ef3ef-default-rtdb.asia-southeast1.firebasedatabase.app/studio/revenue/savings/items/08l_willslip.json" \
+  -H "Content-Type: application/json" -d '{"status":"won","amount":35000,"ts":1797678000000}'
+
+# 채널 보드 · 오늘 할 일 읽기
+curl "https://siu-studio-ef3ef-default-rtdb.asia-southeast1.firebasedatabase.app/studio/revenue/channels.json"
+curl "https://siu-studio-ef3ef-default-rtdb.asia-southeast1.firebasedatabase.app/studio/today.json"
+```
+
+- `today.tasks.<id>`: `{ ord, label, detail, tag, done }` — `done` 이 체크 상태입니다.
+- `today.ddays.<id>`: `{ ord, date("YYYY-MM-DD"), end?, time?("HH:MM"), label, where, kind }` — 화면이 오늘 날짜로 D-day 를 계산해 날짜순으로 보여줍니다.
+- `traffic.items.<key>`: `{ channel("coupang|gumroad|instagram|threads|linktree|trade|other"), clicks, conversions, memo, ts }`.
+- `savings.items.<id>`: `{ ord, group, label, kind, window, type("cash|point|product"), status("pending|won|lost"), amount?, ts? }`.
+- 미니앱(`siu-studio-app/`)은 같은 루트를 Flask `app.py`(`api/today/tasks/<id>`, `api/revenue/traffic`, `api/revenue/savings/<id>/win`)로 거칩니다.
+
+### 7. 전체 읽기
 
 ```bash
 curl "https://siu-studio-ef3ef-default-rtdb.asia-southeast1.firebasedatabase.app/studio.json"
 ```
 
-### 7. JavaScript(Web SDK)에서 붙을 때
+### 8. JavaScript(Web SDK)에서 붙을 때
 
 ```js
 import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.5/firebase-app.js";
