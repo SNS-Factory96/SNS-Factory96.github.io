@@ -1,0 +1,20 @@
+{
+  "v": 1,
+  "actions": {
+    "coupang_review": { "state": "todo" },
+    "kove_links": { "state": "todo" },
+    "onebite_insta": { "state": "todo" }
+  },
+  "ddays": {
+    "08l_willslip": { "checked": false },
+    "08l_gwimaek": { "checked": false },
+    "08l_suaire": { "checked": false },
+    "ediya_mundae": { "checked": false },
+    "pw_noet": { "checked": false },
+    "pw_slowhuming": { "checked": false },
+    "quiz_broadcast": { "checked": false },
+    "pw_hanyul": { "checked": false },
+    "lush": { "checked": false },
+    "quiz_nps": { "checked": false }
+  }
+}
