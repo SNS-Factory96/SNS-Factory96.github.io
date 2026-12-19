@@ -1,0 +1,66 @@
+<div class="separator" style="clear: both; text-align: center;"><a href="https://sns-factory96.github.io/blogger-thumbs/20261220/autopilot_02.png" style="display: block; padding: 1em 0; text-align: center;"><img alt="노션 업무 위키 AI 자동 정리" border="0" data-original-height="630" data-original-width="1200" src="https://sns-factory96.github.io/blogger-thumbs/20261220/autopilot_02.png" width="600"/></a></div>
+<p style="color: #334155; font-size: 17px; line-height: 1.8;">노션에 회의록·자료를 쌓아 두어도 <strong>다시 찾지 못하면 업무 위키가 아닙니다</strong>. 자료가 흩어지기 전에 AI로 분류 기준을 만들고, 노션 데이터베이스로 바꿔 두면 검색과 인수인계가 훨씬 쉬워집니다.</p>
+<p style="color: #334155; font-size: 17px; line-height: 1.8;">이 글에서는 <strong>노션 업무 위키를 AI로 자동 정리</strong>하는 3단계와 복붙 프롬프트를 정리했습니다.</p>
+<div style="background: #ECFDF5; border-left: 5px solid #10B981; border-radius: 14px; border: 1px solid #A7F3D0; margin: 24px 0; padding: 20px 24px;">
+<p style="color: #047857; font-size: 12px; font-weight: 800; letter-spacing: 1.5px; margin: 0 0 10px;">한눈에 요약</p>
+<ul style="color: #111827; line-height: 1.8; margin: 0; padding-left: 20px;">
+<li>위키는 ‘문서 보관함’이 아니라 <strong>데이터베이스</strong>가 되어야 찾을 수 있습니다.</li>
+<li>자료 수집 → 속성 설계 → 태그·템플릿 순서로 AI와 함께 정리합니다.</li>
+<li>회의록·자료 양식이 하나로 통일되면 새 글이 들어올 때마다 자동에 가까워집니다.</li>
+</ul>
+</div>
+<h2>1단계. 흩어진 자료 한곳에 모으기</h2>
+<ul style="color: #334155; line-height: 1.8;">
+<li>회의록·메모·링크·파일을 한 페이지 ‘업무 위키 인박스’에 일단 모읍니다.</li>
+<li>표가 아닌 글로 남은 자료부터 하나씩 꺼내 정리합니다.</li>
+<li>자주 찾는 자료(회의록, 거래처, 프로젝트) 3종을 먼저 고릅니다.</li>
+<li>민감한 자료는 데이터베이스에 넣기 전에 가리고 분리합니다.</li>
+</ul>
+<h2>2단계. 데이터베이스 속성 설계</h2>
+<p style="color: #334155; font-size: 17px; line-height: 1.8;">노션 데이터베이스의 핵심은 속성(컬럼)입니다. AI에게 내 업무 기준을 주면 아래와 같은 속성 초안을 만들어 줍니다.</p>
+<ul style="color: #334155; line-height: 1.8;">
+<li>제목·날짜·담당자·상태(완료/진행)·분류(프로젝트/거래처) 5개 속성부터 시작</li>
+<li>본문에는 ‘결정 사항·요약·다음 할 일’을 고정으로 둡니다.</li>
+<li>태그는 3개 이하로 유지해 검색이 쉬운 구조로 만듭니다.</li>
+<li>템플릿 버튼을 만들어 새 회의록마다 같은 형식이 나오게 합니다.</li>
+</ul>
+<h2>3단계. 복붙 프롬프트 3종</h2>
+<h3>① 노션 데이터베이스 설계</h3>
+<pre><code>내 업무는 [프로젝트 관리 / 회의록 / 거래처 관리]야.<br />노션 데이터베이스에 넣을 속성 5개를 추천하고, 각 속성의 선택지와 사용 예시를 표로 정리해 줘.<br />초보자도 바로 만들 수 있게 간단하게 써 줘.</code></pre>
+<h3>② 회의록을 위키 글 형식으로 정리</h3>
+<pre><code>아래 회의록을 노션 위키에 바로 붙일 수 있는 형식으로 정리해 줘.<br />구성: 제목(날짜 포함) / 한 줄 요약 / 결정 사항 / 할 일(담당자·마감일) / 태그 3개.<br />회의에 없던 내용은 지어내지 마.<br /><br />[회의록 원문]</code></pre>
+<h3>③ 태그·제목 정리</h3>
+<pre><code>아래 글 목록을 겹치지 않는 태그로 묶어 줘.<br />태그는 12개 이내, 비슷한 주제는 하나로 통합하고, 각 글에 추천 제목과 태그 2개를 붙여 줘.<br /><br />[글 목록]</code></pre>
+<h2>위키 정리 체크리스트</h2>
+<div style="background: #F8FAFC; border-radius: 14px; border: 1px solid #E2E8F0; margin: 8px 0 24px; padding: 20px 24px;">
+<p style="color: #047857; font-size: 13px; font-weight: 800; letter-spacing: 0.06em; margin: 0 0 12px;">CHECKLIST</p>
+<p style="color: #111827; font-size: 15px; line-height: 1.6; margin: 0 0 10px;"><span style="color: #10b981; font-weight: 800;">☐</span> 모든 자료가 한 데이터베이스에 들어갔는가</p>
+<p style="color: #111827; font-size: 15px; line-height: 1.6; margin: 0 0 10px;"><span style="color: #10b981; font-weight: 800;">☐</span> 제목·날짜·담당자·상태·분류 5개 속성이 있는가</p>
+<p style="color: #111827; font-size: 15px; line-height: 1.6; margin: 0 0 10px;"><span style="color: #10b981; font-weight: 800;">☐</span> 새 회의록은 템플릿 버튼으로 만드는가</p>
+<p style="color: #111827; font-size: 15px; line-height: 1.6; margin: 0 0 10px;"><span style="color: #10b981; font-weight: 800;">☐</span> 같은 의미의 태그가 중복되지 않았는가</p>
+</div>
+<h2>4단계. 반복 작업을 줄이는 운영 팁</h2>
+<p style="color: #334155; font-size: 17px; line-height: 1.8;">위키는 만드는 것이 아니라 유지하는 것이 핵심입니다. 아래 습관을 들이면 새 자료가 들어와도 같은 구조가 유지됩니다.</p>
+<ul style="color: #334155; line-height: 1.8;">
+<li>새 회의록은 템플릿 버튼으로만 만들기 — 형식이 흔들리지 않습니다.</li>
+<li>태그는 3개 이내, 같은 의미의 태그를 새로 만들지 않기</li>
+<li>월요일 아침 10분: 지난주 회의록의 ‘할 일’을 노션에 옮기기</li>
+<li>분기마다 안 쓰는 페이지는 ‘보관’ 뷰로 옮겨 검색 결과를 깔끔하게</li>
+<li>권한이 필요한 자료는 별도 페이지로 분리해 공유 범위를 지정</li>
+</ul>
+<h3>노션 무료 플랜에서도 데이터베이스 속성·템플릿을 다 쓸 수 있나요?</h3>
+<p style="color: #334155; font-size: 17px; line-height: 1.8;">기본 데이터베이스·템플릿 버튼·뷰 기능은 무료 플랜에서도 대부분 사용할 수 있습니다. 팀 공유·방문자 수 등 일부 기능은 플랜에 따라 다르니 무료 범위를 확인하세요.</p>
+<h2>자주 묻는 질문 (FAQ)</h2>
+<h3>노션 데이터베이스는 처음부터 필요한가요?</h3>
+<p style="color: #334155; font-size: 17px; line-height: 1.8;">아니요. 먼저 회의록·프로젝트 등 자주 찾는 자료를 한 페이지에 모으고, 그다음 데이터베이스로 옮기면 부담이 줄어듭니다.</p>
+<h3>AI에게 어떤 기준을 주어야 하나요?</h3>
+<p style="color: #334155; font-size: 17px; line-height: 1.8;">내가 자주 찾는 항목(날짜, 담당자, 거래처, 상태 등)과 태그 개수 제한을 알려 주면 일관된 구조를 만들어 줍니다.</p>
+<h3>민감한 자료는 어떻게 해야 하나요?</h3>
+<p style="color: #334155; font-size: 17px; line-height: 1.8;">고객 정보·계약 금액 등 민감한 내용은 지우거나 마스킹한 뒤 입력하세요. 접근 권한이 제한된 문서는 별도 데이터베이스로 분리합니다.</p>
+<p style="color: #334155; font-size: 17px; line-height: 1.8;">업무 위키는 한 번 만들면 끝이 아니라, 회의록이 새로 생길 때마다 같은 형식으로 쌓는 것이 중요합니다. 이 구조를 노션 템플릿으로 정리한 PDF도 함께 준비했습니다.</p>
+<div style="background: #ECFDF5; border-left: 5px solid #10B981; border-radius: 14px; border: 1px solid #A7F3D0; margin: 36px 0 8px; padding: 26px 24px;">
+<p style="color: #047857; font-size: 12px; font-weight: 700; letter-spacing: 1.5px; margin: 0 0 6px;">PROMPT PACK · $9</p>
+<p style="color: #111827; font-size: 19px; font-weight: 700; line-height: 1.45; margin: 0 0 8px;">AI 오토파일럿 · 노션 루틴 &amp; AI 업무 자동화 프롬프트 팩</p>
+<p style="color: #374151; font-size: 14px; line-height: 1.75; margin: 0 0 18px;">이 글의 노션 데이터베이스 설계와 프롬프트를 PDF 15페이지 + 노션 템플릿으로 정리했습니다. 복제해서 바로 적용해 보세요.</p>
+<p style="margin: 0; text-align: center;"><a href="https://solasfactory.gumroad.com/l/mrmxrw" rel="noopener" style="background: #10B981; border-radius: 9999px; color: white; display: inline-block; font-size: 15px; font-weight: 700; padding: 14px 26px; text-decoration: none;" target="_blank">프롬프트 팩 구매하기 · $9 →</a></p>
+</div>

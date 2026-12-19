@@ -1,0 +1,69 @@
+<div class="separator" style="clear: both; text-align: center;"><a href="https://sns-factory96.github.io/blogger-thumbs/20261220/autopilot_01.png" style="display: block; padding: 1em 0; text-align: center;"><img alt="주간보고 5분 컷 ChatGPT 프롬프트 5종" border="0" data-original-height="630" data-original-width="1200" src="https://sns-factory96.github.io/blogger-thumbs/20261220/autopilot_01.png" width="600"/></a></div>
+<p style="color: #334155; font-size: 17px; line-height: 1.8;">금요일 오후가 되면 “이번 주 뭐 했더라”부터 막막합니다. 하지만 평소에 남긴 <strong>업무 메모·메신저 기록</strong>만 있으면, AI로 <strong>주간보고를 5분 만에</strong> 끝낼 수 있습니다.</p>
+<p style="color: #334155; font-size: 17px; line-height: 1.8;">이 글에서는 바로 복사해서 쓸 수 있는 <strong>주간보고 프롬프트 5종</strong>과 매주 반복하는 순서를 정리했습니다.</p>
+<div style="background: #ECFDF5; border-left: 5px solid #10B981; border-radius: 14px; border: 1px solid #A7F3D0; margin: 24px 0; padding: 20px 24px;">
+<p style="color: #047857; font-size: 12px; font-weight: 800; letter-spacing: 1.5px; margin: 0 0 10px;">한눈에 요약</p>
+<ul style="color: #111827; line-height: 1.8; margin: 0; padding-left: 20px;">
+<li>업무 메모를 <strong>완료·진행 중·이슈</strong>로 나누고, 성과 문장으로 바꾼 뒤 주간보고 형식으로 정리합니다.</li>
+<li><strong>복붙 프롬프트 5종</strong>(정리 → 성과 문장 → 보고서 → 공유 메시지 → 다음 주 계획)을 순서대로 사용합니다.</li>
+<li>매주 같은 템플릿으로 반복하면 보고서 작성 시간이 30분에서 5분으로 줄어듭니다.</li>
+</ul>
+</div>
+<h2>1단계. 주간보고 전: 업무 기록 준비</h2>
+<ul style="color: #334155; line-height: 1.8;">
+<li>메신저·노션·캘린더에서 이번 주 한 일을 한 줄씩 적습니다.</li>
+<li>완료 / 진행 중 / 이슈·도움 요청으로 미리 나눠 둡니다.</li>
+<li>가능하면 숫자와 결과(건수, %, 절감 시간)를 함께 적습니다.</li>
+<li>고객명·개인정보 등 민감한 내용은 지우고 넣습니다.</li>
+</ul>
+<h2>2단계. 복붙 프롬프트 5종</h2>
+<p style="color: #334155; font-size: 17px; line-height: 1.8;">아래 프롬프트를 ① → ⑤ 순서로 붙여 넣으면 주간보고 한 세트가 완성됩니다.</p>
+<h3>① 업무 메모 분류</h3>
+<pre><code>아래 이번 주 업무 메모를 ① 완료 ② 진행 중 ③ 이슈·도움 요청으로 나눠 정리해 줘.<br />각 항목은 한 줄로 쓰고, 메모에 없는 내용은 지어내지 마.<br /><br />[이번 주 업무 메모]</code></pre>
+<h3>② 성과 문장 변환</h3>
+<pre><code>아래 완료 업무를 ‘무엇을 → 어떻게 → 어떤 결과’ 순서의 성과 문장으로 바꿔 줘.<br />숫자가 있으면 앞에 쓰고, 과장 없이 담백하게 써 줘.<br /><br />[완료 업무 목록]</code></pre>
+<h3>③ 주간보고 본문 작성</h3>
+<pre><code>아래 내용을 주간보고 형식으로 정리해 줘.<br />구성: ① 이번 주 성과(3줄) ② 진행 중 업무 ③ 이슈·협의 필요 ④ 다음 주 계획.<br />전체 300자 이내, 팀장이 30초에 읽을 수 있게 써 줘.<br /><br />[성과 문장 + 진행 중 업무 + 이슈]</code></pre>
+<h3>④ 팀 공유 메시지</h3>
+<pre><code>위 주간보고를 팀 메신저에 붙일 5줄짜리 공유 메시지로 바꿔 줘.<br />맨 앞에 [이번 주]와 날짜를 넣고, 성과 2개와 다음 주 핵심 1개만 담아 줘.<br /><br />[③의 주간보고]</code></pre>
+<h3>⑤ 다음 주 계획·요청사항</h3>
+<pre><code>아래 다음 주 예정 업무를 ① 꼭 할 일 ② 시간이 되면 할 일 ③ 도움이 필요한 일로 나눠 줘.<br />각 항목에 예상 마감일과 필요한 협조를 한 줄씩 붙여 줘.<br /><br />[다음 주 예정 업무]</code></pre>
+<h2>3단계. 주간보고 품질을 올리는 팁</h2>
+<ul style="color: #334155; line-height: 1.8;">
+<li>“팀장이 30초에 읽는다”는 기준을 프롬프트에 꼭 넣습니다.</li>
+<li>숫자·결론을 먼저 쓰게 하고, 과정은 뒤로 빼게 합니다.</li>
+<li>같은 주간보고는 노션 ‘주간 기록’에 제목(날짜)으로 저장해 검색에 씁니다.</li>
+<li>다음 주에는 지난주 보고서를 붙여 ‘개선점’을 먼저 물어봅니다.</li>
+</ul>
+<h2>주간보고 정리 체크리스트</h2>
+<div style="background: #F8FAFC; border-radius: 14px; border: 1px solid #E2E8F0; margin: 8px 0 24px; padding: 20px 24px;">
+<p style="color: #047857; font-size: 13px; font-weight: 800; letter-spacing: 0.06em; margin: 0 0 12px;">CHECKLIST</p>
+<p style="color: #111827; font-size: 15px; line-height: 1.6; margin: 0 0 10px;"><span style="color: #10b981; font-weight: 800;">☐</span> 업무 메모를 완료·진행·이슈로 나눴는가</p>
+<p style="color: #111827; font-size: 15px; line-height: 1.6; margin: 0 0 10px;"><span style="color: #10b981; font-weight: 800;">☐</span> 성과 문장에 숫자와 결과가 들어갔는가</p>
+<p style="color: #111827; font-size: 15px; line-height: 1.6; margin: 0 0 10px;"><span style="color: #10b981; font-weight: 800;">☐</span> 이슈·협의 필요 항목에 담당자와 마감일이 있는가</p>
+<p style="color: #111827; font-size: 15px; line-height: 1.6; margin: 0 0 10px;"><span style="color: #10b981; font-weight: 800;">☐</span> 다음 주 계획이 3줄 이내로 정리됐는가</p>
+</div>
+<h2>실전 활용: 매주 반복하는 주간보고 루틴</h2>
+<p style="color: #334155; font-size: 17px; line-height: 1.8;">주간보고는 한 번 잘 쓰고 끝나는 문서가 아닙니다. 노션에 ‘주간보고’ 페이지를 만들고 매주 금요일 같은 템플릿을 복제해 두면, 다음 주에는 업무 메모만 바꿔 5분 만에 완성됩니다.</p>
+<ul style="color: #334155; line-height: 1.8;">
+<li>월요일: 이번 주 목표 3개를 주간보고 상단에 미리 적어 둡니다.</li>
+<li>매일 퇴근 전: 한 일·이슈를 한 줄씩 메모해 둡니다.</li>
+<li>금요일: 위 프롬프트 ①~⑤를 순서대로 실행합니다.</li>
+<li>제출 후: 팀장 피드백을 다음 주 계획에 반영합니다.</li>
+</ul>
+<h3>주간보고 분량은 어느 정도가 적당한가요?</h3>
+<p style="color: #334155; font-size: 17px; line-height: 1.8;">보통 A4 반 장, 300~500자 정도면 충분합니다. 팀장이 30초 안에 읽고 핵심을 파악할 수 있도록 숫자와 결론을 앞에 두세요.</p>
+<h2>자주 묻는 질문 (FAQ)</h2>
+<h3>주간보고 프롬프트에 무엇을 먼저 넣어야 하나요?</h3>
+<p style="color: #334155; font-size: 17px; line-height: 1.8;">이번 주 업무 메모를 완료·진행·이슈로 나눠 한 줄씩만 정리해 넣으면 됩니다. 숫자와 결과를 함께 적을수록 성과 문장이 좋아집니다.</p>
+<h3>AI가 쓴 주간보고를 그대로 내도 되나요?</h3>
+<p style="color: #334155; font-size: 17px; line-height: 1.8;">초안으로 활용하고, 실제 수치와 진행 상황은 반드시 본인이 확인해 고치세요. 특히 마감일·담당자·약속 일정은 직접 확인하는 것이 안전합니다.</p>
+<h3>민감한 내용은 어떻게 하나요?</h3>
+<p style="color: #334155; font-size: 17px; line-height: 1.8;">고객명·개인정보·미공개 자료는 빼고 입력하세요. 사내 보안 규정에 따라 외부 AI 사용 가능 범위를 먼저 확인합니다.</p>
+<p style="color: #334155; font-size: 17px; line-height: 1.8;">매주 금요일, 업무 메모만 10줄 적어 위 프롬프트를 돌려 보세요. 이 루틴을 노션 템플릿으로 정리한 PDF도 함께 준비했습니다.</p>
+<div style="background: #ECFDF5; border-left: 5px solid #10B981; border-radius: 14px; border: 1px solid #A7F3D0; margin: 36px 0 8px; padding: 26px 24px;">
+<p style="color: #047857; font-size: 12px; font-weight: 700; letter-spacing: 1.5px; margin: 0 0 6px;">PROMPT PACK · $9</p>
+<p style="color: #111827; font-size: 19px; font-weight: 700; line-height: 1.45; margin: 0 0 8px;">AI 오토파일럿 · 노션 루틴 &amp; AI 업무 자동화 프롬프트 팩</p>
+<p style="color: #374151; font-size: 14px; line-height: 1.75; margin: 0 0 18px;">이 글의 프롬프트와 주간 루틴을 PDF 15페이지 + 노션 템플릿으로 정리했습니다. 복제해서 이번 주 금요일부터 바로 적용해 보세요.</p>
+<p style="margin: 0; text-align: center;"><a href="https://solasfactory.gumroad.com/l/mrmxrw" rel="noopener" style="background: #10B981; border-radius: 9999px; color: white; display: inline-block; font-size: 15px; font-weight: 700; padding: 14px 26px; text-decoration: none;" target="_blank">프롬프트 팩 구매하기 · $9 →</a></p>
+</div>
