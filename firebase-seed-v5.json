@@ -1,6 +1,6 @@
 {
   "v": 5,
-  "updated": 1797678387726,
+  "updated": 1797679390841,
   "accounts": {
     "tracks": {
       "t1": {
@@ -98,8 +98,8 @@
             "ic": "TH",
             "label": "스레드 @ko.ve_",
             "ord": 9,
-            "role": "개설 중 · SMS 6자리 인증 대기",
-            "status": "wait"
+            "role": "생성 완료 (인스타 연동)",
+            "status": "ref"
           },
           "x_haren": {
             "handle": "@Haren_476",
@@ -418,7 +418,7 @@
         "team": "셋톡 팀 · 뮤즈 · 제미나이 · 피클"
       }
     },
-    "updated": 1797678387726,
+    "updated": 1797679390841,
     "v": 5
   },
   "revenue": {
@@ -810,16 +810,9 @@
         "label": "무신사 앱 출석 · 무퀴즈",
         "ord": 3,
         "tag": "일상"
-      },
-      "threads_kove": {
-        "detail": "캡차 통과 후 6자리 SMS 코드 입력 단계 — 010-9465-1326",
-        "done": false,
-        "label": "스레드 @ko.ve_ SMS 인증 (여유 있을 때)",
-        "ord": 4,
-        "tag": "계정"
       }
     },
-    "updated": 1797678387726,
+    "updated": 1797679390841,
     "v": 1
   }
 }

@@ -637,6 +637,7 @@
   }
   .acc-tag.active { color: #0b6b5f; background: #e8fdf6; border-color: #c9f2e6; }
   .acc-tag.wait { color: #9a6a0f; background: #fff8e9; border-color: #ffe7bc; }
+  .acc-tag.ref { color: #5b6470; background: #f2f4f7; border-color: #dfe3e8; }
 
   .routine { background: linear-gradient(180deg, #f8fffd, #f1fdf9); border: 1px solid #e3f6f0; border-radius: 16px; padding: 10px 12px 11px; }
   .routine .rt { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
@@ -1187,7 +1188,7 @@
 <script id="seedData" type="application/json">
 {
   "v": 5,
-  "updated": 1797678387726,
+  "updated": 1797679390841,
   "accounts": {
     "tracks": {
       "t1": {
@@ -1285,8 +1286,8 @@
             "ic": "TH",
             "label": "스레드 @ko.ve_",
             "ord": 9,
-            "role": "개설 중 · SMS 6자리 인증 대기",
-            "status": "wait"
+            "role": "생성 완료 (인스타 연동)",
+            "status": "ref"
           },
           "x_haren": {
             "handle": "@Haren_476",
@@ -1605,7 +1606,7 @@
         "team": "셋톡 팀 · 뮤즈 · 제미나이 · 피클"
       }
     },
-    "updated": 1797678387726,
+    "updated": 1797679390841,
     "v": 5
   },
   "revenue": {
@@ -1995,16 +1996,9 @@
         "label": "무신사 앱 출석 · 무퀴즈",
         "ord": 3,
         "tag": "일상"
-      },
-      "threads_kove": {
-        "detail": "캡차 통과 후 6자리 SMS 코드 입력 단계 — 010-9465-1326",
-        "done": false,
-        "label": "스레드 @ko.ve_ SMS 인증 (여유 있을 때)",
-        "ord": 4,
-        "tag": "계정"
       }
     },
-    "updated": 1797678387726,
+    "updated": 1797679390841,
     "v": 1
   }
 }
@@ -2543,8 +2537,8 @@ function trackCard(k, t, open) {
     + (a.handle ? '<span class="acc-ho">' + esc(a.handle) + "</span>" : "")
     + (a.role ? '<span class="acc-role">' + esc(a.role) + "</span>" : "")
     + "</div>"
-    + '<span class="acc-tag ' + (a.status === "wait" ? "wait" : "active") + '">'
-    + (a.status === "wait" ? "준비 중" : "사용 중") + "</span></div>").join("");
+    + '<span class="acc-tag ' + (a.status === "wait" ? "wait" : a.status === "ref" ? "ref" : "active") + '">'
+    + (a.status === "wait" ? "준비 중" : a.status === "ref" ? "참고" : "사용 중") + "</span></div>").join("");
 
   const r = t.routine || {};
   const steps = (r.steps || []).map((s) => "<li>" + esc(s) + "</li>").join("");
