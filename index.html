@@ -2973,6 +2973,8 @@ let chanSig = "";
 function renderChannels() {
   const box = $("channelBoard");
   if (!box) return;
+  const asOf = $("chAsOf");
+  if (asOf) asOf.textContent = state.connected ? "실시간" : "예비 데이터";
   const ch = channelData();
   const g = ch.gumroad || {};
   const c = ch.coupang || {};
