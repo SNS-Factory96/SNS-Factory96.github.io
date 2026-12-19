@@ -133,9 +133,9 @@
   var DDAY_SUMMARY = '공팔리터 12/20~25 · 이디야 문대 X 12/22 · 파우더룸 12/22·23·28 · 방송통계포털 12/23 · 러쉬 12/28 · 국민연금 12/31';
 
   var DEFAULT_DDAYS = [
-    { id: '08l_willslip', date: '2026-12-20', end: '2026-12-23', kind: '체험단', label: '공팔리터 윌슬립', where: '공팔리터 · 08liter.com' },
-    { id: '08l_gwimaek', date: '2026-12-21', end: '2026-12-24', kind: '체험단', label: '공팔리터 귀맥 2종', where: '공팔리터 · 08liter.com' },
-    { id: '08l_suaire', date: '2026-12-22', end: '2026-12-25', kind: '체험단', label: '공팔리터 수아이레', where: '공팔리터 · 08liter.com' },
+    { id: '08l_willslip', date: '2026-12-20', end: '2026-12-23', kind: '체험단', label: '공팔리터 윌슬립', where: '공팔리터' },
+    { id: '08l_gwimaek', date: '2026-12-21', end: '2026-12-24', kind: '체험단', label: '공팔리터 귀맥 2종', where: '공팔리터' },
+    { id: '08l_suaire', date: '2026-12-22', end: '2026-12-25', kind: '체험단', label: '공팔리터 수아이레', where: '공팔리터' },
     { id: 'ediya_mundae', date: '2026-12-22', kind: '이벤트', label: '이디야 × 문대 X 이벤트', where: '@Haren_476' },
     { id: 'pw_noet', date: '2026-12-22', kind: '체험단', label: '파우더룸 노에트 치크', where: '파우더룸 · @si.u_99' },
     { id: 'pw_slowhuming', date: '2026-12-23', kind: '체험단', label: '파우더룸 슬로우허밍', where: '파우더룸 · 후기 12/25~27' },
@@ -381,12 +381,10 @@
       },
         h('span', { class: 'dday-top' },
           h('span', { class: 'dday-kind k-' + d.kind, text: d.kind }),
-          h('span', { class: 'dday-when', text: fmtWhen(d) })
+          h('span', { class: 'dday-count', text: s.checked ? '확인함' : info.text })
         ),
         h('span', { class: 'dday-label', text: d.label }),
-        d.where ? h('span', { class: 'dday-where', text: d.where }) : null,
-        h('span', { class: 'dday-count', text: s.checked ? '확인함' : info.text }),
-        h('span', { class: 'dday-check-mark', html: ICONS.check })
+        h('span', { class: 'dday-where', text: fmtWhen(d) + (d.where ? ' · ' + d.where : '') })
       );
       list.appendChild(btn);
     });
