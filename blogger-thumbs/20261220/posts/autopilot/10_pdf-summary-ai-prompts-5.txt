@@ -65,7 +65,7 @@
 <p style="color: #111827; font-size: 19px; font-weight: 700; line-height: 1.45; margin: 0 0 8px;">문서 요약 로그 노션 템플릿 + AI 업무 자동화 프롬프트 팩</p>
 <p style="color: #374151; font-size: 14px; line-height: 1.75; margin: 0 0 18px;">이 글의 프롬프트 5종과 <strong>‘문서 요약 로그’ 데이터베이스(샘플 5행)</strong>를 노션 템플릿으로 만들었습니다. 노션 템플릿은 복제 링크로 바로 쓸 수 있고, PDF 15페이지 프롬프트 팩은 $9입니다.</p>
 <p style="margin: 0 0 10px; text-align: center;"><a href="https://solasfactory.gumroad.com/l/mrmxrw" rel="noopener" style="background: #10B981; border-radius: 9999px; color: white; display: inline-block; font-size: 15px; font-weight: 700; padding: 14px 26px; text-decoration: none;" target="_blank">프롬프트 팩 구매하기 · $9 →</a></p>
-<p style="margin: 0; text-align: center;"><a href="https://sky-elm-fce.notion.site/AI-43c57fa177b981499a44ddea7970ba9f?source=copy_link" rel="noopener" style="background: #FFFFFF; border: 1.5px solid #10B981; border-radius: 9999px; color: #047857; display: inline-block; font-size: 14px; font-weight: 700; padding: 11px 22px; text-decoration: none;" target="_blank">노션 템플릿 복제하기 →</a></p>
+<p style="margin: 0; text-align: center;"><a href="https://sky-elm-fce.notion.site/AI-43c57fa177b981499a44ddea7970ba9f?source=copy_link" rel="noopener" style="background: #111827; border: 1.5px solid #111827; border-radius: 9999px; color: #FFFFFF; display: inline-block; font-size: 14px; font-weight: 700; padding: 11px 22px; text-decoration: none;" target="_blank">노션 템플릿 복제하기 →</a></p>
 </div>
 <h2>3단계. 노션 ‘문서 요약 로그’로 쌓는 법</h2>
 <p style="color: #334155; font-size: 17px; line-height: 1.8;">요약은 한 번 보고 끝내면 또 다시 읽게 됩니다. 노션에 아래 속성으로 데이터베이스 하나만 만들어 두면 끝입니다.</p>
