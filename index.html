@@ -4,10 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#FAF6F0">
-  <meta name="description" content="하렌 | 수익보드 — 오늘의 할 일, 핵심 숫자 4칸, 4대 수익 트랙 파이프라인, 구글 애드센스 현황">
+  <meta name="description" content="하렌 | 수익보드 — 오늘의 할 일, 핵심 숫자 4칸, 수익 트랙 파이프라인, 구글 애드센스 현황">
   <title>하렌 | 수익보드</title>
   <link rel="icon" href="assets/favicon.png">
-  <link rel="stylesheet" href="style.css?v=65e365a5">
+  <link rel="stylesheet" href="style.css?v=73bd5ae5">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
@@ -60,7 +60,7 @@
           <h3 class="sub-title">다가오는 당첨 발표 D-day</h3>
           <span class="sub-note" id="dday-note"></span>
         </div>
-        <p class="dday-summary">공팔리터 12/20~25 · 이디야 문대 X 12/22 · 파우더룸 12/22·23·28 · 방송통계포털 12/23 · 러쉬 12/28 · 국민연금 12/31</p>
+        <p class="dday-summary">공팔리터 12/20~25·27~30 · 파우더룸 12/22·23·28 · 이디야 문대 X 12/22 · 방송통계포털 12/23 · 러쉬 12/28 · 국민연금 12/31</p>
         <div class="dday-list" id="dday-list"></div>
         <p class="dday-hint">카드를 누르면 ‘확인함’으로 체크돼요 · 체크는 Firebase RTDB에 바로 저장됩니다.</p>
       </div>
@@ -71,12 +71,12 @@
       <div class="kpi-grid" id="kpi-grid"></div>
     </section>
 
-    <!-- 3. 4대 수익 트랙 파이프라인 -->
+    <!-- 3. 수익 트랙 파이프라인 -->
     <section class="tracks-section" aria-labelledby="tracks-title">
       <div class="panel-head tracks-head">
         <div>
-          <h2 class="panel-title" id="tracks-title">4대 수익 트랙 파이프라인</h2>
-          <p class="panel-sub">발행 → 채널 → 심사 → 수익 · 막힌 곳(병목)을 한눈에</p>
+          <h2 class="panel-title" id="tracks-title">수익 트랙 파이프라인</h2>
+          <p class="panel-sub">콘텐츠 4트랙 + 설문 패널 · 사람인 구직 — 발행 → 채널 → 심사 → 수익 · 병목을 한눈에</p>
         </div>
       </div>
       <div class="tracks" id="track-list"></div>
@@ -90,7 +90,7 @@
           <p class="panel-sub">마스터 계정 1개 · 블로그 4곳 연결</p>
         </div>
         <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap">
-          <span class="pill green"><span class="dot"></span>4 / 4 연결</span>
+          <span class="pill amber"><span class="dot"></span>3곳 심사 중 · 1곳 보류</span>
           <a class="adsense-top-link" href="https://adsense.google.com/">AdSense 열기
             <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M13.5 5H19v5.5M19 5l-7.5 7.5M10.5 7H7a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2v-3.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
           </a>
@@ -110,6 +110,6 @@
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <script type="module" src="data-firebase.js"></script>
-<script src="app.js?v=0f5c6d43"></script>
+<script src="app.js?v=3cb91937"></script>
 </body>
 </html>

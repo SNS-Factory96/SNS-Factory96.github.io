@@ -271,12 +271,12 @@ section { min-width: 0; }
 .kpi--rose .kpi-sub { color: #70414C; }
 .kpi--rose .kpi-ic { color: #A3697A; }
 
-/* ---------- 3. 4대 수익 트랙 ---------- */
+/* ---------- 3. 수익 트랙 ---------- */
 .tracks-section { padding: 0; }
 .tracks-head { padding: 2px 2px 0; }
 .tracks { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; }
 @media (min-width: 700px) { .tracks { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; } }
-@media (min-width: 1080px) { .tracks { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+@media (min-width: 1080px) { .tracks { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 .track {
   display: flex; flex-direction: column; gap: 8px;
   padding: 16px 16px 15px; min-width: 0;
@@ -349,6 +349,7 @@ section { min-width: 0; }
 .as-cell .cell-k { display: block; font-size: 10.5px; font-weight: 700; color: var(--muted); line-height: 1.2; }
 .as-cell .cell-v { display: flex; align-items: center; gap: 5px; line-height: 1.25; }
 .as-cell.review { background: var(--amber-soft); }
+.as-cell.review.warn { background: var(--rose-soft); }
 .as-cell.review .pill { padding: 2px 8px; font-size: 12px; }
 @media (min-width: 820px) {
   .as-table { gap: 0; }
@@ -362,6 +363,7 @@ section { min-width: 0; }
   .as-cell { background: transparent; padding: 0; font-size: 12.5px; }
   .as-cell .cell-k { display: none; }
   .as-cell.review { background: transparent; }
+  .as-cell.review.warn { background: transparent; }
 }
 
 /* ---------- 푸터 / 토스트 ---------- */

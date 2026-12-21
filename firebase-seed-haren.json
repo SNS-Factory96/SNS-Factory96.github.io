@@ -1,20 +1,511 @@
 {
-  "v": 1,
+  "v": 2,
+  "board": {
+    "adsense": {
+      "master": {
+        "email": "un.realty.96@gmail.com",
+        "note": "표준 사용자 수락 — 루나 siu.luna.sns1@gmail.com",
+        "pub": "pub-4368809160373435",
+        "url": "https://adsense.google.com/"
+      },
+      "sites": [
+        {
+          "added": true,
+          "adsTxt": "200 라이브",
+          "host": "be-reality66.blogspot.com",
+          "id": "be-reality66",
+          "name": "하루 1개념 · 국제무역사 공부방",
+          "pages": "3종 완료",
+          "review": "1차 검토 보류 · 수정 필요",
+          "reviewTone": "rose"
+        },
+        {
+          "added": true,
+          "adsTxt": "200 라이브",
+          "host": "onebite-briefing.blogspot.com",
+          "id": "onebite-briefing",
+          "name": "한입 브리핑",
+          "pages": "3종 완료",
+          "review": "심사 중",
+          "reviewTone": "amber"
+        },
+        {
+          "added": true,
+          "adsTxt": "200 라이브",
+          "host": "ai-autopilot-kr.blogspot.com",
+          "id": "ai-autopilot-kr",
+          "name": "AI 오토파일럿",
+          "pages": "3종 완료",
+          "review": "심사 중",
+          "reviewTone": "amber"
+        },
+        {
+          "added": true,
+          "adsTxt": "200 라이브",
+          "host": "kove-archive.blogspot.com",
+          "id": "kove-archive",
+          "name": "kove",
+          "pages": "3종 완료",
+          "review": "심사 중",
+          "reviewTone": "amber"
+        }
+      ]
+    },
+    "brand": {
+      "board": "수익보드",
+      "name": "하렌",
+      "nick": "하렌",
+      "title": "하렌 | 수익보드"
+    },
+    "kpis": [
+      {
+        "badge": "유튜브 쇼츠 2채널 가동",
+        "id": "publish",
+        "sub": "한입 4채널 · 오토파일럿 · 무역사 3채널 · kove 5채널",
+        "theme": "plum",
+        "title": "오늘 4트랙 발행",
+        "tone": "green",
+        "value": "4/4"
+      },
+      {
+        "badge": "4곳 사이트 연결 · ads.txt 라이브",
+        "id": "adsense",
+        "sub": "3곳 심사 중 · be-reality66 1차 보류",
+        "theme": "rose",
+        "title": "애드센스 심사",
+        "tone": "amber",
+        "value": "3/4"
+      },
+      {
+        "badge": "누적 판매 0건 (12/20 기준)",
+        "id": "gumroad",
+        "sub": "$7~$9 PDF·노션 템플릿 게시",
+        "theme": "paper",
+        "title": "Gumroad 상품",
+        "tone": "rose",
+        "value": "5종"
+      },
+      {
+        "badge": "전형 진행 중 0건 · 발표 대기",
+        "id": "jobs",
+        "sub": "인천 9 · 송도/연수 8 포함 · 4곳 열람",
+        "theme": "paper",
+        "title": "사람인 구직",
+        "tone": "amber",
+        "value": "23건"
+      }
+    ],
+    "schedules": [
+      {
+        "desc": "출석·체험단·이벤트·공팔리터",
+        "name": "아침 체험단 체크",
+        "short": "체험단 체크",
+        "time": "05:00"
+      },
+      {
+        "desc": "단독 기획 · 블로그·X·카톡·유튜브 쇼츠 (인스타 개설 대기)",
+        "name": "한입 브리핑 발행",
+        "short": "한입 브리핑",
+        "time": "09:00"
+      },
+      {
+        "desc": "단독 기획 · 노션 템플릿 + Gumroad 연계 발행",
+        "name": "AI 오토파일럿 발행",
+        "short": "오토파일럿",
+        "time": "13:00"
+      },
+      {
+        "desc": "스레드·인스타·유튜브 쇼츠 3채널",
+        "name": "국제무역사 발행",
+        "short": "국제무역사",
+        "time": "17:00"
+      },
+      {
+        "desc": "뷰티·패션 고정 · 쿠팡 링크 변환 후 전 채널 발행",
+        "name": "kove 쿠팡 추천",
+        "short": "kove 추천",
+        "time": "21:00"
+      }
+    ],
+    "tracks": [
+      {
+        "badge": {
+          "text": "심사 중",
+          "tone": "amber"
+        },
+        "bottleneck": "쿠팡 파트너스 사이트 등록 심사 중",
+        "id": "kove",
+        "links": [
+          {
+            "label": "kove-archive.blogspot.com",
+            "url": "https://kove-archive.blogspot.com/"
+          },
+          {
+            "label": "/p/winter-lookbook-4.html · 겨울 룩북 4세트",
+            "url": "https://kove-archive.blogspot.com/p/winter-lookbook-4.html"
+          },
+          {
+            "label": "/p/winter-beauty-4.html · 겨울 뷰티 4선",
+            "url": "https://kove-archive.blogspot.com/p/winter-beauty-4.html"
+          },
+          {
+            "label": "/p/4.html · 링크 모음",
+            "url": "https://kove-archive.blogspot.com/p/4.html"
+          },
+          {
+            "label": "linktr.ee/ko.ve_",
+            "url": "https://linktr.ee/ko.ve_"
+          },
+          {
+            "label": "인스타 @ko.ve_",
+            "url": "https://www.instagram.com/ko.ve_/"
+          },
+          {
+            "label": "스레드 @ko.ve_",
+            "url": "https://www.threads.com/@ko.ve_"
+          }
+        ],
+        "name": "kove",
+        "no": "01",
+        "revenue": [
+          "쿠팡 파트너스",
+          "애드센스"
+        ],
+        "schedule": "매일 21:00 쿠팡 추천 · 뷰티·패션 고정 → 전 채널 발행",
+        "stages": [
+          {
+            "label": "발행",
+            "state": "done"
+          },
+          {
+            "label": "채널",
+            "state": "done"
+          },
+          {
+            "label": "심사",
+            "state": "wait"
+          },
+          {
+            "label": "수익",
+            "state": "todo"
+          }
+        ],
+        "status": "12/21 룩북 4세트 · 뷰티 4선 블로그·링크트리·인스타·스레드 5채널 발행",
+        "tagline": "뷰티·패션 2카테고리 고정"
+      },
+      {
+        "badge": {
+          "text": "심사 중",
+          "tone": "amber"
+        },
+        "bottleneck": "애드센스 심사 중 · @onebite_fin 인스타 가입 미완",
+        "id": "onebite",
+        "links": [
+          {
+            "label": "onebite-briefing.blogspot.com",
+            "url": "https://onebite-briefing.blogspot.com/"
+          },
+          {
+            "label": "X @onebite_fin",
+            "url": "https://x.com/onebite_fin"
+          },
+          {
+            "label": "카톡 @onebitebrief",
+            "url": "https://pf.kakao.com/_xkInDX"
+          },
+          {
+            "label": "유튜브 @onebite_fin",
+            "url": "https://www.youtube.com/@onebite_fin"
+          },
+          {
+            "label": "한입 머니 체크리스트 $7",
+            "url": "https://solasfactory.gumroad.com/l/exdcfg"
+          },
+          {
+            "label": "머니 노션 트래커 $9",
+            "url": "https://solasfactory.gumroad.com/l/notion-money-tracker"
+          }
+        ],
+        "name": "한입 브리핑",
+        "no": "02",
+        "revenue": [
+          "애드센스",
+          "$7·$9 Gumroad"
+        ],
+        "schedule": "매일 09:00 단독 기획 · 블로그·X·카톡·유튜브 쇼츠 4채널",
+        "stages": [
+          {
+            "label": "발행",
+            "state": "done"
+          },
+          {
+            "label": "채널",
+            "state": "done"
+          },
+          {
+            "label": "심사",
+            "state": "wait"
+          },
+          {
+            "label": "수익",
+            "state": "todo"
+          }
+        ],
+        "status": "12/20 신용점수 · 12/21 연말 휴면예금·포인트 현금화 4채널 발행",
+        "tagline": "금융·IT·부동산"
+      },
+      {
+        "badge": {
+          "text": "심사 중",
+          "tone": "amber"
+        },
+        "bottleneck": "애드센스 심사 중",
+        "id": "autopilot",
+        "links": [
+          {
+            "label": "ai-autopilot-kr.blogspot.com",
+            "url": "https://ai-autopilot-kr.blogspot.com/"
+          },
+          {
+            "label": "AI 오토파일럿 프롬프트 팩 $9",
+            "url": "https://solasfactory.gumroad.com/l/mrmxrw"
+          },
+          {
+            "label": "7일 생활 리셋 플래너 $9",
+            "url": "https://solasfactory.gumroad.com/l/otwpwl"
+          }
+        ],
+        "name": "AI 오토파일럿",
+        "no": "03",
+        "revenue": [
+          "애드센스",
+          "$9 Gumroad"
+        ],
+        "schedule": "매일 13:00 단독 기획 · 노션 템플릿 + Gumroad 연계 발행",
+        "stages": [
+          {
+            "label": "발행",
+            "state": "done"
+          },
+          {
+            "label": "채널",
+            "state": "done"
+          },
+          {
+            "label": "심사",
+            "state": "wait"
+          },
+          {
+            "label": "수익",
+            "state": "todo"
+          }
+        ],
+        "status": "12/20 PDF 요약 · 12/21 기획안·발표 PPT 스토리보드 발행 + 노션 템플릿 추가",
+        "tagline": "노션·AI 자동화"
+      },
+      {
+        "badge": {
+          "text": "검토 보류",
+          "tone": "rose"
+        },
+        "bottleneck": "애드센스 1차 검토 보류 (수정 필요) · OGQ 스티커 심사 중",
+        "id": "trade",
+        "links": [
+          {
+            "label": "be-reality66.blogspot.com",
+            "url": "https://be-reality66.blogspot.com/"
+          },
+          {
+            "label": "스레드 @berealty.96",
+            "url": "https://www.threads.com/@berealty.96"
+          },
+          {
+            "label": "인스타 @berealty.96",
+            "url": "https://www.instagram.com/berealty.96/"
+          },
+          {
+            "label": "유튜브 @berealty.96",
+            "url": "https://www.youtube.com/@berealty.96"
+          },
+          {
+            "label": "네이버 OGQ 마켓 · 국제무역사공부방",
+            "url": "https://ogqmarket.naver.com/"
+          },
+          {
+            "label": "자격증 스터디 플래너 $7",
+            "url": "https://solasfactory.gumroad.com/l/notion-study-planner"
+          }
+        ],
+        "name": "하루 1개념 · 국제무역사 공부방",
+        "no": "04",
+        "revenue": [
+          "애드센스",
+          "OGQ 스티커",
+          "$7 Gumroad"
+        ],
+        "schedule": "매일 17:00 스레드·인스타·유튜브 쇼츠 3채널 (블로거 기존 자동)",
+        "stages": [
+          {
+            "label": "발행",
+            "state": "done"
+          },
+          {
+            "label": "채널",
+            "state": "done"
+          },
+          {
+            "label": "심사",
+            "state": "wait"
+          },
+          {
+            "label": "수익",
+            "state": "todo"
+          }
+        ],
+        "status": "스레드 6일차 CISG · 인스타 3일차 · 쇼츠 2일차 발행",
+        "tagline": "국제무역사 1급 · 해외 토픽"
+      },
+      {
+        "badge": {
+          "text": "적립 중",
+          "tone": "green"
+        },
+        "bottleneck": "계좌 등록 필요 · 엠브레인은 AI 대리응답 금지",
+        "id": "survey",
+        "links": [
+          {
+            "label": "패널나우",
+            "url": "https://www.panelnow.co.kr/"
+          },
+          {
+            "label": "엠브레인 패널파워",
+            "url": "https://www.panel.co.kr/"
+          }
+        ],
+        "name": "설문 패널",
+        "no": "05",
+        "revenue": [
+          "설문 적립"
+        ],
+        "schedule": "매일 설문·출석 (엠브레인은 메일 오면 시우님 직접 응답)",
+        "stages": [
+          {
+            "label": "가입",
+            "state": "done"
+          },
+          {
+            "label": "설문",
+            "state": "done"
+          },
+          {
+            "label": "계좌등록",
+            "state": "todo"
+          },
+          {
+            "label": "출금",
+            "state": "todo"
+          }
+        ],
+        "status": "패널나우 463P · 엠브레인 5,550원+ 적립",
+        "tagline": "패널나우 · 엠브레인 앱테크"
+      },
+      {
+        "badge": {
+          "text": "진행 중",
+          "tone": "green"
+        },
+        "bottleneck": "전형 진행 중 0건 · 면접 결과 대기",
+        "id": "jobs",
+        "links": [
+          {
+            "label": "사람인",
+            "url": "https://www.saramin.co.kr/"
+          },
+          {
+            "label": "입사지원 현황",
+            "url": "https://www.saramin.co.kr/zf_user/persons/apply-status-list"
+          }
+        ],
+        "name": "사람인 구직",
+        "no": "06",
+        "revenue": [
+          "정규직 이직"
+        ],
+        "schedule": "공고 맞춤 이력서 수정 → 입사지원 → A4 PDF 저장",
+        "stages": [
+          {
+            "label": "지원 23건",
+            "state": "done"
+          },
+          {
+            "label": "열람 4곳",
+            "state": "wait"
+          },
+          {
+            "label": "면접",
+            "state": "todo"
+          },
+          {
+            "label": "입사",
+            "state": "todo"
+          }
+        ],
+        "status": "총 23건 지원 · 4곳 열람 (인천 9 + 송도/연수 8 포함)",
+        "tagline": "인천 · 송도/연수 정규직"
+      }
+    ],
+    "v": 2
+  },
   "actions": {
-    "coupang_review": { "state": "todo" },
-    "kove_links": { "state": "todo" },
-    "onebite_insta": { "state": "todo" }
+    "adsense_reality_fix": {
+      "state": "todo"
+    },
+    "dday_1222_check": {
+      "state": "todo"
+    },
+    "onebite_insta": {
+      "state": "todo"
+    },
+    "survey_accounts": {
+      "state": "todo"
+    },
+    "youtube_link_auth": {
+      "state": "todo"
+    }
   },
   "ddays": {
-    "08l_willslip": { "checked": false },
-    "08l_gwimaek": { "checked": false },
-    "08l_suaire": { "checked": false },
-    "ediya_mundae": { "checked": false },
-    "pw_noet": { "checked": false },
-    "pw_slowhuming": { "checked": false },
-    "quiz_broadcast": { "checked": false },
-    "pw_hanyul": { "checked": false },
-    "lush": { "checked": false },
-    "quiz_nps": { "checked": false }
+    "08l_chambungeo": {
+      "checked": false
+    },
+    "08l_gwimaek": {
+      "checked": false
+    },
+    "08l_suaire": {
+      "checked": false
+    },
+    "08l_willslip": {
+      "checked": false
+    },
+    "ediya_mundae": {
+      "checked": false
+    },
+    "lush": {
+      "checked": false
+    },
+    "pw_hanyul": {
+      "checked": false
+    },
+    "pw_noet": {
+      "checked": false
+    },
+    "pw_slowhuming": {
+      "checked": false
+    },
+    "quiz_broadcast": {
+      "checked": false
+    },
+    "quiz_nps": {
+      "checked": false
+    }
   }
 }

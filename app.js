@@ -7,7 +7,7 @@
    *  Firebase /studio/haren/board 도 같은 v면 이 위에 덮어쓴다.
    * ------------------------------------------------------------------ */
   var DEFAULT_BOARD = {
-    v: 1,
+    v: 2,
     brand: {
       name: '하렌',
       board: '수익보드',
@@ -15,32 +15,34 @@
       nick: '하렌'
     },
     schedules: [
-      { time: '05:00', name: '아침 체험단 체크', short: '체험단 체크', desc: '출석·체험단·이벤트' },
-      { time: '09:00', name: '한입 브리핑 발행', short: '한입 브리핑', desc: '단독 기획 · 유료 노션 템플릿 + Gumroad 연계 발행 · 블로그·X·카톡' },
-      { time: '13:00', name: 'AI 오토파일럿 발행', short: '오토파일럿', desc: '단독 기획 · 유료 노션 템플릿 + Gumroad 연계 발행' },
-      { time: '17:00', name: '국제무역사 스레드', short: '국제무역사', desc: '스레드·인스타' },
-      { time: '21:00', name: 'kove 쿠팡 추천', short: 'kove 추천', desc: '쿠팡 링크 변환' }
+      { time: '05:00', name: '아침 체험단 체크', short: '체험단 체크', desc: '출석·체험단·이벤트·공팔리터' },
+      { time: '09:00', name: '한입 브리핑 발행', short: '한입 브리핑', desc: '단독 기획 · 블로그·X·카톡·유튜브 쇼츠 (인스타 개설 대기)' },
+      { time: '13:00', name: 'AI 오토파일럿 발행', short: '오토파일럿', desc: '단독 기획 · 노션 템플릿 + Gumroad 연계 발행' },
+      { time: '17:00', name: '국제무역사 발행', short: '국제무역사', desc: '스레드·인스타·유튜브 쇼츠 3채널' },
+      { time: '21:00', name: 'kove 쿠팡 추천', short: 'kove 추천', desc: '뷰티·패션 고정 · 쿠팡 링크 변환 후 전 채널 발행' }
     ],
     kpis: [
-      { id: 'publish', title: '오늘 4트랙 발행', value: '4/4', sub: '블로그·SNS 현황', badge: '4개 트랙 모두 발행', tone: 'green', theme: 'plum' },
-      { id: 'adsense', title: '애드센스 연결/심사', value: '4/4', sub: 'ads.txt 완료 · 심사 중', badge: '4개 블로그 사이트 추가', tone: 'amber', theme: 'rose' },
-      { id: 'coupang', title: '쿠팡 파트너스', value: '4개', sub: '링크 라이브 · 사이트 심사 중', badge: 'kove 상품 링크 4종', tone: 'amber', theme: 'paper' },
-      { id: 'gumroad', title: 'Gumroad 판매/수익', value: '$0', sub: '3개 상품 $9·$7·$9 게시', badge: '누적 판매 0건', tone: 'rose', theme: 'paper' }
+      { id: 'publish', title: '오늘 4트랙 발행', value: '4/4', sub: '한입 4채널 · 오토파일럿 · 무역사 3채널 · kove 5채널', badge: '유튜브 쇼츠 2채널 가동', tone: 'green', theme: 'plum' },
+      { id: 'adsense', title: '애드센스 심사', value: '3/4', sub: '3곳 심사 중 · be-reality66 1차 보류', badge: '4곳 사이트 연결 · ads.txt 라이브', tone: 'amber', theme: 'rose' },
+      { id: 'gumroad', title: 'Gumroad 상품', value: '5종', sub: '$7~$9 PDF·노션 템플릿 게시', badge: '누적 판매 0건 (12/20 기준)', tone: 'rose', theme: 'paper' },
+      { id: 'jobs', title: '사람인 구직', value: '23건', sub: '인천 9 · 송도/연수 8 포함 · 4곳 열람', badge: '전형 진행 중 0건 · 발표 대기', tone: 'amber', theme: 'paper' }
     ],
     tracks: [
       {
-        id: 'kove', no: '01', name: 'kove', tagline: '뷰티·리빙 큐레이션',
+        id: 'kove', no: '01', name: 'kove', tagline: '뷰티·패션 2카테고리 고정',
         links: [
           { label: 'kove-archive.blogspot.com', url: 'https://kove-archive.blogspot.com/' },
+          { label: '/p/winter-lookbook-4.html · 겨울 룩북 4세트', url: 'https://kove-archive.blogspot.com/p/winter-lookbook-4.html' },
+          { label: '/p/winter-beauty-4.html · 겨울 뷰티 4선', url: 'https://kove-archive.blogspot.com/p/winter-beauty-4.html' },
           { label: '/p/4.html · 링크 모음', url: 'https://kove-archive.blogspot.com/p/4.html' },
           { label: 'linktr.ee/ko.ve_', url: 'https://linktr.ee/ko.ve_' },
           { label: '인스타 @ko.ve_', url: 'https://www.instagram.com/ko.ve_/' },
           { label: '스레드 @ko.ve_', url: 'https://www.threads.com/@ko.ve_' }
         ],
         revenue: ['쿠팡 파트너스', '애드센스'],
-        schedule: '매일 21:00 쿠팡 추천 · 전채널 발행',
-        status: '4종 수익형 글 · 모음 페이지 · 스레드 발행 완료',
-        bottleneck: '파트너스 사이트 등록 심사 중',
+        schedule: '매일 21:00 쿠팡 추천 · 뷰티·패션 고정 → 전 채널 발행',
+        status: '12/21 룩북 4세트 · 뷰티 4선 블로그·링크트리·인스타·스레드 5채널 발행',
+        bottleneck: '쿠팡 파트너스 사이트 등록 심사 중',
         badge: { text: '심사 중', tone: 'amber' },
         stages: [
           { label: '발행', state: 'done' },
@@ -55,12 +57,14 @@
           { label: 'onebite-briefing.blogspot.com', url: 'https://onebite-briefing.blogspot.com/' },
           { label: 'X @onebite_fin', url: 'https://x.com/onebite_fin' },
           { label: '카톡 @onebitebrief', url: 'https://pf.kakao.com/_xkInDX' },
-          { label: '한입 머니 체크리스트 $7', url: 'https://solasfactory.gumroad.com/l/exdcfg' }
+          { label: '유튜브 @onebite_fin', url: 'https://www.youtube.com/@onebite_fin' },
+          { label: '한입 머니 체크리스트 $7', url: 'https://solasfactory.gumroad.com/l/exdcfg' },
+          { label: '머니 노션 트래커 $9', url: 'https://solasfactory.gumroad.com/l/notion-money-tracker' }
         ],
-        revenue: ['애드센스', '$7 Gumroad'],
-        schedule: '매일 09:00 단독 기획 · 유료 노션 템플릿 + Gumroad 연계 발행',
-        status: '블로그 · X · 카톡 3채널 발행 가동',
-        bottleneck: '애드센스 심사 중 · @onebite_fin 인스타 미개설',
+        revenue: ['애드센스', '$7·$9 Gumroad'],
+        schedule: '매일 09:00 단독 기획 · 블로그·X·카톡·유튜브 쇼츠 4채널',
+        status: '12/20 신용점수 · 12/21 연말 휴면예금·포인트 현금화 4채널 발행',
+        bottleneck: '애드센스 심사 중 · @onebite_fin 인스타 가입 미완',
         badge: { text: '심사 중', tone: 'amber' },
         stages: [
           { label: '발행', state: 'done' },
@@ -77,8 +81,8 @@
           { label: '7일 생활 리셋 플래너 $9', url: 'https://solasfactory.gumroad.com/l/otwpwl' }
         ],
         revenue: ['애드센스', '$9 Gumroad'],
-        schedule: '매일 13:00 단독 기획 · 유료 노션 템플릿 + Gumroad 연계 발행',
-        status: '매일 1건 발행 가동',
+        schedule: '매일 13:00 단독 기획 · 노션 템플릿 + Gumroad 연계 발행',
+        status: '12/20 PDF 요약 · 12/21 기획안·발표 PPT 스토리보드 발행 + 노션 템플릿 추가',
         bottleneck: '애드센스 심사 중',
         badge: { text: '심사 중', tone: 'amber' },
         stages: [
@@ -93,18 +97,57 @@
         links: [
           { label: 'be-reality66.blogspot.com', url: 'https://be-reality66.blogspot.com/' },
           { label: '스레드 @berealty.96', url: 'https://www.threads.com/@berealty.96' },
-          { label: '인스타 @berealty.96', url: 'https://www.instagram.com/berealty.96/' }
+          { label: '인스타 @berealty.96', url: 'https://www.instagram.com/berealty.96/' },
+          { label: '유튜브 @berealty.96', url: 'https://www.youtube.com/@berealty.96' },
+          { label: '네이버 OGQ 마켓 · 국제무역사공부방', url: 'https://ogqmarket.naver.com/' },
+          { label: '자격증 스터디 플래너 $7', url: 'https://solasfactory.gumroad.com/l/notion-study-planner' }
         ],
-        revenue: ['애드센스'],
-        schedule: '매일 17:00 스레드·인스타 (블로거 기존 자동)',
-        status: '14개 글 썸네일 · 인디고 테마 · 프로필 전면 통일 완료',
-        bottleneck: '애드센스 검토 중 (12/13~)',
-        badge: { text: '검토 중', tone: 'amber' },
+        revenue: ['애드센스', 'OGQ 스티커', '$7 Gumroad'],
+        schedule: '매일 17:00 스레드·인스타·유튜브 쇼츠 3채널 (블로거 기존 자동)',
+        status: '스레드 6일차 CISG · 인스타 3일차 · 쇼츠 2일차 발행',
+        bottleneck: '애드센스 1차 검토 보류 (수정 필요) · OGQ 스티커 심사 중',
+        badge: { text: '검토 보류', tone: 'rose' },
         stages: [
           { label: '발행', state: 'done' },
           { label: '채널', state: 'done' },
           { label: '심사', state: 'wait' },
           { label: '수익', state: 'todo' }
+        ]
+      },
+      {
+        id: 'survey', no: '05', name: '설문 패널', tagline: '패널나우 · 엠브레인 앱테크',
+        links: [
+          { label: '패널나우', url: 'https://www.panelnow.co.kr/' },
+          { label: '엠브레인 패널파워', url: 'https://www.panel.co.kr/' }
+        ],
+        revenue: ['설문 적립'],
+        schedule: '매일 설문·출석 (엠브레인은 메일 오면 시우님 직접 응답)',
+        status: '패널나우 463P · 엠브레인 5,550원+ 적립',
+        bottleneck: '계좌 등록 필요 · 엠브레인은 AI 대리응답 금지',
+        badge: { text: '적립 중', tone: 'green' },
+        stages: [
+          { label: '가입', state: 'done' },
+          { label: '설문', state: 'done' },
+          { label: '계좌등록', state: 'todo' },
+          { label: '출금', state: 'todo' }
+        ]
+      },
+      {
+        id: 'jobs', no: '06', name: '사람인 구직', tagline: '인천 · 송도/연수 정규직',
+        links: [
+          { label: '사람인', url: 'https://www.saramin.co.kr/' },
+          { label: '입사지원 현황', url: 'https://www.saramin.co.kr/zf_user/persons/apply-status-list' }
+        ],
+        revenue: ['정규직 이직'],
+        schedule: '공고 맞춤 이력서 수정 → 입사지원 → A4 PDF 저장',
+        status: '총 23건 지원 · 4곳 열람 (인천 9 + 송도/연수 8 포함)',
+        bottleneck: '전형 진행 중 0건 · 면접 결과 대기',
+        badge: { text: '진행 중', tone: 'green' },
+        stages: [
+          { label: '지원 23건', state: 'done' },
+          { label: '열람 4곳', state: 'wait' },
+          { label: '면접', state: 'todo' },
+          { label: '입사', state: 'todo' }
         ]
       }
     ],
@@ -116,22 +159,23 @@
         url: 'https://adsense.google.com/'
       },
       sites: [
-        { id: 'be-reality66', host: 'be-reality66.blogspot.com', name: '하루 1개념 · 국제무역사 공부방', added: true, review: '준비 중', adsTxt: '200 라이브', pages: '3종 완료' },
-        { id: 'onebite-briefing', host: 'onebite-briefing.blogspot.com', name: '한입 브리핑', added: true, review: '준비 중', adsTxt: '200 라이브', pages: '3종 완료' },
-        { id: 'ai-autopilot-kr', host: 'ai-autopilot-kr.blogspot.com', name: 'AI 오토파일럿', added: true, review: '준비 중', adsTxt: '200 라이브', pages: '3종 완료' },
-        { id: 'kove-archive', host: 'kove-archive.blogspot.com', name: 'kove', added: true, review: '준비 중', adsTxt: '200 라이브', pages: '3종 완료' }
+        { id: 'be-reality66', host: 'be-reality66.blogspot.com', name: '하루 1개념 · 국제무역사 공부방', added: true, review: '1차 검토 보류 · 수정 필요', reviewTone: 'rose', adsTxt: '200 라이브', pages: '3종 완료' },
+        { id: 'onebite-briefing', host: 'onebite-briefing.blogspot.com', name: '한입 브리핑', added: true, review: '심사 중', reviewTone: 'amber', adsTxt: '200 라이브', pages: '3종 완료' },
+        { id: 'ai-autopilot-kr', host: 'ai-autopilot-kr.blogspot.com', name: 'AI 오토파일럿', added: true, review: '심사 중', reviewTone: 'amber', adsTxt: '200 라이브', pages: '3종 완료' },
+        { id: 'kove-archive', host: 'kove-archive.blogspot.com', name: 'kove', added: true, review: '심사 중', reviewTone: 'amber', adsTxt: '200 라이브', pages: '3종 완료' }
       ]
     }
   };
 
   var DEFAULT_ACTIONS = [
-    { id: 'coupang_review', ord: 1, tag: '수익', label: '쿠팡 파트너스 사이트 등록 심사 확인', detail: '캡처 3종 전달 완료 · 승인 결과를 확인하면 kove 파트너스 링크가 라이브' },
-    { id: 'kove_links', ord: 2, tag: '매일', label: '매일 21:00 kove 추천 상품 파트너스 링크 변환', detail: '오늘의 추천 상품 원본 링크를 쿠팡 파트너스에서 변환해 전달' },
-    { id: 'onebite_insta', ord: 3, tag: '계정', label: '@onebite_fin 인스타 개설', detail: '필요 시 폰 앱 · 한입 브리핑 세 번째 채널' }
+    { id: 'onebite_insta', ord: 1, tag: '계정', label: '@onebite_fin 인스타그램 가입 마무리', detail: '12/20 개설 시도 후 미완 · 한입 브리핑 네 번째 채널' },
+    { id: 'youtube_link_auth', ord: 2, tag: '인증', label: '유튜브 2채널 외부 링크 일회성 인증', detail: '@onebite_fin · @berealty.96 채널 외부 링크 클릭 활성화' },
+    { id: 'adsense_reality_fix', ord: 3, tag: '수익', label: 'be-reality66 애드센스 1차 검토 보류 원인 확인·조치 결정', detail: '12/21 12:22 애드센스 메일 "해결해야 할 문제가 있음" — 원인을 고칠지, 보류할지 결정' },
+    { id: 'survey_accounts', ord: 4, tag: '수익', label: '엠브레인·패널나우 계좌 등록', detail: '엠브레인 K1098772 (5,550원+) · 패널나우 시우75 (463P) · 엠브레인은 AI 대리응답 금지라 메일 오면 직접 응답' },
+    { id: 'dday_1222_check', ord: 5, tag: '발표', label: '12/22 발표 확인 — 파우더룸 노에트 · 이디야 문대 X 이벤트', detail: '당첨 발표 확인 후 아래 D-day 카드에 결과 체크' }
   ];
 
-  var DDAY_SUMMARY = '공팔리터 12/20~25 · 이디야 문대 X 12/22 · 파우더룸 12/22·23·28 · 방송통계포털 12/23 · 러쉬 12/28 · 국민연금 12/31';
-
+  var DDAY_SUMMARY = '공팔리터 12/20~25·27~30 · 파우더룸 12/22·23·28 · 이디야 문대 X 12/22 · 방송통계포털 12/23 · 러쉬 12/28 · 국민연금 12/31';
   var DEFAULT_DDAYS = [
     { id: '08l_willslip', date: '2026-12-20', end: '2026-12-23', kind: '체험단', label: '공팔리터 윌슬립', where: '공팔리터' },
     { id: '08l_gwimaek', date: '2026-12-21', end: '2026-12-24', kind: '체험단', label: '공팔리터 귀맥 2종', where: '공팔리터' },
@@ -140,6 +184,7 @@
     { id: 'pw_noet', date: '2026-12-22', kind: '체험단', label: '파우더룸 노에트 치크', where: '파우더룸 · @si.u_99' },
     { id: 'pw_slowhuming', date: '2026-12-23', kind: '체험단', label: '파우더룸 슬로우허밍', where: '파우더룸 · 후기 12/25~27' },
     { id: 'quiz_broadcast', date: '2026-12-23', kind: '퀴즈', label: '방송통계포털 퀴즈', where: '방송통계포털' },
+    { id: '08l_chambungeo', date: '2026-12-27', end: '2026-12-30', kind: '체험단', label: '공팔리터 참붕어빵 새해에디션', where: '공팔리터 · 12/21 신청' },
     { id: 'pw_hanyul', date: '2026-12-28', kind: '체험단', label: '파우더룸 한율 쑥떡팩폼', where: '파우더룸 · 올리브영 큐레이터' },
     { id: 'lush', date: '2026-12-28', kind: '체험단', label: '러쉬 체험단', where: '러쉬' },
     { id: 'quiz_nps', date: '2026-12-31', kind: '퀴즈', label: '국민연금 웹진 퀴즈 2종', where: '국민연금' }
@@ -165,7 +210,8 @@
     publish: '<svg class="kpi-ic" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20.5 3.8 3.6 10.6l5.9 2.3 2.3 5.9 8.7-15Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="m9.5 12.9 4.6-4.6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>',
     adsense: '<svg class="kpi-ic" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 19v-6M10 19V7M15 19v-9M20 19V4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>',
     coupang: '<svg class="kpi-ic" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M10.2 13.8a4 4 0 0 0 5.66 0l3-3a4 4 0 0 0-5.66-5.66l-1.2 1.2" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/><path d="M13.8 10.2a4 4 0 0 0-5.66 0l-3 3a4 4 0 0 0 5.66 5.66l1.2-1.2" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg>',
-    gumroad: '<svg class="kpi-ic" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 12.5 12.5 20 4 11.5V4h7.5L20 12.5Z" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><circle cx="8.2" cy="8.2" r="1.4" fill="currentColor"/></svg>'
+    gumroad: '<svg class="kpi-ic" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 12.5 12.5 20 4 11.5V4h7.5L20 12.5Z" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><circle cx="8.2" cy="8.2" r="1.4" fill="currentColor"/></svg>',
+    jobs: '<svg class="kpi-ic" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2.6" stroke="currentColor" stroke-width="1.9"/><path d="M9 7V5.6A1.6 1.6 0 0 1 10.6 4h2.8A1.6 1.6 0 0 1 15 5.6V7M3 12.6h18" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg>'
   };
 
   var state = {
@@ -507,10 +553,10 @@
           urls
         ),
         asCell('사이트 추가', !!s.added, s.added ? '추가됨' : '대기', s.added ? 'ok' : 'no'),
-        h('div', { class: 'as-cell review' },
+        h('div', { class: 'as-cell review' + (s.reviewTone === 'rose' ? ' warn' : '') },
           h('span', { class: 'cell-k', text: '검토 상태' }),
           h('span', { class: 'cell-v' },
-            h('span', { class: 'pill amber' }, h('span', { class: 'dot' }), s.review || '준비 중')
+            h('span', { class: 'pill ' + (s.reviewTone || 'amber') }, h('span', { class: 'dot' }), s.review || '준비 중')
           )
         ),
         asCell('ads.txt', !!s.adsTxt, s.adsTxt || '대기', s.adsTxt ? 'ok' : 'no'),
