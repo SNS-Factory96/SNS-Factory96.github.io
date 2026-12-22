@@ -1,0 +1,150 @@
+<div class="separator" style="clear: both; text-align: center;"><a href="https://sns-factory96.github.io/blogger-thumbs/20261222/autopilot_1222_handover.png" style="display: block; padding: 1em 0; text-align: center;"><img alt="업무 인수인계 문서 30분 컷 — 담당업무·진행 건·연락처를 AI 프롬프트 4종으로 한 번에" border="0" data-original-height="630" data-original-width="1200" src="https://sns-factory96.github.io/blogger-thumbs/20261222/autopilot_1222_handover.png" width="600"/></a></div>
+<p style="color: #334155; font-size: 17px; line-height: 1.8;">퇴사·부서 이동이 정해지면 가장 먼저 막히는 게 <strong>업무 인수인계서</strong>입니다. 3년 치 업무를 머릿속에서 꺼내려니 막막하고, 대충 쓰면 후임자가 첫 주에 같은 질문을 반복합니다. 이제는 <strong>흩어진 메모와 메일 목록만 AI에 붙여 넣어, 담당업무·진행 건·연락처·첫 주 체크리스트까지 30분 만에</strong> 표로 정리하는 방식이 훨씬 빠릅니다.</p>
+<p style="color: #334155; font-size: 17px; line-height: 1.8;">이 글에서는 연말·연초 인사이동 시즌에 바로 쓰는 <strong>업무 인수인계 AI 프롬프트 4종</strong>과 노션 <strong>‘업무 인수인계 문서 자동 정리 보드’</strong>로 빈칸 없이 넘기는 루틴을 정리했습니다.</p>
+<div style="background: #ECFDF5; border-left: 5px solid #10B981; border-radius: 14px; border: 1px solid #A7F3D0; margin: 24px 0; padding: 20px 24px;">
+<p style="color: #047857; font-size: 12px; font-weight: 800; letter-spacing: 1.5px; margin: 0 0 10px;">한눈에 요약</p>
+<ul style="color: #111827; line-height: 1.8; margin: 0; padding-left: 20px;">
+<li><strong>Before 퇴사 전날 밤 혼자 끙끙 대는 인수인계서 → After 30분 만에 담당업무·진행 건·연락처·첫 주 체크리스트 완성.</strong> 메모와 메일 목록만 먼저 모으면 됩니다.</li>
+<li><strong>담당업무 표 → 진행 건·리스크 → 연락처·주의점 → 첫 주 체크리스트</strong> 순서의 프롬프트 4종을 그대로 붙여 넣습니다.</li>
+<li>결과는 노션 <strong>‘담당업무·루틴 / 진행 중 건·리스크 / 유관부서·외부 연락처’</strong> 표 3개에 한 행씩 쌓고, 마지막 30분 인수 미팅으로 확인합니다.</li>
+</ul>
+</div>
+<h2>1단계. 인수인계 전 5분 — 재료 모으기</h2>
+<table style="border-collapse: collapse; margin: 10px 0 22px; width: 100%;">
+<thead>
+<tr>
+<th style="background: #ECFDF5; border: 1px solid #A7F3D0; color: #065F46; font-size: 14px; padding: 10px; text-align: left;">구분</th>
+<th style="background: #ECFDF5; border: 1px solid #A7F3D0; color: #065F46; font-size: 14px; padding: 10px; text-align: left;">Before — 퇴사 전날 밤 혼자 끙끙</th>
+<th style="background: #ECFDF5; border: 1px solid #A7F3D0; color: #065F46; font-size: 14px; padding: 10px; text-align: left;">After — AI 표 정리 30분</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="border: 1px solid #E2E8F0; color: #111827; font-size: 14px; padding: 10px; font-weight: 700;">시작</td>
+<td style="border: 1px solid #E2E8F0; color: #334155; font-size: 14px; padding: 10px;">빈 문서를 열고 "내가 뭐 하고 있었지?"부터 막힘</td>
+<td style="border: 1px solid #E2E8F0; color: #334155; font-size: 14px; padding: 10px;">메모·메일 목록을 한 파일에 모아 붙여넣음</td>
+</tr>
+<tr>
+<td style="border: 1px solid #E2E8F0; color: #111827; font-size: 14px; padding: 10px; font-weight: 700;">업무 목록</td>
+<td style="border: 1px solid #E2E8F0; color: #334155; font-size: 14px; padding: 10px;">정기 업무 빠뜨림, 주기·처리 방법 설명 없음</td>
+<td style="border: 1px solid #E2E8F0; color: #334155; font-size: 14px; padding: 10px;">정기·비정기, 주기, 툴, 중요도가 표로 정리됨</td>
+</tr>
+<tr>
+<td style="border: 1px solid #E2E8F0; color: #111827; font-size: 14px; padding: 10px; font-weight: 700;">진행 건</td>
+<td style="border: 1px solid #E2E8F0; color: #334155; font-size: 14px; padding: 10px;">"그 건은 나중에 따로 연락 줄게"로 흐지부지</td>
+<td style="border: 1px solid #E2E8F0; color: #334155; font-size: 14px; padding: 10px;">상태·마감일·다음 액션·리스크가 한 행씩 남음</td>
+</tr>
+<tr>
+<td style="border: 1px solid #E2E8F0; color: #111827; font-size: 14px; padding: 10px; font-weight: 700;">후임자</td>
+<td style="border: 1px solid #E2E8F0; color: #334155; font-size: 14px; padding: 10px;">첫 달 내내 전임자에게 카톡으로 질문</td>
+<td style="border: 1px solid #E2E8F0; color: #334155; font-size: 14px; padding: 10px;">D+1~D+5 체크리스트와 예상 Q&amp;A로 혼자 시작</td>
+</tr>
+</tbody>
+</table>
+<p style="color: #334155; font-size: 17px; line-height: 1.8;">프롬프트를 돌리기 전에 아래 세 가지만 준비해 두면 AI가 빈칸을 훨씬 적게 남깁니다.</p>
+<ul style="color: #334155; line-height: 1.8;">
+<li><strong>인수인계 범위</strong>: “최근 6개월 담당 업무 + 현재 진행 중인 건”처럼 한 줄로 못 박습니다. 범위가 넓으면 표가 산으로 갑니다.</li>
+<li><strong>재료 모으기</strong>: 메일함·메신저에서 <strong>‘요청·보고·완료’</strong> 키워드로 최근 3개월 대화를 찾고, 캘린더 정기 일정과 공유드라이브 파일 목록을 함께 복사해 둡니다.</li>
+<li><strong>가려서 적기</strong>: 고객명·계약 금액·주민번호·개인정보는 <strong>가린 버전</strong>으로 적습니다. 비밀번호는 문서에 절대 적지 말고 사내 금고·비밀번호 관리자로 따로 이관합니다.</li>
+</ul>
+<h2>2단계. 바로 쓰는 복붙 프롬프트 4종</h2>
+<p style="color: #334155; font-size: 17px; line-height: 1.8;">아래 프롬프트를 ① → ④ 순서로 붙여 넣으면 흩어진 메모가 <strong>담당업무 표 → 진행 건·리스크 → 연락처·주의점 → 첫 주 체크리스트</strong>로 바뀝니다.</p>
+<h3>① 흩어진 메모 → 정기·비정기 담당업무 표</h3>
+<pre><code>아래 메모·메일 목록은 내가 맡아 온 업무 조각이다. 이걸 담당업무 표로 정리해 줘.<br />표 열: 업무명 | 구분(정기/비정기) | 주기(매일/매주/매월/분기/수시) | 처리 방법·사용 툴 | 관련 문서/링크 | 중요도(상/중/하)<br /><br />- 정기 업무를 먼저, 비정기 업무를 뒤에 두고 주기 순서대로 정렬해 줘.<br />- '처리 방법'은 3단계 이내로 적고, 모르는 값은 [확인 필요]로 표시해 줘.<br />- 메모에 없는 업무를 지어내지 말고, 꼭 물어봐야 할 누락 의심 항목은 맨 아래 '확인 질문'으로 따로 적어 줘.<br /><br />[메모·메일·할 일 목록 붙여넣기]</code></pre>
+<h3>② 진행 중 프로젝트·미결 이슈·리스크 정리</h3>
+<pre><code>아래 진행 중인 일들을 인수인계용 표로 정리해 줘.<br />표 열: 건명 | 구분(프로젝트/미결 이슈/리스크) | 현재 상태 | 이해관계자·담당자 | 마감일 | 다음 액션(누가·언제까지) | 비고·리스크<br /><br />- 날짜가 지난 항목과 마감일이 없는 항목은 맨 위에 모아 줘.<br />- '다음 액션'은 "~에게 ~을 ~까지 요청" 형태로 한 문장씩 써 줘.<br />- 기한이 걸린 리스크는 [높음/중간/낮음]으로 표시하고 이유를 한 줄 붙여 줘.<br />- 이어서 '후임자가 인수 첫날 꼭 확인해야 할 질문 5개'를 적어 줘.<br /><br />[진행 중 건 메모 붙여넣기]</code></pre>
+<h3>③ 유관부서·외부 거래처 연락처 및 커뮤니케이션 주의점</h3>
+<pre><code>아래 관계자 목록을 인수인계용 연락처 표로 정리해 줘.<br />표 열: 담당·조직명 | 구분(내부 부서/외부 거래처/협력사) | 담당 업무 | 연락처 | 주로 쓰는 채널 | 커뮤니케이션 주의점<br /><br />- '주의점'에는 응대 톤·답장 기대 시간·선호 채널·건드리면 안 되는 이슈 같은 실무 팁을 1~2문장으로 적어 줘.<br />- 연락처·이메일·개인정보는 내가 적은 것만 그대로 쓰고, 없는 값은 [확인 필요]로 둬.<br />- 마지막에 '처음 연락할 때 쓰는 인수 소개 메시지 초안(3줄)'을 만들어 줘.<br /><br />[관계자 메모 붙여넣기]</code></pre>
+<h3>④ 후임자 첫 주(D+1~D+5) 체크리스트 &amp; 예상 질문 Q&amp;A 생성</h3>
+<pre><code>아래 인수인계 표(담당업무·진행 건·연락처)를 보고 후임자가 첫 주에 할 일을 만들어 줘.<br /><br />1) D+1~D+5 체크리스트: 날짜별로 2~3개씩, '무엇을 어떤 순서로 확인하는지' 동사로 시작해 적어 줘.<br />2) 예상 질문 Q&amp;A: 후임자가 물어볼 질문 10개와 2문장 이내 답변. 질문마다 '어느 표에서 나온 질문인지' 꼬리표를 붙여 줘.<br />3) 인수인계 미팅 30분 아젠다: 5분 단위로 시간 배분과 확인할 항목을 적어 줘.<br /><br />- 자료에 없는 내용은 지어내지 말고 [확인 필요]로 남겨 줘.<br />- 첫 주에 꼭 먼저 알아야 하는 것부터 순서대로 정리해 줘.<br /><br />[인수인계 표 3개 붙여넣기]</code></pre>
+<div style="background: #ECFDF5; border-left: 5px solid #10B981; border-radius: 14px; border: 1px solid #A7F3D0; margin: 32px 0 28px; padding: 24px;">
+<p style="color: #047857; font-size: 12px; font-weight: 700; letter-spacing: 1.5px; margin: 0 0 6px;">NOTION TEMPLATE · PROMPT PACK</p>
+<p style="color: #111827; font-size: 19px; font-weight: 700; line-height: 1.45; margin: 0 0 8px;">업무 인수인계 문서 자동 정리 보드 + AI 업무 자동화 프롬프트 팩</p>
+<p style="color: #374151; font-size: 14px; line-height: 1.75; margin: 0 0 18px;">이 글의 프롬프트 4종과 <strong>담당업무·진행 건·연락처·첫 주 체크리스트 표(샘플 15행)</strong>를 노션 템플릿으로 만들었습니다. 노션 템플릿은 복제 링크로 바로 쓸 수 있고, PDF 15페이지 프롬프트 팩은 $9입니다.</p>
+<p style="margin: 0 0 10px; text-align: center;"><a href="https://solasfactory.gumroad.com/l/mrmxrw" rel="noopener" style="background: #10B981; border-radius: 9999px; color: white; display: inline-block; font-size: 15px; font-weight: 700; padding: 14px 26px; text-decoration: none;" target="_blank">프롬프트 팩 구매하기 · $9 →</a></p>
+<p style="margin: 0; text-align: center;"><a href="https://sky-elm-fce.notion.site/AI-43e57fa177b981479ceef7517f2f96f8?source=copy_link" rel="noopener" style="background: #111827; border: 1.5px solid #111827; border-radius: 9999px; color: #FFFFFF; display: inline-block; font-size: 14px; font-weight: 700; padding: 11px 22px; text-decoration: none;" target="_blank">노션 템플릿 복제하기 →</a></p>
+</div>
+<h2>3단계. 노션 ‘업무 인수인계 보드’로 표 채우기</h2>
+<p style="color: #334155; font-size: 17px; line-height: 1.8;">프롬프트 결과를 노션 표 3개에 한 행씩 옮겨 적습니다. 표가 굳으면 인수인계서 초안은 끝난 것입니다.</p>
+<table style="border-collapse: collapse; margin: 10px 0 22px; width: 100%;">
+<thead>
+<tr>
+<th style="background: #ECFDF5; border: 1px solid #A7F3D0; color: #065F46; font-size: 14px; padding: 10px; text-align: left;">노션 표</th>
+<th style="background: #ECFDF5; border: 1px solid #A7F3D0; color: #065F46; font-size: 14px; padding: 10px; text-align: left;">핵심 속성</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="border: 1px solid #E2E8F0; color: #111827; font-size: 14px; padding: 10px; font-weight: 700;">담당업무·루틴</td>
+<td style="border: 1px solid #E2E8F0; color: #334155; font-size: 14px; padding: 10px;">업무명 · 구분(정기/비정기) · 주기 · 처리 방법·툴 · 중요도 · 인수 상태</td>
+</tr>
+<tr>
+<td style="border: 1px solid #E2E8F0; color: #111827; font-size: 14px; padding: 10px; font-weight: 700;">진행 중 건·리스크</td>
+<td style="border: 1px solid #E2E8F0; color: #334155; font-size: 14px; padding: 10px;">건명 · 구분(프로젝트/미결 이슈/리스크) · 상태 · 마감일 · 다음 액션 · 비고</td>
+</tr>
+<tr>
+<td style="border: 1px solid #E2E8F0; color: #111827; font-size: 14px; padding: 10px; font-weight: 700;">유관부서·외부 연락처</td>
+<td style="border: 1px solid #E2E8F0; color: #334155; font-size: 14px; padding: 10px;">담당·조직명 · 구분 · 담당 업무 · 연락처 · 소통 채널 · 커뮤니케이션 주의점</td>
+</tr>
+</tbody>
+</table>
+<ul style="color: #334155; line-height: 1.8;">
+<li><strong>보기 3개</strong>: ‘인수 항목 전체’(구분 필터) / ‘마감 임박’(마감일 오름차순) / ‘미인수’(인수 상태 = 미인수).</li>
+<li>인수 미팅에서 확인한 항목은 <strong>인수 상태</strong>를 ‘인수 중 → 인수 완료’로 바꿔 남은 빈칸을 한눈에 봅니다.</li>
+<li><strong>마감일이 지났거나 없는 항목</strong>을 먼저 정리합니다. 후임자가 가장 먼저 사고를 내는 곳이 기한 없는 건입니다.</li>
+<li>마지막 <strong>30분 인수 미팅</strong>에서 아젠다(0~5분 범위 확인 → 5~15분 담당업무 → 15~25분 진행 건 → 25~30분 연락처·체크리스트)대로 같이 훑고 남은 질문을 Q&amp;A에 적습니다.</li>
+</ul>
+<h2>인수인계서 검수 4원칙</h2>
+<table style="border-collapse: collapse; margin: 10px 0 22px; width: 100%;">
+<thead>
+<tr>
+<th style="background: #ECFDF5; border: 1px solid #A7F3D0; color: #065F46; font-size: 14px; padding: 10px; text-align: left;">원칙</th>
+<th style="background: #ECFDF5; border: 1px solid #A7F3D0; color: #065F46; font-size: 14px; padding: 10px; text-align: left;">확인할 것</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="border: 1px solid #E2E8F0; color: #111827; font-size: 14px; padding: 10px; font-weight: 700;">1. 빠진 업무 없나</td>
+<td style="border: 1px solid #E2E8F0; color: #334155; font-size: 14px; padding: 10px;">정기 업무를 매일·매주·매월·분기·수시로 나눠 확인합니다. 빠진 업무가 가장 흔한 사고입니다.</td>
+</tr>
+<tr>
+<td style="border: 1px solid #E2E8F0; color: #111827; font-size: 14px; padding: 10px; font-weight: 700;">2. 숫자·기한 검증</td>
+<td style="border: 1px solid #E2E8F0; color: #334155; font-size: 14px; padding: 10px;">마감일·금액·계약 조건은 원문과 대조하고, 출처 없는 값은 [확인 필요]로 남깁니다.</td>
+</tr>
+<tr>
+<td style="border: 1px solid #E2E8F0; color: #111827; font-size: 14px; padding: 10px; font-weight: 700;">3. 권한·비밀번호 분리</td>
+<td style="border: 1px solid #E2E8F0; color: #334155; font-size: 14px; padding: 10px;">계정 권한 이관은 정보보안·관리자에게 접수하고, 비밀번호는 문서 대신 사내 금고로 넘깁니다.</td>
+</tr>
+<tr>
+<td style="border: 1px solid #E2E8F0; color: #111827; font-size: 14px; padding: 10px; font-weight: 700;">4. 읽는 사람 기준 3줄</td>
+<td style="border: 1px solid #E2E8F0; color: #334155; font-size: 14px; padding: 10px;">업무마다 ‘언제·무엇을·어떻게’가 한눈에 보이게 3단계 이내로 쓰고, 상세는 원문 링크로 답니다.</td>
+</tr>
+</tbody>
+</table>
+<h2>업무 인수인계 체크리스트</h2>
+<div style="background: #F8FAFC; border-radius: 14px; border: 1px solid #E2E8F0; margin: 8px 0 24px; padding: 20px 24px;">
+<p style="color: #047857; font-size: 13px; font-weight: 800; letter-spacing: 0.06em; margin: 0 0 12px;">CHECKLIST</p>
+<p style="color: #111827; font-size: 15px; line-height: 1.6; margin: 0 0 10px;"><span style="color: #10b981; font-weight: 800;">☐</span> 인수인계 범위(기간·업무)를 한 줄로 정했는가</p>
+<p style="color: #111827; font-size: 15px; line-height: 1.6; margin: 0 0 10px;"><span style="color: #10b981; font-weight: 800;">☐</span> 정기 업무를 매일·매주·매월·분기로 빠짐없이 적었는가</p>
+<p style="color: #111827; font-size: 15px; line-height: 1.6; margin: 0 0 10px;"><span style="color: #10b981; font-weight: 800;">☐</span> 진행 중 건마다 상태·마감일·다음 액션이 있는가</p>
+<p style="color: #111827; font-size: 15px; line-height: 1.6; margin: 0 0 10px;"><span style="color: #10b981; font-weight: 800;">☐</span> 연락처 표에 소통 채널·주의점이 적혀 있는가</p>
+<p style="color: #111827; font-size: 15px; line-height: 1.6; margin: 0 0 10px;"><span style="color: #10b981; font-weight: 800;">☐</span> 고객 정보·금액·개인정보를 가리고 비밀번호는 금고로 이관했는가</p>
+<p style="color: #111827; font-size: 15px; line-height: 1.6; margin: 0 0 10px;"><span style="color: #10b981; font-weight: 800;">☐</span> 첫 주(D+1~D+5) 체크리스트와 예상 Q&amp;A를 후임자에게 넘겼는가</p>
+</div>
+<h2>자주 묻는 질문 (FAQ)</h2>
+<h3>인수인계서는 언제 만들어야 하나요?</h3>
+<p style="color: #334155; font-size: 17px; line-height: 1.8;">퇴사·이동이 확정된 날 바로 시작하세요. 마지막 날에 몰아서 쓰면 빠지는 업무가 생깁니다. 프롬프트 ①~②로 표를 먼저 만들고, 일주일에 걸쳐 빈칸을 채운 뒤, 마지막 30분 인수 미팅으로 확인하면 됩니다.</p>
+<h3>메모가 너무 없는데 어떻게 시작하나요?</h3>
+<p style="color: #334155; font-size: 17px; line-height: 1.8;">메일함·메신저에서 ‘요청·보고·완료’ 키워드로 최근 3개월 대화를 찾고, 캘린더 정기 일정과 공유드라이브 파일 목록을 함께 붙여넣으세요. 프롬프트 ①이 그 조각들을 표로 만들어 주고, 빠진 항목은 ‘확인 질문’으로 알려 줍니다.</p>
+<h3>고객 정보·계약 금액을 AI에 넣어도 되나요?</h3>
+<p style="color: #334155; font-size: 17px; line-height: 1.8;">사내 보안 규정을 먼저 확인하세요. 외부 AI에 넣기 전에 고객명·연락처·계약 금액·개인정보를 가린 버전으로 작업하고, 원본 정보는 사내 승인된 저장소에만 남기세요. 비밀번호는 문서에 적지 말고 사내 금고로 이관합니다.</p>
+<h3>후임자가 아직 정해지지 않았으면 표를 누구에게 주나요?</h3>
+<p style="color: #334155; font-size: 17px; line-height: 1.8;">팀 리더·상사에게 먼저 공유해 두면 인수자가 정해졌을 때 그대로 넘길 수 있습니다. 노션 템플릿을 복제해 인수자 이름만 바꿔 쓰고, ‘미인수’ 보기로 남은 빈칸을 채우면 됩니다.</p>
+<p style="color: #334155; font-size: 17px; line-height: 1.8;">오늘 메모 하나로 위 프롬프트 ①~④를 차례로 돌려 보세요. 노션 ‘업무 인수인계 보드’에 표 3개가 채워지면, 후임자는 첫 주부터 혼자 일을 시작할 수 있습니다.</p>
+<div style="background: #ECFDF5; border-left: 5px solid #10B981; border-radius: 14px; border: 1px solid #A7F3D0; margin: 36px 0 8px; padding: 26px 24px;">
+<p style="color: #047857; font-size: 12px; font-weight: 700; letter-spacing: 1.5px; margin: 0 0 6px;">PROMPT PACK · $9</p>
+<p style="color: #111827; font-size: 19px; font-weight: 700; line-height: 1.45; margin: 0 0 8px;">AI 오토파일럿 · 노션 루틴 &amp; AI 업무 자동화 프롬프트 팩</p>
+<p style="color: #374151; font-size: 14px; line-height: 1.75; margin: 0 0 18px;">이 글의 프롬프트와 인수인계 준비 루틴을 PDF 15페이지 + 노션 템플릿으로 정리했습니다. 복제해서 오늘 인수인계서부터 바로 적용해 보세요.</p>
+<p style="margin: 0 0 12px; text-align: center;"><a href="https://solasfactory.gumroad.com/l/mrmxrw" rel="noopener" style="background: #10B981; border-radius: 9999px; color: white; display: inline-block; font-size: 15px; font-weight: 700; padding: 14px 26px; text-decoration: none;" target="_blank">프롬프트 팩 구매하기 · $9 →</a></p>
+<p style="color: #374151; font-size: 13px; line-height: 1.7; margin: 0; text-align: center;">노션 템플릿만 먼저 써보기 → <a href="https://sky-elm-fce.notion.site/AI-43e57fa177b981479ceef7517f2f96f8?source=copy_link" rel="noopener" style="color: #047857; font-weight: 700; text-decoration: underline;" target="_blank">업무 인수인계 보드 템플릿 복제하기</a></p>
+</div>
