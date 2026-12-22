@@ -1,0 +1,151 @@
+<div class="separator" style="clear: both; text-align: center;"><a href="https://sns-factory96.github.io/blogger-thumbs/20261222/onebite_1222_parking.png" style="display: block; padding: 1em 0; text-align: center;"><img alt="2026 월세·청약·CMA 파킹통장 금리 비교 — 직장인 비상금·여유자금 굴리는 5가지 공식" border="0" data-original-height="630" data-original-width="1200" src="https://sns-factory96.github.io/blogger-thumbs/20261222/onebite_1222_parking.png" width="600"/></a></div>
+<p>2026년 11월 26일 한국은행 금융통화위원회가 기준금리를 연 3.00%에서 <strong>3.25%</strong>로 0.25%p 올렸습니다. 그런데 월급이 들어오는 주거래 통장의 이자는 여전히 <strong>연 0.1% 안팎</strong>입니다. 같은 1,000만 원을 1년 두어도 일반 통장은 세후 8,460원, 파킹통장은 25만~30만 원 수준으로 차이가 납니다.</p>
+<p>오늘은 직장인이 <strong>월세·청약·CMA·파킹통장</strong>을 어떤 순서로 나눠 담아야 하는지 <strong>5가지 공식</strong>으로 정리했습니다. 금리는 2026년 12월 공시 기준 세전 수치입니다.</p>
+
+<h2>1. 공식 ① — 비상금은 3~6개월치, 월세·생활비 통장과 분리</h2>
+<h3>① 월세·공과금은 '지나가는 통장'으로</h3>
+<p>월세·관리비·공과금·구독료처럼 매달 같은 날 빠져나가는 돈은 <strong>자동이체 전용 통장</strong> 하나에 모아 두는 것이 좋습니다. 급여 통장에 자동이체를 모두 걸어 두면 월급날 며칠 사이 잔액이 비어 비상금까지 깨지기 쉽습니다. 월 자동이체액을 계산해 두고 <strong>이체일 하루 전에 필요한 만큼만</strong> 채워 넣으세요.</p>
+<p>월세는 연말정산에서 <strong>월세 세액공제</strong>도 받을 수 있습니다. 총급여 8,000만 원 이하 무주택 세대주(요건을 갖추면 세대원·배우자)가 월세액의 <strong>15%</strong>(총급여 5,500만 원 이하 17%), <strong>연 1,000만 원 한도</strong>입니다.</p>
+
+<h3>② 비상금 = 월 고정지출 × 3~6개월</h3>
+<p>예를 들어 월세 60만 원, 생활비 90만 원, 카드·보험료 50만 원이면 월 고정지출은 200만 원, <strong>비상금은 600만~1,200만 원</strong>이 됩니다. 소득이 끊겨도 3~6개월은 버틸 수 있는 돈이므로, 청약·투자·여유자금과 섞지 않는 것이 원칙입니다. 비상금은 <strong>아무 때나 꺼낼 수 있는 파킹통장</strong>이 기본이고, 1년 안에 쓸 일이 없는 돈만 단기예금으로 옮기세요.</p>
+
+<h2>2. 공식 ② — 통장은 4칸, 일반 입출금 vs 파킹통장 vs CMA vs MMF·단기예금</h2>
+<table style="border-collapse: collapse; width: 100%; margin: 12px 0 20px; font-size: 15px;">
+<thead>
+<tr style="background-color: #0e1c29; color: #f7de84;">
+<th style="border: 1px solid #c9a227; padding: 10px 8px; text-align: left;">구분</th>
+<th style="border: 1px solid #c9a227; padding: 10px 8px; text-align: left;">예금자보호</th>
+<th style="border: 1px solid #c9a227; padding: 10px 8px; text-align: left;">2026년 12월 금리(세전)</th>
+<th style="border: 1px solid #c9a227; padding: 10px 8px; text-align: left;">특징과 유의점</th>
+</tr>
+</thead>
+<tbody>
+<tr style="background-color: #fbf7ec;">
+<td style="border: 1px solid #ddd; padding: 9px 8px;"><strong>일반 입출금 통장</strong></td>
+<td style="border: 1px solid #ddd; padding: 9px 8px;">보호(1억 원)</td>
+<td style="border: 1px solid #ddd; padding: 9px 8px;">연 0.1% 안팎</td>
+<td style="border: 1px solid #ddd; padding: 9px 8px;">급여·자동이체용. 남는 돈은 옮겨야 이자가 붙음</td>
+</tr>
+<tr>
+<td style="border: 1px solid #ddd; padding: 9px 8px;"><strong>파킹통장</strong><br/><span style="font-size: 13px; color: #555;">은행·저축은행</span></td>
+<td style="border: 1px solid #ddd; padding: 9px 8px;">보호(회사별 1인 1억 원, 원금+이자)</td>
+<td style="border: 1px solid #ddd; padding: 9px 8px;">은행 기본 1~2%대, 저축은행 3.3~3.6%대(우대·구간 조건)</td>
+<td style="border: 1px solid #ddd; padding: 9px 8px;">수시 입출금·변동금리. 내 금액 실효금리 확인</td>
+</tr>
+<tr style="background-color: #fbf7ec;">
+<td style="border: 1px solid #ddd; padding: 9px 8px;"><strong>증권사 CMA</strong><br/><span style="font-size: 13px; color: #555;">RP·발행어음·MMW·MMF형</span></td>
+<td style="border: 1px solid #ddd; padding: 9px 8px;"><strong>비보호</strong></td>
+<td style="border: 1px solid #ddd; padding: 9px 8px;">RP형 2.50~3.10%, 발행어음형 2.85~3.10%, MMF형 3.2~3.4%</td>
+<td style="border: 1px solid #ddd; padding: 9px 8px;">RP·발행어음은 약정수익률, MMW·MMF는 실적배당. 입출금 시간 증권사별 상이</td>
+</tr>
+<tr>
+<td style="border: 1px solid #ddd; padding: 9px 8px;"><strong>MMF</strong></td>
+<td style="border: 1px solid #ddd; padding: 9px 8px;">비보호(실적배당)</td>
+<td style="border: 1px solid #ddd; padding: 9px 8px;">1개월 연환산 3.2~3.3%대</td>
+<td style="border: 1px solid #ddd; padding: 9px 8px;">단기 국공채·CD·CP 운용. 판매·운용 보수 차감, 원금 손실 가능</td>
+</tr>
+<tr style="background-color: #fbf7ec;">
+<td style="border: 1px solid #ddd; padding: 9px 8px;"><strong>정기예금</strong><br/><span style="font-size: 13px; color: #555;">3·6·12개월</span></td>
+<td style="border: 1px solid #ddd; padding: 9px 8px;">보호(1억 원)</td>
+<td style="border: 1px solid #ddd; padding: 9px 8px;">3개월 3%대, 6개월 3.2~3.9%, 1년 은행 3.65~4.05%·저축은행 4%대</td>
+<td style="border: 1px solid #ddd; padding: 9px 8px;">만기·약정금리 고정. 중도해지 시 낮은 중도해지이율</td>
+</tr>
+<tr>
+<td style="border: 1px solid #ddd; padding: 9px 8px;"><strong>청약통장</strong><br/><span style="font-size: 13px; color: #555;">주택청약종합저축</span></td>
+<td style="border: 1px solid #ddd; padding: 9px 8px;"><strong>예금자보호 X</strong>(주택도시기금 관리)</td>
+<td style="border: 1px solid #ddd; padding: 9px 8px;">1년 미만 2.3%, 1~2년 2.8%, 2년 이상 3.1%</td>
+<td style="border: 1px solid #ddd; padding: 9px 8px;">1인 1계좌, 월 2만~50만 원. 중도해지 시 불리</td>
+</tr>
+</tbody>
+</table>
+<p><em>금리는 2026년 12월 17~22일 공시 기준 세전 연이율이며, 우대 조건에 따라 달라지므로 가입 시점 각 금융사 앱 공시로 확인하세요. 이자소득세는 모두 15.4%로 같습니다.</em></p>
+
+<h3>③ "최고 연 7%" 광고의 함정 — 내 금액 기준 실효금리로 보기</h3>
+<p>파킹통장 광고의 큰 숫자는 보통 <strong>가장 작은 잔액 구간에만, 짧은 기간만</strong> 붙습니다. 2026년 12월 공시 기준으로 <strong>교보SBI저축은행 생활파킹통장</strong>의 최고 연 7.70%는 200만 원 이하 구간에만 적용되고, 200만 원 초과~1억 원 구간은 연 1.70%였습니다. 1,000만 원을 넣으면 통장 전체 실효금리는 연 2.90% 수준으로 내려갑니다.</p>
+<ul>
+<li><strong>잔액 구간</strong>: 30만 원·200만 원 이하 등 작은 구간에만 고금리가 붙는 경우가 많습니다.</li>
+<li><strong>우대 조건</strong>: 신규 고객, 청년, 급여이체, 카드 실적, 마케팅 동의 등 조건별 우대 폭이 다릅니다.</li>
+<li><strong>기간 한정</strong>: 가입 후 1년, 3개월 등 기간이 지나면 우대가 줄어듭니다.</li>
+<li><strong>기본금리</strong>: 우대를 하나라도 못 채우면 기본금리만 적용됩니다.</li>
+</ul>
+
+<h3>④ CMA는 '계좌'이고, 안에 무엇을 담았는지가 다릅니다</h3>
+<ul>
+<li><strong>RP형</strong>: 국공채·은행채 등을 환매조건부(RP)로 담보로 두고 약정수익률을 주는 구조입니다.</li>
+<li><strong>발행어음형</strong>: 증권사 자기 신용으로 발행한 어음에 투자해 약정수익률을 받습니다. 발행사 신용 위험이 있습니다.</li>
+<li><strong>MMW·MMF형</strong>: 실적배당 상품으로 사전 고시 수익률이 없고, 원금이 줄어들 수 있습니다.</li>
+<li>MMF형은 판매·운용 보수(연 0.2%대)가 차감되고, 영업일 17시 전 환매 시 다음 영업일 기준가가 적용되는 경우가 많습니다.</li>
+</ul>
+
+<div style="background: #fbf7ec; border-left: 4px solid #c9a227; border-radius: 8px; color: #0e1c29; margin: 28px 0; padding: 18px 20px;">
+<p style="font-size: 13px; font-weight: bold; letter-spacing: 1px; margin: 0 0 6px; color: #8a6d1f;">NEXT STEP · $9</p>
+<p style="font-size: 18px; font-weight: bold; margin: 0 0 6px;">비상금·월세·청약을 한 화면에서 관리하고 싶다면</p>
+<p style="margin: 0 0 12px;">월급·고정비·비상금·부수입을 매달 기록하는 노션 템플릿입니다. 오늘 만든 4칸 통장 구조를 그대로 옮겨 적을 수 있습니다.</p>
+<p style="margin: 0;"><a href="https://solasfactory.gumroad.com/l/notion-money-tracker" style="background: #0e1c29; border-radius: 8px; color: #f7de84; display: inline-block; font-weight: bold; padding: 10px 20px; text-decoration: none;">올인원 머니 트래커 보기 · $9 →</a></p>
+</div>
+
+<h2>3. 공식 ③ — 예금자보호는 '금융회사별 1인 1억 원', 원금+이자 합산</h2>
+<p>2025년 9월 1일부터 예금자보호 한도가 24년 만에 5,000만 원에서 <strong>1억 원</strong>으로 올랐습니다. 가입 시점과 관계없이 모든 예금에 소급 적용되고, 별도 신청도 필요 없습니다.</p>
+<ul>
+<li><strong>같은 금융회사는 모두 합산</strong>: 한 은행에 3,000만 원·4,000만 원·5,000만 원 계좌가 있으면 합계 1억 2,000만 원 중 1억 원만 보호됩니다. 다른 회사 예금은 회사별로 각각 1억 원까지 보호됩니다.</li>
+<li><strong>원금+이자 합산</strong>: 1억 원을 연 3% 예금에 넣으면 1년 뒤 원리금이 1억 300만 원이 되어 300만 원은 한도 밖입니다. 연 3% 기준이면 원금을 9,700만 원 이하로 두는 것이 안전합니다.</li>
+<li><strong>보호 대상</strong>: 은행·저축은행의 예·적금·파킹통장, 증권계좌의 투자자예탁금(주식을 사지 않고 남은 현금). 신협·농협·수협·새마을금고·산림조합과 우체국도 각자의 기금으로 1억 원까지 보호합니다.</li>
+<li><strong>보호되지 않는 대상</strong>: 증권사 CMA(RP·발행어음·MMW·MMF형), MMF, ETF 등 투자성 상품. 법상 종금형 CMA는 보호 대상이지만, 2026년 9월 30일 기준 보호 대상 종합금융회사는 0곳이었습니다.</li>
+<li><strong>절세 계좌</strong>: 비과세종합저축은 1인 5,000만 원까지 비과세, ISA는 200만 원(서민형 400만 원)까지 비과세(초과분 9.9% 분리과세), 연금저축·IRP는 과세이연입니다.</li>
+</ul>
+
+<h2>4. 공식 ④ — 세전·세후 이자(15.4%)와 우대 조건 함정</h2>
+<p>예금·CMA·MMF 이자에는 <strong>이자소득세 15.4%</strong>(소득세 14% + 지방소득세 1.4%)가 붙습니다. 광고 금리 3%는 세후 <strong>2.538%</strong>입니다. 1,000만 원을 1년 맡기면 세전 30만 원, 세후 25만 3,800원입니다.</p>
+<ul>
+<li><strong>일반 통장 0.1%</strong>: 1,000만 원 1년 세전 1만 원 → 세후 8,460원</li>
+<li><strong>파킹통장 3.5%</strong>: 1,000만 원 1년 세전 35만 원 → 세후 296,100원</li>
+<li>같은 1,000만 원으로 <strong>약 28만 8,000원</strong> 차이가 납니다.</li>
+</ul>
+<p>금리를 비교할 때는 반드시 <strong>세전·세후를 맞추고</strong>, 기본금리와 최고금리를 구분하세요. 변동금리 상품은 가입 후 금리가 내려갈 수 있고, 정기예금은 만기 전에 깨면 중도해지이율이 적용됩니다.</p>
+
+<h2>5. 공식 ⑤ — 월급날 5분 자동이체 루틴</h2>
+<p>월급이 들어오는 날, 아래 순서로 자동이체를 걸어 두면 매달 고민할 필요가 없습니다.</p>
+<ul>
+<li><strong>① 월세·공과금 통장</strong>: 월 고정비만 채워 두고 자동이체일 하루 전에 입금</li>
+<li><strong>② 생활비 통장</strong>: 한 달 식비·교통비·카드값을 미리 분리</li>
+<li><strong>③ 비상금 파킹통장</strong>: 월 고정지출의 3~6개월치가 될 때까지 매달 자동이체</li>
+<li><strong>④ 여유자금</strong>: 1년 안에 쓸 돈은 단기예금, 3개월 안에 쓸 돈은 CMA·MMF</li>
+<li><strong>⑤ 청약통장</strong>: 월 2만~50만 원 자유 납입. 2년 이상 유지 시 연 3.1%</li>
+</ul>
+<p>월급 300만 원 직장인의 예시입니다. 월세·고정비 60만 원은 월세 통장, 생활비 100만 원은 생활비 통장, 비상금 30만 원은 파킹통장, 청약 25만 원은 청약통장, 나머지 85만 원은 단기예금이나 CMA에 넣으면 됩니다. 청약통장은 총급여 7,000만 원 이하 무주택 세대주라면 연 납입 300만 원 한도로 40%(최대 120만 원) 소득공제를 받을 수 있지만, <strong>가입 5년 내 해지 시 6% 추징</strong>되므로 비상금 대용으로 쓰면 안 됩니다.</p>
+
+<h2>오늘의 한입 체크</h2>
+<div style="background: rgb(14, 28, 41); border-radius: 12px; border: 1px solid rgb(201, 162, 39); color: white; margin: 16px 0px 24px; padding: 20px 24px;">
+<p style="color: #f7de84; font-size: 13px; font-weight: bold; letter-spacing: 1px; margin: 0px 0px 10px;">TODAY’S CHECKLIST</p>
+<ul style="line-height: 1.9; margin: 0px; padding-left: 20px;">
+<li>☐ 월 고정지출을 계산해 <strong>비상금 3~6개월치</strong> 정하기</li>
+<li>☐ 월세·생활비·비상금·여유자금 <strong>4칸 통장 분리</strong>하기</li>
+<li>☐ 파킹통장은 <strong>최고금리가 아닌 내 금액 실효금리</strong>로 비교하기</li>
+<li>☐ 예금자보호 <strong>금융회사별 1인 1억 원</strong>(원금+이자) 확인하기</li>
+<li>☐ CMA·MMF는 <strong>예금자보호 대상이 아님</strong>을 기억하기</li>
+<li>☐ 청약통장은 비상금과 분리해 <strong>월 25만 원</strong> 자동이체 걸기</li>
+</ul>
+</div>
+
+<h2>자주 묻는 질문</h2>
+<h3>Q. 파킹통장과 CMA, 어디가 더 안전한가요?</h3>
+<p>예금자보호 기준으로는 은행·저축은행 파킹통장이 낫습니다. 회사별 1인 1억 원까지 원금과 이자를 보호받습니다. 증권사 CMA와 MMF는 예금자보호 대상이 아니므로 비상금 전부를 넣는 것은 권하지 않습니다.</p>
+<h3>Q. 최고 연 7% 파킹통장, 그냥 넣으면 되나요?</h3>
+<p>아니요. 높은 금리는 보통 작은 잔액 구간에, 짧은 기간만 붙습니다. 200만 원 이하에 최고 연 7.70%가 붙어도 1,000만 원을 넣으면 실효금리는 연 2.90%까지 내려가는 경우가 있습니다. 내 금액 기준 실효금리와 우대 조건을 확인하세요.</p>
+<h3>Q. 예금자보호 1억 원은 어떻게 계산하나요?</h3>
+<p>같은 금융회사에 있는 모든 예·적금의 원금과 소정의 이자를 합쳐 1인당 1억 원까지 보호합니다. 2025년 9월 1일 전에 가입한 예금에도 소급 적용됩니다. 다른 금융회사에 있는 예금은 각각 1억 원까지 보호됩니다.</p>
+<h3>Q. 청약통장도 금리가 3.1%라던데, 비상금 대신 넣어도 되나요?</h3>
+<p>안 됩니다. 2년 이상 유지해야 연 3.1%가 적용되고, 중도해지하면 불리하며 소득공제를 받으면 5년 내 해지 시 추징됩니다. 비상금은 파킹통장에 따로 두세요.</p>
+
+<p>오늘 월급날이라면 먼저 <strong>월 고정지출 × 3~6개월</strong>을 계산해 비상금 통장부터 만들고, 4칸 통장 구조를 정해 보세요. 금리는 가입 시점 각 금융사 앱 공시로 다시 확인하시길 권합니다.</p>
+
+<div style="background: rgb(247, 222, 132); border-radius: 12px; color: #0e1c29; margin: 28px 0px; padding: 24px; text-align: center;">
+<p style="font-size: 13px; font-weight: bold; letter-spacing: 1px; margin: 0px 0px 6px;">WORK SHEET · $7</p>
+<p style="font-size: 20px; font-weight: bold; margin: 0px 0px 10px;">한입 머니 체크리스트 — 직장인 돈·구독·연말정산 점검표</p>
+<p style="margin: 0px 0px 16px;">위 체크리스트를 표로 정리한 12페이지 실전 워크시트입니다. 읽고 끝내지 말고, 오늘 바로 채워 넣어 보세요.</p>
+<p style="margin: 0px;"><a href="https://solasfactory.gumroad.com/l/exdcfg" style="background: rgb(14, 28, 41); border-radius: 8px; color: #f7de84; display: inline-block; font-weight: bold; padding: 12px 22px; text-decoration: none;">한입 머니 체크리스트 받기 · $7 →</a></p>
+</div>
+<p style="text-align: center; margin: 0 0 18px;"><a href="https://solasfactory.gumroad.com/l/notion-money-tracker" style="color: #8a6d1f; font-weight: bold;">＋ 월급·고정비·비상금을 한 화면에, 노션 머니 트래커 · $9 →</a></p>
+<p><em>이 글은 일반적인 정보 정리이며, 금리·우대 조건·예금자보호 한도·세법은 금융회사와 정부 고시에 따라 달라질 수 있습니다. 가입 전 각 금융사 앱·공시와 공식 안내에서 최종 확인하시길 권장합니다.</em></p>
+<p>© 2026 한입 브리핑</p>
