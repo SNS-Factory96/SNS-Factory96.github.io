@@ -15,17 +15,19 @@
       nick: '하렌'
     },
     schedules: [
-      { time: '05:00', name: '아침 체험단 체크', short: '체험단 체크', desc: '출석·체험단·이벤트·공팔리터' },
+      { time: '05:00', name: '아침 체험단 체크', short: '체험단 체크', desc: '출석·체험단·발표 · 경쟁률 5:1 미만·선결제 제외' },
+      { time: '07:30', name: '국제무역사 퀴즈 5+5', short: '무역사 퀴즈', desc: '국제무역사·무역영어 퀴즈 미니앱 아침 5문제·5단어 누적' },
       { time: '09:00', name: '한입 브리핑 발행', short: '한입 브리핑', desc: '단독 기획 · 블로그·X·카톡·유튜브 쇼츠 (인스타 개설 대기)' },
       { time: '13:00', name: 'AI 오토파일럿 발행', short: '오토파일럿', desc: '단독 기획 · 노션 템플릿 + Gumroad 연계 발행' },
       { time: '17:00', name: '국제무역사 발행', short: '국제무역사', desc: '스레드·인스타·유튜브 쇼츠 3채널' },
-      { time: '21:00', name: 'kove 쿠팡 추천', short: 'kove 추천', desc: '뷰티·패션 고정 · 쿠팡 링크 변환 후 전 채널 발행' }
+      { time: '21:00', name: 'kove 쿠팡 추천', short: 'kove 추천', desc: '뷰티·패션 고정 · 쿠팡 링크 변환 후 전 채널 발행' },
+      { time: '21:30', name: '국제무역사 퀴즈 5+5', short: '무역사 퀴즈', desc: '국제무역사·무역영어 퀴즈 미니앱 저녁 5문제·5단어 누적' }
     ],
     kpis: [
-      { id: 'publish', title: '오늘 4트랙 발행', value: '4/4', sub: '한입 4채널 · 오토파일럿 · 무역사 3채널 · kove 5채널', badge: '유튜브 쇼츠 2채널 가동', tone: 'green', theme: 'plum' },
-      { id: 'adsense', title: '애드센스 심사', value: '3/4', sub: '3곳 심사 중 · be-reality66 1차 보류', badge: '4곳 사이트 연결 · ads.txt 라이브', tone: 'amber', theme: 'rose' },
+      { id: 'publish', title: '오늘 4트랙 발행', value: '3/4', sub: '한입 4채널 · 오토파일럿 · 무역사 3채널 · kove 링크 대기', badge: 'kove 12/22 패션 4세트 회신 대기', tone: 'amber', theme: 'plum' },
+      { id: 'adsense', title: '애드센스 심사', value: '3/4', sub: '3곳 심사 중 · be-reality66 보류 (12/29 재검토)', badge: '4곳 사이트 연결 · ads.txt 라이브', tone: 'amber', theme: 'rose' },
       { id: 'gumroad', title: 'Gumroad 상품', value: '5종', sub: '$7~$9 PDF·노션 템플릿 게시', badge: '누적 판매 0건 (12/20 기준)', tone: 'rose', theme: 'paper' },
-      { id: 'jobs', title: '사람인 구직', value: '23건', sub: '인천 9 · 송도/연수 8 포함 · 4곳 열람', badge: '전형 진행 중 0건 · 발표 대기', tone: 'amber', theme: 'paper' }
+      { id: 'jobs', title: '사람인 구직', value: '23건', sub: '열람 13곳 (신규 5) · 미열람 10 · 포스코와이드 임시저장', badge: '12/28 10:00 최종지원 리마인드 · 마감 12/29', tone: 'amber', theme: 'paper' }
     ],
     tracks: [
       {
@@ -41,8 +43,8 @@
         ],
         revenue: ['쿠팡 파트너스', '애드센스'],
         schedule: '매일 21:00 쿠팡 추천 · 뷰티·패션 고정 → 전 채널 발행',
-        status: '12/21 룩북 4세트 · 뷰티 4선 블로그·링크트리·인스타·스레드 5채널 발행',
-        bottleneck: '쿠팡 파트너스 사이트 등록 심사 중',
+        status: '12/21 뷰티 4종 5채널 발행 완료 · 12/22 겨울 패션 4세트(26종) 원본 URL 전달 · 링크 변환 대기',
+        bottleneck: '쿠팡 파트너스 사이트 등록 심사 중 · 12/22 패션 4세트 파트너스 링크 회신 대기',
         badge: { text: '심사 중', tone: 'amber' },
         stages: [
           { label: '발행', state: 'done' },
@@ -63,7 +65,7 @@
         ],
         revenue: ['애드센스', '$7·$9 Gumroad'],
         schedule: '매일 09:00 단독 기획 · 블로그·X·카톡·유튜브 쇼츠 4채널',
-        status: '12/20 신용점수 · 12/21 연말 휴면예금·포인트 현금화 4채널 발행',
+        status: '12/22 월세·청약·CMA 파킹통장 금리 비교 — 블로그·X·카톡·유튜브 쇼츠 4채널 발행',
         bottleneck: '애드센스 심사 중 · @onebite_fin 인스타 가입 미완',
         badge: { text: '심사 중', tone: 'amber' },
         stages: [
@@ -78,11 +80,12 @@
         links: [
           { label: 'ai-autopilot-kr.blogspot.com', url: 'https://ai-autopilot-kr.blogspot.com/' },
           { label: 'AI 오토파일럿 프롬프트 팩 $9', url: 'https://solasfactory.gumroad.com/l/mrmxrw' },
-          { label: '7일 생활 리셋 플래너 $9', url: 'https://solasfactory.gumroad.com/l/otwpwl' }
+          { label: '7일 생활 리셋 플래너 $9', url: 'https://solasfactory.gumroad.com/l/otwpwl' },
+          { label: '업무 인수인계 노션 템플릿', url: 'https://sky-elm-fce.notion.site/AI-43e57fa177b981479ceef7517f2f96f8?source=copy_link' }
         ],
         revenue: ['애드센스', '$9 Gumroad'],
         schedule: '매일 13:00 단독 기획 · 노션 템플릿 + Gumroad 연계 발행',
-        status: '12/20 PDF 요약 · 12/21 기획안·발표 PPT 스토리보드 발행 + 노션 템플릿 추가',
+        status: '12/22 업무 인수인계 문서 30분 컷 발행 + 전용 노션 템플릿(DB 3개·15행) 추가',
         bottleneck: '애드센스 심사 중',
         badge: { text: '심사 중', tone: 'amber' },
         stages: [
@@ -100,12 +103,13 @@
           { label: '인스타 @berealty.96', url: 'https://www.instagram.com/berealty.96/' },
           { label: '유튜브 @berealty.96', url: 'https://www.youtube.com/@berealty.96' },
           { label: '네이버 OGQ 마켓 · 국제무역사공부방', url: 'https://ogqmarket.naver.com/' },
+          { label: 'OGQ 크리에이터 스튜디오', url: 'https://creators.ogq.me/' },
           { label: '자격증 스터디 플래너 $7', url: 'https://solasfactory.gumroad.com/l/notion-study-planner' }
         ],
         revenue: ['애드센스', 'OGQ 스티커', '$7 Gumroad'],
-        schedule: '매일 17:00 스레드·인스타·유튜브 쇼츠 3채널 (블로거 기존 자동)',
-        status: '스레드 6일차 CISG · 인스타 3일차 · 쇼츠 2일차 발행',
-        bottleneck: '애드센스 1차 검토 보류 (수정 필요) · OGQ 스티커 심사 중',
+        schedule: '매일 17:00 스레드·인스타·유튜브 쇼츠 3채널 · 07:30·21:30 퀴즈 5+5 누적',
+        status: '12/22 스레드 7일차 무역클레임·상사중재 · 인스타 4일차 준거법 · 쇼츠 3일차 계약서 구조 · 퀴즈 25문제·35단어',
+        bottleneck: '애드센스 보류 → 12/29 10:00 재검토 · OGQ 스티커 2세트 심사 중 (12/20·12/22)',
         badge: { text: '검토 보류', tone: 'rose' },
         stages: [
           { label: '발행', state: 'done' },
@@ -122,8 +126,8 @@
         ],
         revenue: ['설문 적립'],
         schedule: '매일 설문·출석 (엠브레인은 메일 오면 시우님 직접 응답)',
-        status: '패널나우 463P · 엠브레인 5,550원+ 적립',
-        bottleneck: '계좌 등록 필요 · 엠브레인은 AI 대리응답 금지',
+        status: '패널나우 1,531P (12/22 +1,068P · 850P 조사 완료) · 엠브레인 5,550원+',
+        bottleneck: '포인트 계좌 등록 필요 · 엠브레인은 AI 대리응답 금지 (메일 오면 직접 응답)',
         badge: { text: '적립 중', tone: 'green' },
         stages: [
           { label: '가입', state: 'done' },
@@ -136,16 +140,18 @@
         id: 'jobs', no: '06', name: '사람인 구직', tagline: '인천 · 송도/연수 정규직',
         links: [
           { label: '사람인', url: 'https://www.saramin.co.kr/' },
-          { label: '입사지원 현황', url: 'https://www.saramin.co.kr/zf_user/persons/apply-status-list' }
+          { label: '입사지원 현황', url: 'https://www.saramin.co.kr/zf_user/persons/apply-status-list' },
+          { label: '포스코와이드 공고 · 행정사무', url: 'https://poscowide.applyin.co.kr/jobs/24057' },
+          { label: '포스코와이드 지원확인·수정', url: 'https://poscowide.applyin.co.kr/jobs/24057/applications/check-status' }
         ],
         revenue: ['정규직 이직'],
         schedule: '공고 맞춤 이력서 수정 → 입사지원 → A4 PDF 저장',
-        status: '총 23건 지원 · 4곳 열람 (인천 9 + 송도/연수 8 포함)',
-        bottleneck: '전형 진행 중 0건 · 면접 결과 대기',
+        status: '총 23건 지원 · 13곳 열람 (신규 5곳) · 포스코와이드 송도 행정사무-경력 임시저장 완료',
+        bottleneck: '전형 진행 중 0건 · 포스코와이드 최종지원 대기 (마감 12/29 23:59 · 12/28 10:00 리마인드)',
         badge: { text: '진행 중', tone: 'green' },
         stages: [
           { label: '지원 23건', state: 'done' },
-          { label: '열람 4곳', state: 'wait' },
+          { label: '열람 13곳', state: 'wait' },
           { label: '면접', state: 'todo' },
           { label: '입사', state: 'todo' }
         ]
@@ -159,7 +165,7 @@
         url: 'https://adsense.google.com/'
       },
       sites: [
-        { id: 'be-reality66', host: 'be-reality66.blogspot.com', name: '하루 1개념 · 국제무역사 공부방', added: true, review: '1차 검토 보류 · 수정 필요', reviewTone: 'rose', adsTxt: '200 라이브', pages: '3종 완료' },
+        { id: 'be-reality66', host: 'be-reality66.blogspot.com', name: '하루 1개념 · 국제무역사 공부방', added: true, review: '1차 검토 보류 · 12/29 10:00 재검토', reviewTone: 'rose', adsTxt: '200 라이브', pages: '3종 완료' },
         { id: 'onebite-briefing', host: 'onebite-briefing.blogspot.com', name: '한입 브리핑', added: true, review: '심사 중', reviewTone: 'amber', adsTxt: '200 라이브', pages: '3종 완료' },
         { id: 'ai-autopilot-kr', host: 'ai-autopilot-kr.blogspot.com', name: 'AI 오토파일럿', added: true, review: '심사 중', reviewTone: 'amber', adsTxt: '200 라이브', pages: '3종 완료' },
         { id: 'kove-archive', host: 'kove-archive.blogspot.com', name: 'kove', added: true, review: '심사 중', reviewTone: 'amber', adsTxt: '200 라이브', pages: '3종 완료' }
@@ -168,25 +174,27 @@
   };
 
   var DEFAULT_ACTIONS = [
-    { id: 'onebite_insta', ord: 1, tag: '계정', label: '@onebite_fin 인스타그램 가입 마무리', detail: '12/20 개설 시도 후 미완 · 한입 브리핑 네 번째 채널' },
-    { id: 'youtube_link_auth', ord: 2, tag: '인증', label: '유튜브 2채널 외부 링크 일회성 인증', detail: '@onebite_fin · @berealty.96 채널 외부 링크 클릭 활성화' },
-    { id: 'adsense_reality_fix', ord: 3, tag: '수익', label: 'be-reality66 애드센스 1차 검토 보류 원인 확인·조치 결정', detail: '12/21 12:22 애드센스 메일 "해결해야 할 문제가 있음" — 원인을 고칠지, 보류할지 결정' },
-    { id: 'survey_accounts', ord: 4, tag: '수익', label: '엠브레인·패널나우 계좌 등록', detail: '엠브레인 K1098772 (5,550원+) · 패널나우 시우75 (463P) · 엠브레인은 AI 대리응답 금지라 메일 오면 직접 응답' },
-    { id: 'dday_1222_check', ord: 5, tag: '발표', label: '12/22 발표 확인 — 파우더룸 노에트 · 이디야 문대 X 이벤트', detail: '당첨 발표 확인 후 아래 D-day 카드에 결과 체크' }
+    { id: 'onebite_insta', ord: 1, tag: '계정', label: '@onebite_fin 인스타그램 가입 마무리', detail: '12/22 09:00 인스타 미개설로 블로그·X·카톡·쇼츠 4채널만 발행 — 한입 브리핑 네 번째 채널' },
+    { id: 'kove_partner_links', ord: 2, tag: '링크', label: 'kove 겨울 패션 4세트(26종) 쿠팡 파트너스 링크 변환 회신', detail: '12/22 21:00 룩북 보드 4장 + 원본 쿠팡 URL 26개 전달 · 회신 오면 전 채널 일괄 발행' },
+    { id: 'posco_final_submit', ord: 3, tag: '구직', label: '포스코와이드 송도 「행정사무-경력」 최종지원', detail: '12/22 임시저장 완료 · 마감 12/29 23:59 · 12/28 10:00 리마인드 · 경력일·연봉·학력 등 체크리스트 확인 후 [최종지원]' },
+    { id: 'youtube_link_auth', ord: 4, tag: '인증', label: '유튜브 2채널 외부 링크 일회성 인증', detail: '@onebite_fin · @berealty.96 쇼츠 설명란 링크가 아직 텍스트로만 표시됨' },
+    { id: 'survey_accounts', ord: 5, tag: '수익', label: '엠브레인·패널나우 계좌 등록', detail: '패널나우 시우75 1,531P (12/22 +1,068P) · 엠브레인 K1098772 5,550원+ · 모바일 전용 450P 설문은 폰에서' },
+    { id: 'dday_1222_check', ord: 6, tag: '발표', label: '12/22 발표 확인 — 파우더룸 노에트 · 이디야 문대 X 이벤트', detail: '오전 기준 아직 미발표 · 파우더룸 앱과 X @ediya_coffee 에서 확인 후 D-day 카드 체크' }
   ];
 
-  var DDAY_SUMMARY = '공팔리터 12/20~25·27~30 · 파우더룸 12/22·23·28 · 이디야 문대 X 12/22 · 방송통계포털 12/23 · 러쉬 12/28 · 국민연금 12/31';
+  var DDAY_SUMMARY = '파우더룸 노에트 12/22 · 이디야 문대 X 12/22 · 방송통계포털 12/23 · 공팔리터 12/20~25·27~30 · 파우더룸 한율·러쉬 12/28 · 포스코와이드 최종지원 12/29 · 국민연금 12/31 · 슬로우허밍 미당첨(12/21)';
   var DEFAULT_DDAYS = [
     { id: '08l_willslip', date: '2026-12-20', end: '2026-12-23', kind: '체험단', label: '공팔리터 윌슬립', where: '공팔리터' },
     { id: '08l_gwimaek', date: '2026-12-21', end: '2026-12-24', kind: '체험단', label: '공팔리터 귀맥 2종', where: '공팔리터' },
     { id: '08l_suaire', date: '2026-12-22', end: '2026-12-25', kind: '체험단', label: '공팔리터 수아이레', where: '공팔리터' },
     { id: 'ediya_mundae', date: '2026-12-22', kind: '이벤트', label: '이디야 × 문대 X 이벤트', where: '@Haren_476' },
     { id: 'pw_noet', date: '2026-12-22', kind: '체험단', label: '파우더룸 노에트 치크', where: '파우더룸 · @si.u_99' },
-    { id: 'pw_slowhuming', date: '2026-12-23', kind: '체험단', label: '파우더룸 슬로우허밍', where: '파우더룸 · 후기 12/25~27' },
+    { id: 'pw_slowhuming', date: '2026-12-21', kind: '체험단', label: '파우더룸 슬로우허밍 · 미당첨', where: '파우더룸 · 12/21 발표 미당첨' },
     { id: 'quiz_broadcast', date: '2026-12-23', kind: '퀴즈', label: '방송통계포털 퀴즈', where: '방송통계포털' },
     { id: '08l_chambungeo', date: '2026-12-27', end: '2026-12-30', kind: '체험단', label: '공팔리터 참붕어빵 새해에디션', where: '공팔리터 · 12/21 신청' },
-    { id: 'pw_hanyul', date: '2026-12-28', kind: '체험단', label: '파우더룸 한율 쑥떡팩폼', where: '파우더룸 · 올리브영 큐레이터' },
+    { id: 'pw_hanyul', date: '2026-12-28', kind: '체험단', label: '파우더룸 한율 쑥떡팩폼', where: '파우더룸 · 올리브영 큐레이터 (12/23 마감)' },
     { id: 'lush', date: '2026-12-28', kind: '체험단', label: '러쉬 체험단', where: '러쉬' },
+    { id: 'posco_final', date: '2026-12-29', kind: '구직', label: '포스코와이드 최종지원 마감', where: '송도 행정사무-경력 · 12/28 10:00 리마인드' },
     { id: 'quiz_nps', date: '2026-12-31', kind: '퀴즈', label: '국민연금 웹진 퀴즈 2종', where: '국민연금' }
   ];
 

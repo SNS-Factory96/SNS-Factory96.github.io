@@ -1,5 +1,24 @@
 {
-  "v": 2,
+  "actions": {
+    "dday_1222_check": {
+      "state": "todo"
+    },
+    "kove_partner_links": {
+      "state": "todo"
+    },
+    "onebite_insta": {
+      "state": "todo"
+    },
+    "posco_final_submit": {
+      "state": "todo"
+    },
+    "survey_accounts": {
+      "state": "todo"
+    },
+    "youtube_link_auth": {
+      "state": "todo"
+    }
+  },
   "board": {
     "adsense": {
       "master": {
@@ -16,7 +35,7 @@
           "id": "be-reality66",
           "name": "하루 1개념 · 국제무역사 공부방",
           "pages": "3종 완료",
-          "review": "1차 검토 보류 · 수정 필요",
+          "review": "1차 검토 보류 · 12/29 10:00 재검토",
           "reviewTone": "rose"
         },
         {
@@ -59,18 +78,18 @@
     },
     "kpis": [
       {
-        "badge": "유튜브 쇼츠 2채널 가동",
+        "badge": "kove 12/22 패션 4세트 회신 대기",
         "id": "publish",
-        "sub": "한입 4채널 · 오토파일럿 · 무역사 3채널 · kove 5채널",
+        "sub": "한입 4채널 · 오토파일럿 · 무역사 3채널 · kove 링크 대기",
         "theme": "plum",
         "title": "오늘 4트랙 발행",
-        "tone": "green",
-        "value": "4/4"
+        "tone": "amber",
+        "value": "3/4"
       },
       {
         "badge": "4곳 사이트 연결 · ads.txt 라이브",
         "id": "adsense",
-        "sub": "3곳 심사 중 · be-reality66 1차 보류",
+        "sub": "3곳 심사 중 · be-reality66 보류 (12/29 재검토)",
         "theme": "rose",
         "title": "애드센스 심사",
         "tone": "amber",
@@ -86,9 +105,9 @@
         "value": "5종"
       },
       {
-        "badge": "전형 진행 중 0건 · 발표 대기",
+        "badge": "12/28 10:00 최종지원 리마인드 · 마감 12/29",
         "id": "jobs",
-        "sub": "인천 9 · 송도/연수 8 포함 · 4곳 열람",
+        "sub": "열람 13곳 (신규 5) · 미열람 10 · 포스코와이드 임시저장",
         "theme": "paper",
         "title": "사람인 구직",
         "tone": "amber",
@@ -97,10 +116,16 @@
     ],
     "schedules": [
       {
-        "desc": "출석·체험단·이벤트·공팔리터",
+        "desc": "출석·체험단·발표 · 경쟁률 5:1 미만·선결제 제외",
         "name": "아침 체험단 체크",
         "short": "체험단 체크",
         "time": "05:00"
+      },
+      {
+        "desc": "국제무역사·무역영어 퀴즈 미니앱 아침 5문제·5단어 누적",
+        "name": "국제무역사 퀴즈 5+5",
+        "short": "무역사 퀴즈",
+        "time": "07:30"
       },
       {
         "desc": "단독 기획 · 블로그·X·카톡·유튜브 쇼츠 (인스타 개설 대기)",
@@ -125,6 +150,12 @@
         "name": "kove 쿠팡 추천",
         "short": "kove 추천",
         "time": "21:00"
+      },
+      {
+        "desc": "국제무역사·무역영어 퀴즈 미니앱 저녁 5문제·5단어 누적",
+        "name": "국제무역사 퀴즈 5+5",
+        "short": "무역사 퀴즈",
+        "time": "21:30"
       }
     ],
     "tracks": [
@@ -133,7 +164,7 @@
           "text": "심사 중",
           "tone": "amber"
         },
-        "bottleneck": "쿠팡 파트너스 사이트 등록 심사 중",
+        "bottleneck": "쿠팡 파트너스 사이트 등록 심사 중 · 12/22 패션 4세트 파트너스 링크 회신 대기",
         "id": "kove",
         "links": [
           {
@@ -190,7 +221,7 @@
             "state": "todo"
           }
         ],
-        "status": "12/21 룩북 4세트 · 뷰티 4선 블로그·링크트리·인스타·스레드 5채널 발행",
+        "status": "12/21 뷰티 4종 5채널 발행 완료 · 12/22 겨울 패션 4세트(26종) 원본 URL 전달 · 링크 변환 대기",
         "tagline": "뷰티·패션 2카테고리 고정"
       },
       {
@@ -251,7 +282,7 @@
             "state": "todo"
           }
         ],
-        "status": "12/20 신용점수 · 12/21 연말 휴면예금·포인트 현금화 4채널 발행",
+        "status": "12/22 월세·청약·CMA 파킹통장 금리 비교 — 블로그·X·카톡·유튜브 쇼츠 4채널 발행",
         "tagline": "금융·IT·부동산"
       },
       {
@@ -273,6 +304,10 @@
           {
             "label": "7일 생활 리셋 플래너 $9",
             "url": "https://solasfactory.gumroad.com/l/otwpwl"
+          },
+          {
+            "label": "업무 인수인계 노션 템플릿",
+            "url": "https://sky-elm-fce.notion.site/AI-43e57fa177b981479ceef7517f2f96f8?source=copy_link"
           }
         ],
         "name": "AI 오토파일럿",
@@ -300,7 +335,7 @@
             "state": "todo"
           }
         ],
-        "status": "12/20 PDF 요약 · 12/21 기획안·발표 PPT 스토리보드 발행 + 노션 템플릿 추가",
+        "status": "12/22 업무 인수인계 문서 30분 컷 발행 + 전용 노션 템플릿(DB 3개·15행) 추가",
         "tagline": "노션·AI 자동화"
       },
       {
@@ -308,7 +343,7 @@
           "text": "검토 보류",
           "tone": "rose"
         },
-        "bottleneck": "애드센스 1차 검토 보류 (수정 필요) · OGQ 스티커 심사 중",
+        "bottleneck": "애드센스 보류 → 12/29 10:00 재검토 · OGQ 스티커 2세트 심사 중 (12/20·12/22)",
         "id": "trade",
         "links": [
           {
@@ -332,6 +367,10 @@
             "url": "https://ogqmarket.naver.com/"
           },
           {
+            "label": "OGQ 크리에이터 스튜디오",
+            "url": "https://creators.ogq.me/"
+          },
+          {
             "label": "자격증 스터디 플래너 $7",
             "url": "https://solasfactory.gumroad.com/l/notion-study-planner"
           }
@@ -343,7 +382,7 @@
           "OGQ 스티커",
           "$7 Gumroad"
         ],
-        "schedule": "매일 17:00 스레드·인스타·유튜브 쇼츠 3채널 (블로거 기존 자동)",
+        "schedule": "매일 17:00 스레드·인스타·유튜브 쇼츠 3채널 · 07:30·21:30 퀴즈 5+5 누적",
         "stages": [
           {
             "label": "발행",
@@ -362,7 +401,7 @@
             "state": "todo"
           }
         ],
-        "status": "스레드 6일차 CISG · 인스타 3일차 · 쇼츠 2일차 발행",
+        "status": "12/22 스레드 7일차 무역클레임·상사중재 · 인스타 4일차 준거법 · 쇼츠 3일차 계약서 구조 · 퀴즈 25문제·35단어",
         "tagline": "국제무역사 1급 · 해외 토픽"
       },
       {
@@ -370,7 +409,7 @@
           "text": "적립 중",
           "tone": "green"
         },
-        "bottleneck": "계좌 등록 필요 · 엠브레인은 AI 대리응답 금지",
+        "bottleneck": "포인트 계좌 등록 필요 · 엠브레인은 AI 대리응답 금지 (메일 오면 직접 응답)",
         "id": "survey",
         "links": [
           {
@@ -406,7 +445,7 @@
             "state": "todo"
           }
         ],
-        "status": "패널나우 463P · 엠브레인 5,550원+ 적립",
+        "status": "패널나우 1,531P (12/22 +1,068P · 850P 조사 완료) · 엠브레인 5,550원+",
         "tagline": "패널나우 · 엠브레인 앱테크"
       },
       {
@@ -414,7 +453,7 @@
           "text": "진행 중",
           "tone": "green"
         },
-        "bottleneck": "전형 진행 중 0건 · 면접 결과 대기",
+        "bottleneck": "전형 진행 중 0건 · 포스코와이드 최종지원 대기 (마감 12/29 23:59 · 12/28 10:00 리마인드)",
         "id": "jobs",
         "links": [
           {
@@ -424,6 +463,14 @@
           {
             "label": "입사지원 현황",
             "url": "https://www.saramin.co.kr/zf_user/persons/apply-status-list"
+          },
+          {
+            "label": "포스코와이드 공고 · 행정사무",
+            "url": "https://poscowide.applyin.co.kr/jobs/24057"
+          },
+          {
+            "label": "포스코와이드 지원확인·수정",
+            "url": "https://poscowide.applyin.co.kr/jobs/24057/applications/check-status"
           }
         ],
         "name": "사람인 구직",
@@ -438,7 +485,7 @@
             "state": "done"
           },
           {
-            "label": "열람 4곳",
+            "label": "열람 13곳",
             "state": "wait"
           },
           {
@@ -450,28 +497,11 @@
             "state": "todo"
           }
         ],
-        "status": "총 23건 지원 · 4곳 열람 (인천 9 + 송도/연수 8 포함)",
+        "status": "총 23건 지원 · 13곳 열람 (신규 5곳) · 포스코와이드 송도 행정사무-경력 임시저장 완료",
         "tagline": "인천 · 송도/연수 정규직"
       }
     ],
     "v": 2
-  },
-  "actions": {
-    "adsense_reality_fix": {
-      "state": "todo"
-    },
-    "dday_1222_check": {
-      "state": "todo"
-    },
-    "onebite_insta": {
-      "state": "todo"
-    },
-    "survey_accounts": {
-      "state": "todo"
-    },
-    "youtube_link_auth": {
-      "state": "todo"
-    }
   },
   "ddays": {
     "08l_chambungeo": {
@@ -492,6 +522,9 @@
     "lush": {
       "checked": false
     },
+    "posco_final": {
+      "checked": false
+    },
     "pw_hanyul": {
       "checked": false
     },
@@ -507,5 +540,6 @@
     "quiz_nps": {
       "checked": false
     }
-  }
+  },
+  "v": 2
 }
