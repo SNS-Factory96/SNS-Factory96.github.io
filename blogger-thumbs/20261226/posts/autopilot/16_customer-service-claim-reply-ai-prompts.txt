@@ -1,0 +1,154 @@
+<div class="separator" style="clear: both; text-align: center;"><a href="https://sns-factory96.github.io/blogger-thumbs/20261226/autopilot_1226_cs.png" style="display: block; padding: 1em 0; text-align: center;"><img alt="고객 문의·CS 답장 3분 컷 — 환불·지연·불만 클레임을 매끄럽게 끝내는 AI 프롬프트 4종" border="0" data-original-height="630" data-original-width="1200" src="https://sns-factory96.github.io/blogger-thumbs/20261226/autopilot_1226_cs.png" width="600"/></a></div>
+<p style="color: #334155; font-size: 17px; line-height: 1.8;">환불 요청, 배송 지연 항의, 파손 클레임… CS 답장 하나를 쓰다 보면 30분이 훌쩍 지나고 하루 에너지가 절반도 남지 않습니다. 문제는 문장력이 아니라, 답장을 쓰기 전에 <strong>감정·사실·톤</strong>을 정리하는 순서가 없기 때문입니다.</p>
+<p style="color: #334155; font-size: 17px; line-height: 1.8;">이 글에서는 고객 문의 원문을 <strong>3분 만에 답장</strong>으로 바꾸는 <strong>AI 프롬프트 4종</strong>(감정 파악·사실 분리 → 정중 거절·대안 제시 → FAQ·매크로 축적 → 재발 방지·후속 케어)과 노션 <strong>‘AI CS 응대·클레임·FAQ 매크로 보드’</strong> 활용법을 정리했습니다.</p>
+<div style="background: #ECFDF5; border-left: 5px solid #10B981; border-radius: 14px; border: 1px solid #A7F3D0; margin: 24px 0; padding: 20px 24px;">
+<p style="color: #047857; font-size: 12px; font-weight: 800; letter-spacing: 1.5px; margin: 0 0 10px;">한눈에 요약</p>
+<ul style="color: #111827; line-height: 1.8; margin: 0; padding-left: 20px;">
+<li><strong>Before “이 고객한테 어떻게 답하지…” 30분 고민 → After 감정 강도·사실·톤 3줄 메모를 먼저 적고 3분 만에 답장.</strong></li>
+<li><strong>감정 파악 → 거절·대안 답장 → FAQ·매크로 축적 → 재발 방지·후속 케어</strong> 순서의 프롬프트 4종을 그대로 붙여 넣습니다.</li>
+<li>결과는 노션 <strong>‘CS 문의·클레임 로그 / 유형별 답장 매크로·프롬프트 / 자주 묻는 질문(FAQ) 지식베이스’</strong> 표 3개에 한 행씩 쌓고, 3분 루틴으로 마무리합니다.</li>
+</ul>
+</div>
+<h2>1단계. 감정 소모 큰 CS 답장 vs 3분 컷 답장 — Before/After</h2>
+<table style="border-collapse: collapse; margin: 10px 0 22px; width: 100%;">
+<thead>
+<tr>
+<th style="background: #ECFDF5; border: 1px solid #A7F3D0; color: #065F46; font-size: 14px; padding: 10px; text-align: left;">구분</th>
+<th style="background: #ECFDF5; border: 1px solid #A7F3D0; color: #065F46; font-size: 14px; padding: 10px; text-align: left;">Before — 감정 소모 큰 CS 답장</th>
+<th style="background: #ECFDF5; border: 1px solid #A7F3D0; color: #065F46; font-size: 14px; padding: 10px; text-align: left;">After — 3분 컷 CS 답장</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="border: 1px solid #E2E8F0; color: #111827; font-size: 14px; padding: 10px; font-weight: 700;">첫 문장</td>
+<td style="border: 1px solid #E2E8F0; color: #334155; font-size: 14px; padding: 10px;">“죄송합니다만 규정상 환불이 어렵습니다”로 바로 시작</td>
+<td style="border: 1px solid #E2E8F0; color: #334155; font-size: 14px; padding: 10px;">“환불을 원하시는 마음 충분히 이해합니다. 확인 결과…” 공감 먼저</td>
+</tr>
+<tr>
+<td style="border: 1px solid #E2E8F0; color: #111827; font-size: 14px; padding: 10px; font-weight: 700;">거절 방식</td>
+<td style="border: 1px solid #E2E8F0; color: #334155; font-size: 14px; padding: 10px;">“안 됩니다” 한 줄로 끝내고 고객 감정만 커짐</td>
+<td style="border: 1px solid #E2E8F0; color: #334155; font-size: 14px; padding: 10px;">기준·이유 먼저 + 대안 1개 + 다음 단계 기한까지 안내</td>
+</tr>
+<tr>
+<td style="border: 1px solid #E2E8F0; color: #111827; font-size: 14px; padding: 10px; font-weight: 700;">반복 문의</td>
+<td style="border: 1px solid #E2E8F0; color: #334155; font-size: 14px; padding: 10px;">같은 질문이 올 때마다 처음부터 새로 작성</td>
+<td style="border: 1px solid #E2E8F0; color: #334155; font-size: 14px; padding: 10px;">FAQ 지식베이스·답장 매크로에 쌓아 다음 답장은 1분 컷</td>
+</tr>
+<tr>
+<td style="border: 1px solid #E2E8F0; color: #111827; font-size: 14px; padding: 10px; font-weight: 700;">클레임 종결</td>
+<td style="border: 1px solid #E2E8F0; color: #334155; font-size: 14px; padding: 10px;">환불·보상하고 끝 — 같은 문제가 다음 달 또 반복</td>
+<td style="border: 1px solid #E2E8F0; color: #334155; font-size: 14px; padding: 10px;">재발 방지 안내·후속 케어·리뷰 요청까지 한 행으로 남김</td>
+</tr>
+</tbody>
+</table>
+<p style="color: #334155; font-size: 17px; line-height: 1.8;">프롬프트를 돌리기 전에 아래 세 가지만 준비해 두면 AI가 빈칸을 훨씬 적게 남깁니다.</p>
+<ul style="color: #334155; line-height: 1.8;">
+<li><strong>내 정책 3줄</strong>: 환불·교환 가능 기간, 배송 지연 보상 기준, 내가 내줄 수 있는 상한 금액을 먼저 적습니다. AI는 이 범위 안에서만 대안을 제시합니다.</li>
+<li><strong>고객 문의 원문</strong>: 카톡·DM·이메일을 요약하지 말고 그대로 붙여 넣습니다. 요약하면 감정 신호와 핵심 사실을 놓칩니다.</li>
+<li><strong>확인한 사실</strong>: 주문번호, 주문일, 수령일, 발송기록, 결제 내역처럼 내가 직접 확인한 것만 적습니다. 확인 전 사실을 약속하면 나중에 보상이 두 배가 됩니다.</li>
+</ul>
+<h2>2단계. 바로 쓰는 복붙 AI 프롬프트 4종</h2>
+<p style="color: #334155; font-size: 17px; line-height: 1.8;">아래 AI 프롬프트를 ① → ④ 순서로 붙여 넣으면 고객 문의 원문이 <strong>감정·사실 메모 → 거절·대안 답장 → FAQ·매크로 → 후속 케어</strong>로 바뀝니다.</p>
+<h3>① 감정 파악·사실 분리·톤 설정</h3>
+<pre><code>아래 고객 문의 원문을 읽고, 답장을 쓰기 전에 "감정 파악·사실 분리·톤 설정" 메모를 만들어 줘.<br /><br />[고객 문의 원문 붙여넣기]<br />- 주문번호·수령일·상품명: [예: ORD-12345 · 12/24 수령 · 무선 이어폰]<br />- 우리 정책·가능한 조치: [예: 미개봉 7일 이내 환불 가능 / 7일 경과 시 교환만]<br />- 내가 약속할 수 있는 것: [예: 환불 접수, 영업일 3~5일 처리]<br /><br />- ① 고객 감정: 격앙 / 불안 / 서운 / 중립 중 하나 + 그렇게 읽은 근거 문장 1개<br />- ② 감정 강도: 1~5점 (5 = 환불·소비자원·후기 언급)<br />- ③ 사실만 분리: 고객이 주장하는 사실 / 내가 확인한 사실 / 아직 확인 안 된 것 3줄 표<br />- ④ 고객의 진짜 요구 1줄 (표면 요구 vs 속마음 요구)<br />- ⑤ 톤 설정: 사과 중심 / 안내 중심 / 간결 중 하나와 이유<br />- ⑥ 첫 문장에 넣을 공감 문구 1개 (과한 사과·책임 인정 금지)<br />- ⑦ 답장에서 절대 쓰면 안 되는 말 1개 (예: "규정입니다", "이해가 안 됩니다")<br />- 입력에 없는 사실은 지어내지 말고 [확인 필요]로 표시<br />- 마지막에 3줄 요약으로 정리</code></pre>
+<h3>② 환불·교환·일정 지연 정중 거절·대안 제시</h3>
+<pre><code>아래 고객 문의와 ① 메모를 보고, 정중하게 거절하거나 대안을 제시하는 답장 초안을 써 줘.<br /><br />[① 메모 붙여넣기]<br />[고객 문의 원문 붙여넣기]<br /><br />- 구성: ① 첫 문장 공감 ② 확인한 사실 2~3줄 ③ 결정·안내(가능/불가) ④ 대안 1~2개 ⑤ 다음 단계와 기한 ⑥ 마무리 인사<br />- 거절할 때는 "안 됩니다"로 시작하지 말고 "확인 결과 ~하셔야 해 아쉽지만"처럼 이유·기준을 먼저 설명<br />- 반드시 대안을 1개 이상: 예) 전액 환불 대신 부분 환불 + 교환, 다음 배송 우선 발송, 이용권 연장<br />- 금액·날짜·기한은 내가 준 값만 쓰고, 비어 있으면 [확인 후 기입]으로 표시<br />- 전체 500자 이내, 존댓말, 이모지·감탄부호 최소<br />- [제목]도 30자 이내로 3개 제안: 정중형 / 간결형 / 사과형<br />- 보상 정책상 내 권한을 넘는 금액(예: 10만 원 이상)은 "[담당자 확인 필요]"로 표시</code></pre>
+<h3>③ 반복 문의 FAQ 자동 축적·매크로화</h3>
+<pre><code>아래 CS 문의·답장 기록을 보고, 반복되는 문의를 FAQ 지식베이스와 답장 매크로로 정리해 줘.<br /><br />[최근 문의 5~10건 제목·유형·답장 요약 붙여넣기]<br /><br />- 반복 문의를 주제별로 묶어 "대표 질문 1개 + 비슷한 질문 2개"로 정리<br />- FAQ 표: 분류 | 질문 | 표준 답변(3줄 이내) | 근거(정책·약관 조항) | 노출 위치 | 상태(게시/초안)<br />- 상위 3개 반복 문의는 답장 매크로로 바꿔 줘: 매크로명 | 유형 | 단계(공감/사실 확인/제안/거절/후속) | 톤 | 본문(고객 이름·주문번호는 [고객명]·[주문번호]로 치환)<br />- 표준 답변에 [ ] 빈칸은 내가 채워야 할 사실만 남기고, 지어낸 정책·수치는 쓰지 말 것<br />- 아직 정책이 정해지지 않은 질문은 "초안" 상태로 표시하고 "확인 필요" 메모<br />- 마지막에 이번 주에 FAQ에 추가할 질문 3개 추천</code></pre>
+<h3>④ 재발 방지 안내·후속 케어·리뷰 전환</h3>
+<pre><code>아래 종결된 CS 건을 보고, 재발 방지 안내와 후속 케어·리뷰 요청 문구를 만들어 줘.<br /><br />[종결된 문의·처리 내용 붙여넣기]<br />- 고객 만족도: [예: 해결됨 / 보상 거절됨 / 아쉬움 남음]<br /><br />- ① 재발 방지 안내 2~3줄: 무엇을 바꿨는지(포장·발송·안내 문구·재고 점검) + 고객이 다음에 할 수 있는 일<br />- ② 후속 케어 메시지: 3~5일 뒤 보낼 2~3줄 문자/이메일 (구체적으로 "안녕하세요, 지난번 건은 잘 이용하고 계신가요?")<br />- ③ 만족 고객이면 리뷰 요청 문구: 부탁 1문장 + 리뷰 링크 [링크] + 혜택이 있으면 1줄 (강요하지 않기)<br />- ④ 불만족 고객이면 재연락 문구: 보상·재처리 제안 1개 + 응대 기한<br />- ⑤ 같은 유형이 2회 이상 반복됐다면 "재발 방지 체크리스트" 3항목과 담당·기한<br />- 문체: 짧은 존댓말, 광고성 문구·과한 이모지 금지, 300자 이내</code></pre>
+<div style="background: #ECFDF5; border-left: 5px solid #10B981; border-radius: 14px; border: 1px solid #A7F3D0; margin: 32px 0 28px; padding: 24px;">
+<p style="color: #047857; font-size: 12px; font-weight: 700; letter-spacing: 1.5px; margin: 0 0 6px;">NOTION TEMPLATE · PROMPT PACK</p>
+<p style="color: #111827; font-size: 19px; font-weight: 700; line-height: 1.45; margin: 0 0 8px;">AI CS 응대·클레임·FAQ 매크로 보드 + AI 업무 자동화 프롬프트 팩</p>
+<p style="color: #374151; font-size: 14px; line-height: 1.75; margin: 0 0 18px;">이 글의 프롬프트 4종과 <strong>CS 문의·클레임 로그 / 유형별 답장 매크로·프롬프트 / 자주 묻는 질문(FAQ) 지식베이스 표(샘플 27행)</strong>를 노션 템플릿으로 만들었습니다. 노션 템플릿은 복제 링크로 바로 쓸 수 있고, PDF 15페이지 프롬프트 팩은 $9입니다.</p>
+<p style="margin: 0 0 10px; text-align: center;"><a href="https://solasfactory.gumroad.com/l/mrmxrw" rel="noopener" style="background: #10B981; border-radius: 9999px; color: white; display: inline-block; font-size: 15px; font-weight: 700; padding: 14px 26px; text-decoration: none;" target="_blank">프롬프트 팩 구매하기 · $9 →</a></p>
+<p style="margin: 0; text-align: center;"><a href="https://sky-elm-fce.notion.site/AI-CS-FAQ-44257fa177b98106bdd5c521268578a4?source=copy_link" rel="noopener" style="background: #111827; border: 1.5px solid #111827; border-radius: 9999px; color: #FFFFFF; display: inline-block; font-size: 14px; font-weight: 700; padding: 11px 22px; text-decoration: none;" target="_blank">노션 템플릿 복제하기 →</a></p>
+</div>
+<h2>3단계. 노션 ‘AI CS 응대·클레임·FAQ 매크로 보드’로 정리하기</h2>
+<p style="color: #334155; font-size: 17px; line-height: 1.8;">프롬프트 결과를 노션 표 3개에 한 행씩 옮겨 적습니다. 표가 채워지면 CS 답장은 끝난 것입니다. 이제 같은 질문이 와도 3분을 넘기지 않습니다.</p>
+<table style="border-collapse: collapse; margin: 10px 0 22px; width: 100%;">
+<thead>
+<tr>
+<th style="background: #ECFDF5; border: 1px solid #A7F3D0; color: #065F46; font-size: 14px; padding: 10px; text-align: left;">노션 표</th>
+<th style="background: #ECFDF5; border: 1px solid #A7F3D0; color: #065F46; font-size: 14px; padding: 10px; text-align: left;">핵심 속성</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="border: 1px solid #E2E8F0; color: #111827; font-size: 14px; padding: 10px; font-weight: 700;">CS 문의·클레임 로그</td>
+<td style="border: 1px solid #E2E8F0; color: #334155; font-size: 14px; padding: 10px;">채널(이메일·카카오톡·인스타 DM·쇼핑몰 Q&amp;A·전화 메모·리뷰) · 유형(환불·교환·배송 지연·파손·불량·서비스 불만·결제 오류) · 감정 강도(1~5) · 고객 요구 · 사실 확인 · 약속 기한 · 상태(접수→초안 작성→발송 완료→고객 회신 대기→종결·에스컬레이션) · 후속 케어</td>
+</tr>
+<tr>
+<td style="border: 1px solid #E2E8F0; color: #111827; font-size: 14px; padding: 10px; font-weight: 700;">유형별 답장 매크로·프롬프트</td>
+<td style="border: 1px solid #E2E8F0; color: #334155; font-size: 14px; padding: 10px;">유형 · 단계(공감→사실 확인→제안→거절→후속) · 톤(정중·간결·사과 중심·안내 중심) · 프롬프트 본문 · 사용 횟수 · 최종 수정일 · 상태(사용 중·검토 중·보관)</td>
+</tr>
+<tr>
+<td style="border: 1px solid #E2E8F0; color: #111827; font-size: 14px; padding: 10px; font-weight: 700;">자주 묻는 질문(FAQ) 지식베이스</td>
+<td style="border: 1px solid #E2E8F0; color: #334155; font-size: 14px; padding: 10px;">분류(환불·교환·배송·결제·서비스·보상) · 표준 답변 · 근거(정책·약관) · 노출 위치(쇼핑몰 FAQ·카카오 채널 자동응답·이메일 서명·인스타 하이라이트) · 조회수 · 최종 검토일 · 상태(게시·초안·만료)</td>
+</tr>
+</tbody>
+</table>
+<ul style="color: #334155; line-height: 1.8;">
+<li><strong>감정 강도</strong>: 1~5점을 매깁니다. 4점 이상(환불·소비자원·후기 언급)은 답장 전에 사실 확인과 담당자 확인부터 거칩니다.</li>
+<li><strong>상태</strong>: 접수 → 초안 작성 → 발송 완료 → 고객 회신 대기 → 종결 순서로만 바꾸고, “에스컬레이션”은 내 권한 밖 보상이 필요한 건에만 씁니다.</li>
+<li><strong>후속 케어</strong>: 없음·재안내·보상·후기 요청·완료 중 하나를 반드시 고릅니다. 비워 두면 클레임이 다시 올라옵니다.</li>
+<li><strong>3분 CS 답장 루틴</strong>: 감정·사실 정리(30초) → 거절·대안 답장(60초) → FAQ·매크로 확인(30초) → 후속 케어 예약(60초).</li>
+</ul>
+<h2>CS 답장 검수 4원칙</h2>
+<table style="border-collapse: collapse; margin: 10px 0 22px; width: 100%;">
+<thead>
+<tr>
+<th style="background: #ECFDF5; border: 1px solid #A7F3D0; color: #065F46; font-size: 14px; padding: 10px; text-align: left;">원칙</th>
+<th style="background: #ECFDF5; border: 1px solid #A7F3D0; color: #065F46; font-size: 14px; padding: 10px; text-align: left;">확인할 것</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="border: 1px solid #E2E8F0; color: #111827; font-size: 14px; padding: 10px; font-weight: 700;">1. 첫 문장은 공감</td>
+<td style="border: 1px solid #E2E8F0; color: #334155; font-size: 14px; padding: 10px;">“불편하셨을 텐데” 정도의 가벼운 공감만 씁니다. 과한 사과로 책임을 인정하면 보상 협상에서 불리합니다.</td>
+</tr>
+<tr>
+<td style="border: 1px solid #E2E8F0; color: #111827; font-size: 14px; padding: 10px; font-weight: 700;">2. 거절엔 대안 1개</td>
+<td style="border: 1px solid #E2E8F0; color: #334155; font-size: 14px; padding: 10px;">기준·이유를 먼저 쓰고, 부분 환불·교환·우선 발송·연장처럼 고를 수 있는 대안을 반드시 1개 이상 붙입니다.</td>
+</tr>
+<tr>
+<td style="border: 1px solid #E2E8F0; color: #111827; font-size: 14px; padding: 10px; font-weight: 700;">3. 숫자는 확인값만</td>
+<td style="border: 1px solid #E2E8F0; color: #334155; font-size: 14px; padding: 10px;">금액·날짜·기한은 내가 확인한 값만 넣고, 빈칸은 [확인 후 기입], 권한 밖 보상은 [담당자 확인 필요]로 남깁니다.</td>
+</tr>
+<tr>
+<td style="border: 1px solid #E2E8F0; color: #111827; font-size: 14px; padding: 10px; font-weight: 700;">4. 후속은 일정으로</td>
+<td style="border: 1px solid #E2E8F0; color: #334155; font-size: 14px; padding: 10px;">발송 후 약속 기한을 캘린더에 등록하고, 3~5일 뒤 후속 메시지와 재발 방지 안내를 예약합니다. 의지가 아니라 일정이 클레임을 막습니다.</td>
+</tr>
+</tbody>
+</table>
+<h2>주의사항 &amp; 실전 체크리스트</h2>
+<div style="background: #F8FAFC; border-radius: 14px; border: 1px solid #E2E8F0; margin: 8px 0 24px; padding: 20px 24px;">
+<p style="color: #047857; font-size: 13px; font-weight: 800; letter-spacing: 0.06em; margin: 0 0 12px;">CHECKLIST</p>
+<p style="color: #111827; font-size: 15px; line-height: 1.6; margin: 0 0 10px;"><span style="color: #10b981; font-weight: 800;">☐</span> 고객 원문을 읽고 감정 강도(1~5)와 진짜 요구를 1줄로 적었는가</p>
+<p style="color: #111827; font-size: 15px; line-height: 1.6; margin: 0 0 10px;"><span style="color: #10b981; font-weight: 800;">☐</span> 고객의 주장·내가 확인한 사실·확인 안 된 것을 3줄로 분리했는가</p>
+<p style="color: #111827; font-size: 15px; line-height: 1.6; margin: 0 0 10px;"><span style="color: #10b981; font-weight: 800;">☐</span> 첫 문장에 과하지 않은 공감 문구를 넣었는가</p>
+<p style="color: #111827; font-size: 15px; line-height: 1.6; margin: 0 0 10px;"><span style="color: #10b981; font-weight: 800;">☐</span> 거절할 때 이유와 기준을 먼저 설명하고 대안을 1개 이상 제시했는가</p>
+<p style="color: #111827; font-size: 15px; line-height: 1.6; margin: 0 0 10px;"><span style="color: #10b981; font-weight: 800;">☐</span> 금액·날짜·기한은 확인한 값만 넣고 빈칸은 [확인 후 기입]으로 남겼는가</p>
+<p style="color: #111827; font-size: 15px; line-height: 1.6; margin: 0 0 10px;"><span style="color: #10b981; font-weight: 800;">☐</span> 내 권한을 넘는 보상은 [담당자 확인 필요]로 표시했는가</p>
+<p style="color: #111827; font-size: 15px; line-height: 1.6; margin: 0 0 10px;"><span style="color: #10b981; font-weight: 800;">☐</span> 발송 후 상태를 ‘발송 완료’로 바꾸고 약속 기한을 캘린더에 등록했는가</p>
+<p style="color: #111827; font-size: 15px; line-height: 1.6; margin: 0 0 10px;"><span style="color: #10b981; font-weight: 800;">☐</span> 같은 유형이 2회 이상 반복되면 재발 방지 체크리스트 3항목을 만들었는가</p>
+</div>
+<p style="color: #334155; font-size: 17px; line-height: 1.8;"><strong>보안·법적 주의</strong>: 외부 AI에 입력하기 전에 고객 실명·연락처·카드번호·주민등록번호는 <strong>[고객명]·[연락처]·[카드 끝 4자리]</strong>처럼 마스킹하세요. 청약철회 기한, 환불 지연배상금 같은 기준은 전자상거래법과 소비자분쟁해결기준을 확인하고, AI 초안은 참고용으로만 쓴 뒤 책임 인정 문구·보상 금액은 대표가 최종 확인하고 발송합니다.</p>
+<h2>자주 묻는 질문 (FAQ)</h2>
+<h3>CS 답장을 AI로 쓰면 오히려 기계적으로 보이지 않나요?</h3>
+<p style="color: #334155; font-size: 17px; line-height: 1.8;">감정 파악·사실 분리·톤 설정을 먼저 거치면 오히려 더 사람답습니다. AI에게 “첫 문장 공감 → 확인한 사실 → 결정 → 대안 → 다음 단계” 순서만 지키게 하고, 금액·날짜·정책은 내가 확인한 값만 넣으세요.</p>
+<h3>환불 거절 같은 민감한 답장도 AI에게 맡겨도 되나요?</h3>
+<p style="color: #334155; font-size: 17px; line-height: 1.8;">초안까지는 맡겨도 됩니다. 다만 거절의 기준과 보상 범위는 내 정책 안에서만 쓰도록 프롬프트에 못 박고, 금액·책임 인정 문구는 반드시 사람이 마지막에 확인하세요.</p>
+<h3>고객 감정이 격해진 클레임은 어떻게 답장하나요?</h3>
+<p style="color: #334155; font-size: 17px; line-height: 1.8;">감정 강도 5(환불·소비자원·후기 언급)는 답장보다 먼저 사실 확인이 우선입니다. 프롬프트 ①로 고객 주장·확인한 사실·확인 안 된 것을 나누고, ②로 책임을 단정하지 않는 사과 중심 초안을 만든 뒤 담당자 확인을 거치세요.</p>
+<h3>FAQ와 매크로는 얼마나 자주 업데이트해야 하나요?</h3>
+<p style="color: #334155; font-size: 17px; line-height: 1.8;">주 1회, 최근 문의 10건을 프롬프트 ③에 넣어 반복 상위 3개만 FAQ·매크로에 추가하면 충분합니다. 3개월 넘은 FAQ는 ‘최종 검토일’을 기준으로 다시 확인하세요.</p>
+<p style="color: #334155; font-size: 17px; line-height: 1.8;">오늘 들어온 문의 한 건만 꺼내 프롬프트 ①~④를 차례로 돌려 보세요. 노션 ‘AI CS 응대·클레임·FAQ 매크로 보드’에 표 3개가 채워지면, 고객 문의·CS 답장은 3분 만에 끝납니다.</p>
+<div style="background: #ECFDF5; border-left: 5px solid #10B981; border-radius: 14px; border: 1px solid #A7F3D0; margin: 36px 0 8px; padding: 26px 24px;">
+<p style="color: #047857; font-size: 12px; font-weight: 700; letter-spacing: 1.5px; margin: 0 0 6px;">PROMPT PACK · $9</p>
+<p style="color: #111827; font-size: 19px; font-weight: 700; line-height: 1.45; margin: 0 0 8px;">AI 오토파일럿 · 노션 루틴 &amp; AI 업무 자동화 프롬프트 팩</p>
+<p style="color: #374151; font-size: 14px; line-height: 1.75; margin: 0 0 18px;">이 글의 프롬프트와 CS 응대·클레임 매크로 루틴을 PDF 15페이지 + 노션 템플릿으로 정리했습니다. 복제해서 오늘 CS 답장부터 바로 적용해 보세요.</p>
+<p style="margin: 0 0 12px; text-align: center;"><a href="https://solasfactory.gumroad.com/l/mrmxrw" rel="noopener" style="background: #10B981; border-radius: 9999px; color: white; display: inline-block; font-size: 15px; font-weight: 700; padding: 14px 26px; text-decoration: none;" target="_blank">프롬프트 팩 구매하기 · $9 →</a></p>
+<p style="color: #374151; font-size: 13px; line-height: 1.7; margin: 0; text-align: center;">노션 템플릿만 먼저 써보기 → <a href="https://sky-elm-fce.notion.site/AI-CS-FAQ-44257fa177b98106bdd5c521268578a4?source=copy_link" rel="noopener" style="color: #047857; font-weight: 700; text-decoration: underline;" target="_blank">AI CS 응대·클레임·FAQ 매크로 보드 템플릿 복제하기</a></p>
+</div>
+<p style="color: #64748B; font-size: 13px; line-height: 1.7; margin: 16px 0 0;">※ 이 글은 일반적인 고객 응대 참고용 정보이며, 각 사업자의 환불·보상 정책과 전자상거래법 등 관련 법령이 우선입니다. 금액·기한은 본인 정책에 맞게 조정하세요.</p>
