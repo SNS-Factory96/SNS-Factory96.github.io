@@ -1,0 +1,345 @@
+<div class="separator" style="clear: both; text-align: center;"><a href="https://sns-factory96.github.io/blogger-thumbs/20261226/onebite_1226_card.png" style="display: block; padding: 1em 0; text-align: center;"><img alt="2026 연말정산 의료비·교육비·기부금 세액공제 체크리스트 — 간소화에 안 뜨는 영수증 5가지" border="0" data-original-height="630" data-original-width="1200" src="https://sns-factory96.github.io/blogger-thumbs/20261226/onebite_1226_card.png" width="600"/></a></div>
+<p>2026년 12월 26일 토요일. 연말정산은 내년 1~2월에 하지만, <strong>2026년 귀속 공제는 12월 31일에 끝납니다</strong>. 의료비·교육비·기부금은 1월 1일부터 12월 31일까지 실제로 지출·지급한 금액으로 계산하기 때문에, 12월 31일에 승인된 결제까지가 올해 몫이고 1월 1일에 결제하면 내년(2027년 귀속)으로 넘어갑니다.</p>
+<p>올해는 바뀐 것도 있습니다. 2026년 귀속부터 ① <strong>9세 미만·초등 2학년 이하 자녀의 예능학원·체육시설 수강료</strong>가 교육비 세액공제 대상에 새로 들어왔고, ② <strong>대학생 등 자녀 교육비의 소득요건이 폐지</strong>됐으며, ③ <strong>고향사랑기부금 10만~20만 원 구간 공제율이 40%(지방세 포함 44%)</strong>로 올랐습니다. 의료비 공제율(15%·20%·30%)과 한도(일반 부양가족 700만 원)는 지난해와 같습니다.</p>
+<p>오늘은 국세청 연말정산 안내와 소득세법 제59조의4, 시행령 제118조의5·제118조의6, 조세특례제한법 제58조(2026년 12월 기준)를 대조해, 의료비·교육비·기부금 세액공제의 <strong>한도·공제율·문턱</strong>과 <strong>홈택스 연말정산 간소화에 안 뜨는 영수증 5가지</strong>, 12월 31일까지 챙겨야 할 체크리스트를 정리했습니다.</p>
+
+<h2>1. 한눈에 비교 — 의료비·교육비·기부금 세액공제 요건·한도·공제율</h2>
+<table style="border-collapse: collapse; width: 100%; margin: 12px 0 20px; font-size: 14px;">
+<thead>
+<tr style="background-color: #0e1c29; color: #f7de84;">
+<th style="border: 1px solid #c9a227; padding: 9px 7px; text-align: left;">구분</th>
+<th style="border: 1px solid #c9a227; padding: 9px 7px; text-align: left;">대상·항목</th>
+<th style="border: 1px solid #c9a227; padding: 9px 7px; text-align: left;">한도</th>
+<th style="border: 1px solid #c9a227; padding: 9px 7px; text-align: left;">공제율</th>
+<th style="border: 1px solid #c9a227; padding: 9px 7px; text-align: left;">핵심 조건</th>
+</tr>
+</thead>
+<tbody>
+<tr style="background-color: #fbf7ec;">
+<td style="border: 1px solid #ddd; padding: 8px 7px;"><strong>의료비</strong></td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">일반 부양가족</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">합산 연 <strong>700만 원</strong></td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">15%</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">총급여 3% 초과분</td>
+</tr>
+<tr>
+<td style="border: 1px solid #ddd; padding: 8px 7px;"><strong>의료비</strong></td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">본인·6세 이하·65세 이상·장애인·중증/희귀난치/결핵</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;"><strong>한도 없음</strong></td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">15%</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">총급여 3% 초과분</td>
+</tr>
+<tr style="background-color: #fbf7ec;">
+<td style="border: 1px solid #ddd; padding: 8px 7px;"><strong>의료비</strong></td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">미숙아·선천성이상아 / 난임시술비</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;"><strong>한도 없음</strong></td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;"><strong>20% / 30%</strong></td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">실손보험금 차감</td>
+</tr>
+<tr>
+<td style="border: 1px solid #ddd; padding: 8px 7px;"><strong>의료비</strong></td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">시력보정용 안경·콘택트렌즈</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">1명당 연 <strong>50만 원</strong></td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">15%</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">시력보정용만(선글라스 제외)</td>
+</tr>
+<tr style="background-color: #fbf7ec;">
+<td style="border: 1px solid #ddd; padding: 8px 7px;"><strong>의료비</strong></td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">보청기·장애인 보장구·처방 의료기기</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">한도 없음(가족은 700만 원 안)</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">15%</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">처방전·영수증</td>
+</tr>
+<tr>
+<td style="border: 1px solid #ddd; padding: 8px 7px;"><strong>의료비</strong></td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">산후조리원</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">출산 1회당 <strong>200만 원</strong></td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">15%</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">조리원 확인 영수증</td>
+</tr>
+<tr style="background-color: #fbf7ec;">
+<td style="border: 1px solid #ddd; padding: 8px 7px;"><strong>교육비</strong></td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">취학 전 아동·초·중·고등학생</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">1명당 연 <strong>300만 원</strong></td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">15%</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">문턱 없음</td>
+</tr>
+<tr>
+<td style="border: 1px solid #ddd; padding: 8px 7px;"><strong>교육비</strong></td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">대학생 (가족)</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">1명당 연 <strong>900만 원</strong></td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">15%</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">2026년부터 소득요건 폐지</td>
+</tr>
+<tr style="background-color: #fbf7ec;">
+<td style="border: 1px solid #ddd; padding: 8px 7px;"><strong>교육비</strong></td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">근로자 본인·장애인 특수교육비</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;"><strong>한도 없음</strong></td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">15%</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">본인 학자금대출 상환액 포함</td>
+</tr>
+<tr>
+<td style="border: 1px solid #ddd; padding: 8px 7px;"><strong>기부금</strong></td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">특례·일반기부금(종교단체 포함)</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">소득금액 30%(종교 10%+α)</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;"><strong>15%</strong> (1천만 원 초과 30%)</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">10년 이월 가능</td>
+</tr>
+<tr style="background-color: #fbf7ec;">
+<td style="border: 1px solid #ddd; padding: 8px 7px;"><strong>기부금</strong></td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">고향사랑기부금</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">연 2,000만 원</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">10만↓ 전액·10~20만 <strong>40%</strong>·초과 15%</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">본인 명의만·이월 불가</td>
+</tr>
+</tbody>
+</table>
+<p><em>출처: 국세청 연말정산 안내, 소득세법 제59조의4, 같은 법 시행령 제118조의5·제118조의6, 조세특례제한법 제58조(2026-12-26 확인). 아래 금액은 모두 2026년 귀속(2027년 1~2월 연말정산) 기준입니다.</em></p>
+
+<h2>2. 의료비 세액공제 — 총급여 3% 문턱, 700만 원 한도, 15%</h2>
+<h3>① 계산은 세 단계 — 실손 차감 → 3% 문턱 → 공제율</h3>
+<ol>
+<li>2026년에 낸 의료비에서 <strong>실손보험금</strong>과 국민건강보험공단 <strong>본인부담상한제 사후환급금</strong>을 뺍니다.</li>
+<li>남은 금액에서 <strong>총급여의 3%</strong>를 뺍니다(문턱).</li>
+<li>남은 금액에 공제율(일반 15%, 미숙아·선천성이상아 20%, 난임시술비 30%)을 곱하고, 일반 부양가족 몫에는 연 700만 원 한도를 적용합니다.</li>
+</ol>
+<p>예를 들어 총급여 5,000만 원(문턱 150만 원) 직장인이 병원비 500만 원을 내고 실손보험금 100만 원을 받았다면, <strong>(500만 − 100만 − 150만) × 15% = 37만 5,000원</strong>이 세액공제됩니다. 여기에 지방소득세 10%가 함께 줄어 실제 절감액은 약 41만 원 안팎이 됩니다. 다만 특별세액공제 합계가 표준세액공제 13만 원을 넘어야 하므로, 의료비 공제만 있다면 그 차액만큼만 이득입니다.</p>
+<h3>② 3% 문턱은 '일반 부양가족 의료비'부터 차감 — 공제율 높은 난임비를 아낀다</h3>
+<p>문턱은 한 번에 빼지 않습니다. 소득세법 제59조의4 제2항이 정한 순서는 <strong>① 일반 부양가족 의료비(700만 원 한도) → ② 본인·6세 이하·65세 이상·장애인·중증질환자 → ③ 미숙아·선천성이상아 → ④ 난임시술비</strong>입니다. 공제율이 낮은 일반 의료비에서 문턱을 먼저 채우기 때문에, 공제율 30%인 난임시술비는 문턱을 덜 깎이고 그대로 공제받기 유리합니다.</p>
+<ul>
+<li><strong>700만 원 한도</strong>는 사람마다가 아니라 <strong>일반 부양가족 의료비를 모두 합친 금액에 한 번</strong> 적용하고, 3% 문턱을 뺀 뒤에 적용합니다.</li>
+<li><strong>6세 이하</strong>는 2026년 1월 1일 기준(2019년 1월 2일 이후 출생), <strong>65세 이상</strong>은 2026년 12월 31일 기준(1961년 12월 31일 이전 출생)입니다.</li>
+<li>한도가 없어도 <strong>3% 문턱은 그대로 적용</strong>됩니다. 6세 이하 자녀 병원비 100만 원만 있고 총급여 4,000만 원(문턱 120만 원)이면 공제액은 0원입니다.</li>
+</ul>
+<h3>③ 한도 없는 의료비와 항목별 한도 — 안경 50만 원·산후조리원 200만 원</h3>
+<ul>
+<li><strong>한도 없음</strong>: 본인, 6세 이하, 65세 이상, 장애인, 중증·희귀난치성질환자·결핵환자(건강보험 산정특례 등록자).</li>
+<li><strong>안경·콘택트렌즈</strong>: 시력보정용만 기본공제대상자 <strong>1명당 연 50만 원</strong>까지(같은 사람의 안경+콘택트렌즈 합산). 선글라스·미용 렌즈는 제외입니다.</li>
+<li><strong>보청기·장애인 보장구·의사 처방 의료기기</strong>: 구입·임차비도 의료비에 들어갑니다(보청기·의료기기는 개별 한도 없음, 가족 몫은 일반 의료비 700만 원 한도 안).</li>
+<li><strong>산후조리원</strong>: 출산 1회당 200만 원까지.</li>
+<li><strong>빠지는 것</strong>: 실손보험금, 본인부담상한제 사후환급금, 외국 소재 의료기관 비용, 간병인 비용, 미용·성형수술비, 건강증진용 의약품(보약·비타민 등).</li>
+</ul>
+
+<div style="background: #fbf7ec; border-left: 4px solid #c9a227; border-radius: 8px; color: #0e1c29; margin: 28px 0; padding: 18px 20px;">
+<p style="font-size: 13px; font-weight: bold; letter-spacing: 1px; margin: 0 0 6px; color: #8a6d1f;">NEXT STEP · $9</p>
+<p style="font-size: 18px; font-weight: bold; margin: 0 0 6px;">환급액·고정비·절세 항목을 한 화면에서 관리하고 싶다면</p>
+<p style="margin: 0 0 12px;">월급·고정비·부수입·연말정산 환급 예상액을 매달 기록하는 노션 템플릿입니다. 오늘 확인한 공제 한도와 준비할 영수증을 그대로 옮겨 적을 수 있습니다.</p>
+<p style="margin: 0;"><a href="https://solasfactory.gumroad.com/l/notion-money-tracker" style="background: #0e1c29; border-radius: 8px; color: #f7de84; display: inline-block; font-weight: bold; padding: 10px 20px; text-decoration: none;">올인원 머니 트래커 보기 · $9 →</a></p>
+</div>
+
+<h2>3. 간소화에 안 뜨는 영수증 5가지 — 국세청 △ 표시 항목</h2>
+<p>연말정산 간소화 서비스는 병원·학교·카드사처럼 <strong>국세청에 자료를 낼 의무가 있는 기관</strong>이 제출한 자료만 모아 보여 줍니다(소득세법 시행령 제216조의3). 안경원·교복 판매점·학원처럼 제출 의무가 없는 곳은 자료에 <strong>△(조회되지 않을 수 있음)</strong>로 표시돼, 화면만 보고 넘기면 한 해 수십만 원을 그냥 버리게 됩니다. 공제가 안 되는 게 아니라 <strong>직접 영수증을 챙겨 내면 되는것</strong>입니다.</p>
+<table style="border-collapse: collapse; width: 100%; margin: 12px 0 20px; font-size: 14px;">
+<thead>
+<tr style="background-color: #0e1c29; color: #f7de84;">
+<th style="border: 1px solid #c9a227; padding: 9px 7px; text-align: left;">#</th>
+<th style="border: 1px solid #c9a227; padding: 9px 7px; text-align: left;">항목</th>
+<th style="border: 1px solid #c9a227; padding: 9px 7px; text-align: left;">공제</th>
+<th style="border: 1px solid #c9a227; padding: 9px 7px; text-align: left;">한도</th>
+<th style="border: 1px solid #c9a227; padding: 9px 7px; text-align: left;">직접 챙기는 법</th>
+</tr>
+</thead>
+<tbody>
+<tr style="background-color: #fbf7ec;">
+<td style="border: 1px solid #ddd; padding: 8px 7px;"><strong>1</strong></td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;"><strong>시력보정용 안경·콘택트렌즈</strong></td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">의료비</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">1명당 연 50만 원</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">홈택스 <strong>'안경구매정보'</strong>에서 시력보정용만 골라 등록(카드 결제분만 뜸). 없으면 안경사가 <strong>사용자 성명·시력교정용</strong>을 확인한 영수증</td>
+</tr>
+<tr>
+<td style="border: 1px solid #ddd; padding: 8px 7px;"><strong>2</strong></td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;"><strong>보청기·처방 의료기기</strong></td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">의료비</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">보청기 한도 없음·의료기기는 처방</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">보청기는 <strong>사용자 이름을 판매자가 확인한 영수증</strong> / 의료기기는 <strong>의사·치과의사·한의사 처방전 + 의료기기명이 적힌 영수증</strong></td>
+</tr>
+<tr style="background-color: #fbf7ec;">
+<td style="border: 1px solid #ddd; padding: 8px 7px;"><strong>3</strong></td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;"><strong>중·고등학생 교복·체육복</strong></td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">교육비</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">1명당 연 50만 원</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">홈택스 <strong>'교복구매정보'</strong>에서 학생 이름 매칭. 없으면 구입처 <strong>교육비납입증명서</strong>, 학교 공동구매는 학교 행정실에 요청</td>
+</tr>
+<tr>
+<td style="border: 1px solid #ddd; padding: 8px 7px;"><strong>4</strong></td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;"><strong>취학 전 아동·초등 저학년 학원·체육시설</strong></td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">교육비</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">초중고 300만 원 한도 안</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">학원·체육시설 <strong>교육비납입증명서</strong>. 월 단위·주 1회 이상 과정만, 2026년 신설인 9세 미만·초2 이하 예능/체육 학원만(국·영·수 일반 학원 제외)</td>
+</tr>
+<tr style="background-color: #fbf7ec;">
+<td style="border: 1px solid #ddd; padding: 8px 7px;"><strong>5</strong></td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;"><strong>종교단체·종이 기부금영수증</strong></td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">기부금</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">종류별 한도</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">전자기부금영수증·고향사랑기부금은 ○ 자동. 그 밖의 단체·종교단체는 <strong>기부금영수증 발급 → 기부금명세서와 함께 제출</strong></td>
+</tr>
+</tbody>
+</table>
+<p><em>간소화 표시는 국세청 2026년 1월 14일 간소화 개통 보도자료(총 45종)와 2026년 기준 연말정산 신고안내를 바탕으로 했습니다. 2026년 귀속 간소화 서비스는 2027년 1월 개통 예정이며, 전년도 일정은 1월 15일 개통 · 1월 20일 최종 확정자료 제공이었습니다.</em></p>
+<h3>표에 아예 없는 것 — 국외 교육비</h3>
+<p>외국의 유치원·초중고·대학에 낸 교육비는 국내 교육비와 <strong>같은 한도(300만·900만 원)</strong>로 공제되지만 간소화 목록에 줄 자체가 없습니다. 학교의 <strong>재학증명서·교육비 납입 증명서</strong>를 직접 받아야 하고, 국내에서 일하는 부모가 취학 전·초·중학생 자녀를 보냈다면 자비유학 자격이나 1년 이상 동거 등 <strong>유학자격 입증 서류</strong>도 함께 준비해야 합니다.</p>
+<h3>함께 챙길 것 — 난임시술비·미숙아 의료비는 섞여서 나온다</h3>
+<p>난임시술비(공제율 30%)와 미숙아·선천성이상아 의료비(20%)는 간소화에 <strong>일반 의료비와 구분 없이</strong> 합쳐서 나옵니다. 병원에서 <strong>진단서 또는 증명서</strong>(난임은 진료비·약제비 납입확인서)를 받아야 높은 공제율을 적용받을 수 있습니다. 산후조리원 비용도 빠졌다면 조리원이 산모 이름을 확인한 영수증으로 출산 1회당 200만 원까지 넣습니다.</p>
+
+<h2>4. 교육비 세액공제 — 2026년 귀속에 달라진 두 가지</h2>
+<h3>① 한도와 공제율 — 15%, 취학 전·초중고 300만 원, 대학생 900만 원</h3>
+<table style="border-collapse: collapse; width: 100%; margin: 12px 0 20px; font-size: 15px;">
+<thead>
+<tr style="background-color: #0e1c29; color: #f7de84;">
+<th style="border: 1px solid #c9a227; padding: 9px 7px; text-align: left;">대상</th>
+<th style="border: 1px solid #c9a227; padding: 9px 7px; text-align: left;">1명당 연 한도</th>
+<th style="border: 1px solid #c9a227; padding: 9px 7px; text-align: left;">최대 공제(15%)</th>
+<th style="border: 1px solid #c9a227; padding: 9px 7px; text-align: left;">대상 항목</th>
+</tr>
+</thead>
+<tbody>
+<tr style="background-color: #fbf7ec;">
+<td style="border: 1px solid #ddd; padding: 8px 7px;"><strong>취학 전 아동·초·중·고</strong></td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;"><strong>300만 원</strong></td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">45만 원</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">수업료·입학금·급식비·교과서·방과후·교복(50만)·체험학습(30만)·예체능 학원</td>
+</tr>
+<tr>
+<td style="border: 1px solid #ddd; padding: 8px 7px;"><strong>대학생</strong></td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;"><strong>900만 원</strong></td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">135만 원</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">등록금 (사이버대·학점은행 포함, 가족 대학원은 제외)</td>
+</tr>
+<tr style="background-color: #fbf7ec;">
+<td style="border: 1px solid #ddd; padding: 8px 7px;"><strong>근로자 본인</strong></td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;"><strong>한도 없음</strong></td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">—</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">대학·대학원·직업훈련·학자금대출 원리금 상환액</td>
+</tr>
+<tr>
+<td style="border: 1px solid #ddd; padding: 8px 7px;"><strong>장애인 특수교육비</strong></td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;"><strong>한도 없음</strong></td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">—</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">직계존속 포함, 소득·나이 제한 없음</td>
+</tr>
+</tbody>
+</table>
+<p>교육비에는 의료비처럼 <strong>총급여 3% 문턱이 없습니다</strong>. 첫 1원부터 15%가 붙고, 한도는 자녀 한 사람마다 따로 적용됩니다.</p>
+<h3>② 2026년 1월 1일 이후 지출분부터 — 소득요건 폐지, 저학년 예체능 학원비 신설</h3>
+<ul>
+<li><strong>대학생 자녀 소득요건 폐지</strong>: 자녀가 아르바이트 등으로 연간 소득금액 100만 원(근로소득만 있으면 총급여 500만 원)을 넘어 기본공제를 못 받아도, 부모가 낸 등록금은 <strong>1명당 900만 원 한도·15%</strong>로 교육비 세액공제를 받을 수 있습니다.</li>
+<li><strong>초등 저학년 예능·체육 학원비</strong>: 2026년 12월 31일 현재 <strong>9세 미만 또는 초등 2학년 이하</strong> 자녀가 다니는 예능학원(음악·미술·무용)·체육시설(태권도·수영 등) 수강료가 300만 원 한도 안에서 15% 공제됩니다. <strong>월 단위·주 1회 이상</strong> 과정만 해당하고, 국어·영어·수학 같은 일반 교과 학원은 제외입니다.</li>
+</ul>
+<h3>③ 항목별 한도 — 교복 50만 원, 현장체험학습비 30만 원</h3>
+<ul>
+<li><strong>교복·체육복 구입비</strong>: 중·고등학생만 1명당 연 <strong>50만 원</strong>(동복·하복·체육복 포함). 초등학생 교복, 유치원 원복은 대상이 아닙니다.</li>
+<li><strong>현장체험학습비</strong>: 초·중·고 1명당 연 <strong>30만 원</strong>. 학교 교육과정으로 실시하는 수학여행·수련활동만 해당하고, 학원 캠프·사설 프로그램은 빠집니다.</li>
+<li>이 한도들은 300만 원과 <strong>별도로 더 얹어 주는 금액이 아닙니다</strong>. 항목별로 먼저 자른 뒤, 합계를 다시 자녀당 300만 원 한도 안에서 계산합니다.</li>
+</ul>
+<h3>④ 가족 교육비 대상 범위 — 부모님 일반 교육비는 불가</h3>
+<p>교육비 공제 대상은 배우자·직계비속·형제자매·입양자·위탁아동입니다. 부모님(직계존속)의 일반 교육비는 공제되지 않고 <strong>장애인 특수교육비만</strong> 예외입니다. 가족의 대학원 등록금은 제외되며, <strong>본인</strong>의 대학원·직업훈련은 한도 없이 공제됩니다.</p>
+
+<h2>5. 기부금 세액공제 — 15%/30%와 고향사랑 44% 구간</h2>
+<h3>① 특례·일반기부금 — 1,000만 원까지 15%, 초과분 30%</h3>
+<p>국가·지자체·사회복지 모금단체·학교·의료법인·종교단체 등에 낸 특례·일반기부금은 <strong>합계 1,000만 원까지 15%, 넘는 부분은 30%</strong>를 세액에서 뺍니다. 1,200만 원을 냈다면 1,000만 원 × 15%(150만 원) + 200만 원 × 30%(60만 원) = <strong>210만 원</strong>입니다(한도·산출세액 안에서).</p>
+<ul>
+<li><strong>한도</strong>: 종교단체 기부금이 없으면 <strong>소득금액의 30%</strong>. 종교단체 기부금이 있으면 <strong>소득금액의 10% + (소득금액의 20%와 종교단체 외 기부금 중 적은 금액)</strong>입니다. 여기서 소득금액은 총급여가 아니라 <strong>총급여에서 근로소득공제를 뺀 근로소득금액</strong>입니다.</li>
+<li><strong>예시</strong>: 총급여 5,000만 원이면 근로소득금액 3,775만 원 → 일반기부금 한도 <strong>1,132만 5,000원</strong>. 교회에만 냈다면 한도는 10%인 <strong>377만 5,000원</strong>입니다.</li>
+<li><strong>10년 이월</strong>: 한도를 넘거나 산출세액보다 많아 못 받은 특례·일반기부금은 다음 해부터 10년간 이월해 공제합니다(정치자금·고향사랑·우리사주조합 기부금은 이월 불가).</li>
+<li><strong>가족 기부금 합산</strong>: 배우자·직계존비속·형제자매가 낸 특례·일반기부금도 그 사람이 기본공제대상자이면 합산할 수 있습니다.</li>
+<li><strong>12월 31일 마감</strong>: 과세기간은 1월 1일~12월 31일입니다. 12월 31일에 실제 지급(이체·승인)돼야 2026년 귀속이고, 1월 1일 이체분은 2027년 귀속이 됩니다. 입금·승인 마감을 고려해 29~30일에는 끝내는 것이 안전합니다.</li>
+</ul>
+<h3>② 고향사랑기부금 — 2026년 10만~20만 원 구간 40% 신설</h3>
+<table style="border-collapse: collapse; width: 100%; margin: 12px 0 20px; font-size: 15px;">
+<thead>
+<tr style="background-color: #0e1c29; color: #f7de84;">
+<th style="border: 1px solid #c9a227; padding: 9px 7px; text-align: left;">기부 구간</th>
+<th style="border: 1px solid #c9a227; padding: 9px 7px; text-align: left;">세액공제율(국세)</th>
+<th style="border: 1px solid #c9a227; padding: 9px 7px; text-align: left;">지방소득세 포함</th>
+<th style="border: 1px solid #c9a227; padding: 9px 7px; text-align: left;">비고</th>
+</tr>
+</thead>
+<tbody>
+<tr style="background-color: #fbf7ec;">
+<td style="border: 1px solid #ddd; padding: 8px 7px;"><strong>10만 원 이하</strong></td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">100/110 (전액)</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">100%</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">좌동</td>
+</tr>
+<tr>
+<td style="border: 1px solid #ddd; padding: 8px 7px;"><strong>10만 초과~20만 원 이하</strong></td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;"><strong>40%</strong> (종전 15%)</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;"><strong>44%</strong></td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">2026.1.1. 이후 기부분 신설</td>
+</tr>
+<tr style="background-color: #fbf7ec;">
+<td style="border: 1px solid #ddd; padding: 8px 7px;"><strong>20만 초과~2,000만 원 이하</strong></td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">15%</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">16.5%</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">특별재난지역 30%</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>20만 원을 기부하면</strong>: 세액공제 14만 4,000원(지방세 포함) + 답례품 6만 원(기부액의 30%) = <strong>20만 4,000원</strong> 혜택입니다.</li>
+<li><strong>맞벌이는 각자 10만 원씩</strong>: 한 사람이 20만 원을 내면 14만 4,000원 + 답례품 6만 원이지만, 부부가 각자 10만 원씩 내면 세액공제 20만 원 + 답례품 6만 원으로 <strong>26만 원</strong>을 챙깁니다.</li>
+<li>연 <strong>2,000만 원</strong>까지 기부할 수 있고, 다른 기부금과 달리 <strong>이월공제가 되지 않습니다</strong>. 근로자 <strong>본인 명의</strong> 기부만 공제되며 12월 31일까지 기부해야 2026년 귀속입니다.</li>
+</ul>
+<h3>③ 종교단체 기부금 — 소득금액 10% 한도, 10년 이월</h3>
+<p>교회·성당·사찰 등 <strong>국세청에 등록된 종교단체</strong>에 낸 기부금은 일반기부금에 들어가지만 한도가 소득금액의 10%로 낮습니다. 등록되지 않은 단체·개인에게 보낸 돈은 영수증이 있어도 공제 대상이 아닐 수 있으니, 홈택스의 <strong>기부금대상민간단체 조회</strong>에서 이름을 먼저 확인하세요. 종단 소속이면 기부금영수증과 함께 <strong>소속증명서</strong>가 필요하고, 한도를 넘은 금액은 10년간 이월됩니다.</p>
+
+<h2>6. 맞벌이·부양가족 몰아주기 실전 팁 &amp; 12월 31일까지 체크리스트</h2>
+<h3>① 맞벌이 부부 — 의료비는 총급여 낮은 쪽에 몰아주기</h3>
+<ul>
+<li><strong>3% 문턱은 사람마다 따로</strong>입니다. 의료비는 총급여가 낮은 쪽이 유리합니다. 총급여 7,000만 원(문턱 210만 원)과 4,000만 원(문턱 120만 원) 부부라면 같은 의료비라도 <strong>90만 원을 더 넘겨</strong> 15%로 <strong>13만 5,000원</strong>을 더 돌려받습니다.</li>
+<li><strong>부모님 의료비·기부금은 부모님을 기본공제 받는 한 사람만</strong> 공제받습니다. 형제자매가 병원비를 나눠 냈어도 공제는 한 명뿐입니다.</li>
+<li><strong>의료비 대상은 나이·소득 제한이 없습니다</strong>(부모님·자녀 모두 가능). 다만 기본공제대상자여야 하므로, 맞벌이라면 자녀·부모님을 어느 쪽 기본공제로 올릴지 먼저 정하세요.</li>
+<li><strong>교육비는 자녀 1명당 300만·900만 원</strong>이 따로 적용됩니다. 자녀가 소득이 있어 기본공제가 안 돼도 2026년 지급분부터는 부모가 교육비 세액공제를 받을 수 있습니다.</li>
+<li><strong>고향사랑기부금은 각자 10만 원씩</strong> — 부부 합산 20만 원에 44% 구간을 두 번 쓰는 것이 가장 큰 절세입니다.</li>
+</ul>
+<h3>② 12월 31일까지 이 순서대로 — 남은 한도 채우기</h3>
+<ol>
+<li><strong>병원비·약국비</strong>: 총급여 3% 문턱을 넘겼는지 확인하고, 계획된 진료·검진·치과 치료는 12월 31일 전에 결제(승인)합니다.</li>
+<li><strong>안경·콘택트렌즈</strong>: 한 사람 연 50만 원 한도 — 연말에 안경을 맞추면 문자·영수증을 받아 두고, 안경사 확인(사용자 성명·시력교정용)을 요청하세요.</li>
+<li><strong>교육비</strong>: 취학 전·저학년 학원비, 교복·체육복, 현장체험학습비를 12월 31일까지 납부하고 <strong>교육비납입증명서</strong>를 요청합니다. 초등 1·2학년 예체능 학원비는 올해가 첫 공제 해입니다.</li>
+<li><strong>기부금</strong>: 12월 31일 안에 입금·승인을 끝내고 <strong>기부금영수증</strong>을 받습니다. 고향사랑기부금 20만 원(44%) 또는 맞벌이 각 10만 원을 검토하세요.</li>
+<li><strong>실손보험금·본인부담상한제 환급금</strong>을 의료비에서 빠짐없이 차감합니다. 과다공제는 나중에 추징당할 수 있습니다.</li>
+<li><strong>간소화 서비스</strong>는 2027년 1월 개통 예정입니다. 의료비가 빠져 있으면 <strong>'조회되지 않는 의료비 신고센터'</strong>(전년도 기준 1월 15~17일 운영)를 이용하거나 병원에서 진료비 납입확인서를 받으세요.</li>
+</ol>
+<p><strong>연말 결제 주의</strong>: 12월 31일 카드 승인분이 2026년 귀속입니다. 같은 날 결제해도 1월에 취소·환불되면 공제 대상에서 빠지고, 1월 1일 이후 결제는 아무리 연말 분위기가 남아 있어도 <strong>2027년 귀속</strong>으로 넘어갑니다.</p>
+
+<h2>오늘의 한입 체크</h2>
+<div style="background: rgb(14, 28, 41); border-radius: 12px; border: 1px solid rgb(201, 162, 39); color: white; margin: 16px 0px 24px; padding: 20px 24px;">
+<p style="color: #f7de84; font-size: 13px; font-weight: bold; letter-spacing: 1px; margin: 0px 0px 10px;">TODAY’S CHECKLIST</p>
+<ul style="line-height: 1.9; margin: 0px; padding-left: 20px;">
+<li>☐ 총급여 3% 문턱 넘었는지 확인 — 넘긴 부분의 15%, 일반 부양가족은 연 700만 원 한도</li>
+<li>☐ 12월 31일 전 <strong>안경·콘택트렌즈</strong> 50만 원 한도 + 안경사 확인 영수증</li>
+<li>☐ <strong>보청기·처방 의료기기</strong> 영수증·처방전 챙기기(간소화에 안 뜸)</li>
+<li>☐ <strong>교복·체육복 50만 원 · 현장체험학습비 30만 원</strong> 영수증·교육비납입증명서</li>
+<li>☐ <strong>취학 전·초2 이하 예체능 학원비</strong> 12월분 납부 + 교육비납입증명서 요청</li>
+<li>☐ <strong>종교단체·종이 기부금영수증</strong> 발급 요청, 고향사랑기부금 20만 원 44% 구간</li>
+<li>☐ 실손보험금·본인부담상한제 환급금 차감 확인</li>
+</ul>
+</div>
+
+<h2>자주 묻는 질문</h2>
+<h3>Q. 안경과 콘택트렌즈를 둘 다 샀는데 50만 원씩 따로 받나요?</h3>
+<p>아니요. <strong>기본공제대상자 1명당 연 50만 원</strong>이 안경·콘택트렌즈를 합친 한도입니다. 같은 사람이 안경 40만 원, 콘택트렌즈 25만 원을 썼다면 합계 65만 원 중 50만 원만 의료비에 들어갑니다. 선글라스·미용 렌즈는 공제 대상이 아닙니다.</p>
+<h3>Q. 맞벌이 부부가 부모님 병원비를 함께 냈는데 둘 다 공제받을 수 있나요?</h3>
+<p>아니요. 부모님을 <strong>기본공제로 모시는 한 사람</strong>만 부모님 의료비·기부금을 공제받을 수 있습니다. 나눠 낸 금액을 합쳐 그 한 사람의 의료비에 넣을 수는 있지만, 두 사람이 각각 공제하면 <strong>과다공제</strong>입니다.</p>
+<h3>Q. 대학생 자녀가 아르바이트로 500만 원 넘게 벌었는데 등록금 공제가 되나요?</h3>
+<p>됩니다. 2026년 1월 1일 이후 지출분부터 교육비 세액공제의 직계비속 <strong>소득요건이 폐지</strong>됐습니다. 자녀가 기본공제 대상에서 빠져도 부모가 낸 등록금은 <strong>1명당 900만 원 한도·15%</strong>(최대 135만 원)로 공제받을 수 있습니다.</p>
+<h3>Q. 병원비가 총급여 3% 미만이면 아무것도 못 받나요?</h3>
+<p>의료비 세액공제는 그렇습니다. 다만 <strong>안경·콘택트렌즈, 보청기, 산후조리원 비용도 의료비 총액에 합산</strong>한 뒤 3% 문턱을 계산하므로, 안경값을 더하면 문턱을 넘길 수도 있습니다. 총급여 4,000만 원(문턱 120만 원) 직장인이 병원비 100만 원과 안경 50만 원을 썼다면 150만 원 − 120만 원 = 30만 원의 15%인 <strong>4만 5,000원</strong>이 공제됩니다.</p>
+<h3>Q. 고향사랑기부금 20만 원과 맞벌이 각자 10만 원, 어느 쪽이 유리한가요?</h3>
+<p>맞벌이라면 <strong>각자 10만 원씩</strong>이 유리합니다. 한 사람이 20만 원을 내면 세액공제 14만 4,000원 + 답례품 6만 원이지만, 각자 10만 원씩 내면 10만 원 이하 구간이 두 번 적용돼 세액공제 20만 원(지방세 포함) + 답례품 6만 원으로 <strong>26만 원</strong>을 챙깁니다.</p>
+<h3>Q. 12월 31일에 카드로 냈는데 1월에 취소하면 어떻게 되나요?</h3>
+<p>2026년 귀속에서 빠집니다. 공제는 실제로 부담한 금액 기준이라 <strong>취소·환불금은 차감</strong>해야 합니다. 12월 말에는 결제 취소 일정을 확인하고, 가능하면 29~30일에 지출을 마무리하는 것이 안전합니다.</p>
+<p>오늘 10분만 써서 <strong>총급여 3% 문턱·안경 50만·교복 50만·학원비·기부금 20만</strong> 다섯 가지만 확인하세요. 12월 31일이 지나면 2026년 귀속 한도는 되돌릴 수 없습니다.</p>
+
+<div style="background: rgb(247, 222, 132); border-radius: 12px; color: #0e1c29; margin: 28px 0px; padding: 24px; text-align: center;">
+<p style="font-size: 13px; font-weight: bold; letter-spacing: 1px; margin: 0px 0px 6px;">WORK SHEET · $7</p>
+<p style="font-size: 20px; font-weight: bold; margin: 0px 0px 10px;">한입 머니 체크리스트 — 직장인 고정비·절세·연말정산 점검표</p>
+<p style="margin: 0px 0px 16px;">위 체크리스트를 표로 정리한 12페이지 워크시트입니다. 12월 31일까지 챙길 영수증과 공제 한도를 적어 두고 매달 고정비·절세 항목을 점검해 보세요.</p>
+<p style="margin: 0px;"><a href="https://solasfactory.gumroad.com/l/exdcfg" style="background: rgb(14, 28, 41); border-radius: 8px; color: #f7de84; display: inline-block; font-weight: bold; padding: 12px 22px; text-decoration: none;">한입 머니 체크리스트 받기 · $7 →</a></p>
+</div>
+<p style="text-align: center; margin: 0 0 18px;"><a href="https://solasfactory.gumroad.com/l/notion-money-tracker" style="color: #8a6d1f; font-weight: bold;">＋ 환급액·고정비·부수입을 한 화면에, 노션 머니 트래커 · $9 →</a></p>
+<p><em>이 글은 일반적인 정보 정리이며, 2026년 12월 26일 기준 국세청 안내와 소득세법·조세특례제한법 조문으로 확인한 내용입니다. 공제 한도·요건은 개인의 소득·가족 구성·지출 시점에 따라 달라지므로, 실제 연말정산 전에는 국세청 홈택스의 연말정산 간소화 자료와 회사 안내를 기준으로 최종 확인하시길 권장합니다. 2026년 12월 2일 국회를 통과한 세법 개정은 2027년 1월 1일 이후 지급분부터 적용되어 2026년 귀속에는 적용되지 않습니다.</em></p>
+<p>© 2026 한입 브리핑</p>
