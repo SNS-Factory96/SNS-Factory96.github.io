@@ -374,7 +374,8 @@ section { min-width: 0; }
 .as-cell .cell-v { display: flex; align-items: center; gap: 5px; line-height: 1.25; }
 .as-cell.review { background: var(--amber-soft); }
 .as-cell.review.warn { background: var(--rose-soft); }
-.as-cell.review .pill { padding: 2px 8px; font-size: 12px; }
+.as-cell.review .pill { padding: 2px 8px; font-size: 12px; white-space: normal; }
+.as-cell .cell-v { flex-wrap: wrap; }
 @media (min-width: 820px) {
   .as-table { gap: 0; }
   .as-head, .as-row { display: grid; grid-template-columns: minmax(0, 1.7fr) repeat(4, minmax(0, 1fr)); align-items: center; gap: 10px; }
