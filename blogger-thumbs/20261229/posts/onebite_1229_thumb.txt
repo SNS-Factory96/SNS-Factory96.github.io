@@ -1,0 +1,342 @@
+<div class="separator" style="clear: both; text-align: center;"><a href="https://sns-factory96.github.io/blogger-thumbs/20261229/onebite_1229_thumb.png" style="display: block; padding: 1em 0; text-align: center;"><img alt="2027 최저임금 10,700원 — 알바 주휴수당·수습 감액·연장수당 월급 계산 체크리스트" border="0" data-original-height="630" data-original-width="1200" src="https://sns-factory96.github.io/blogger-thumbs/20261229/onebite_1229_thumb.png" width="600"/></a></div>
+<p>2026년 12월 29일 화요일. <strong>2027년 1월 1일부터 최저임금이 시간급 10,700원</strong>으로 오릅니다. 지난해 10,320원에서 <strong>380원(3.7%)</strong> 오른 금액으로, 주 40시간(월 209시간) 기준 <strong>월 환산액은 2,236,300원</strong>입니다. 최저임금은 사업의 종류별 구분 없이 <strong>모든 사업장에 똑같이</strong> 적용되고, 직원이 한 명인 가게도 예외가 아닙니다.</p>
+<p>문제는 “시급 10,700원 지키면 끝”이 아니라는 점입니다. 알바 공고에 “<strong>주휴수당 포함 시급 12,000원</strong>”이라고 적혀 있다면 실제 환산 시급은 10,000원이라 2027년 기준으로는 <strong>최저임금 미달</strong>입니다. 여기에 <strong>주휴수당·수습 감액 9,630원·연장·야간 가산수당</strong>까지 얽히면 내 월급이 맞게 계산됐는지 확인하기가 어렵습니다.</p>
+<p>오늘은 <strong>고용노동부 고시 제2026-60호(2026.8.5.)</strong>와 최저임금법·근로기준법 조문(제5조·제6조·제10조, 근로기준법 제18조 제3항·제55조, 같은 법 시행령 제30조·별표 1·별표 2)을 대조해, 2027년 최저임금의 <strong>주휴수당 계산표·수습 감액·가산수당·월급 점검법</strong>을 표와 체크리스트로 정리했습니다.</p>
+
+<h2>1. 한눈에 비교 — 2026년 vs 2027년 최저임금</h2>
+<p>2027년 적용 최저임금은 2026년 8월 5일 고시됐고, 적용 기간은 <strong>2027년 1월 1일 ~ 2027년 12월 31일</strong>입니다. 사업의 종류별 구분 없이 전 사업장에 동일하게 적용되며, 도급제 근로자에게 별도로 적용하지 않습니다.</p>
+<table style="border-collapse: collapse; width: 100%; margin: 12px 0 20px; font-size: 14px;">
+<thead>
+<tr style="background-color: #0e1c29; color: #f7de84;">
+<th style="border: 1px solid #c9a227; padding: 9px 7px; text-align: left;">구분</th>
+<th style="border: 1px solid #c9a227; padding: 9px 7px; text-align: left;">2026년</th>
+<th style="border: 1px solid #c9a227; padding: 9px 7px; text-align: left;">2027년</th>
+<th style="border: 1px solid #c9a227; padding: 9px 7px; text-align: left;">차이</th>
+</tr>
+</thead>
+<tbody>
+<tr style="background-color: #fbf7ec;">
+<td style="border: 1px solid #ddd; padding: 8px 7px;"><strong>시간급</strong></td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">10,320원</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;"><strong>10,700원</strong></td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">+380원 (3.7%)</td>
+</tr>
+<tr>
+<td style="border: 1px solid #ddd; padding: 8px 7px;"><strong>일급(1일 8시간)</strong></td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">82,560원</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;"><strong>85,600원</strong></td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">+3,040원</td>
+</tr>
+<tr style="background-color: #fbf7ec;">
+<td style="border: 1px solid #ddd; padding: 8px 7px;"><strong>월 환산액(209시간)</strong></td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">2,156,880원</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;"><strong>2,236,300원</strong></td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">+79,420원</td>
+</tr>
+<tr>
+<td style="border: 1px solid #ddd; padding: 8px 7px;"><strong>주휴수당 포함 시간급</strong></td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">12,384원</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;"><strong>12,840원</strong></td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">+456원</td>
+</tr>
+<tr style="background-color: #fbf7ec;">
+<td style="border: 1px solid #ddd; padding: 8px 7px;"><strong>연간 환산(월×12)</strong></td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">25,882,560원</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;"><strong>26,835,600원</strong></td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">+953,040원</td>
+</tr>
+<tr>
+<td style="border: 1px solid #ddd; padding: 8px 7px;"><strong>수습 감액 시급(90%)</strong></td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">9,288원</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;"><strong>9,630원</strong></td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">+342원</td>
+</tr>
+</tbody>
+</table>
+<p>고용노동부는 2027년 최저임금 인상의 영향을 받는 근로자를 고용형태별 근로실태조사 기준 <strong>약 66만 명(영향률 3.8%)</strong>, 경제활동인구 부가조사 기준 <strong>약 297.8만 명(영향률 13.3%)</strong>으로 추정했습니다.</p>
+
+<h2>2. 월 2,236,300원은 어떻게 나오나 — 209시간 계산</h2>
+<h3>① 1주 48시간 × 4.345주 = 209시간</h3>
+<p>주 40시간 근무하면 주휴일 8시간에도 임금이 붙어 <strong>1주 유급시간은 48시간</strong>이 됩니다. 여기에 1년 평균 주 수(365 ÷ 7 ÷ 12 ≈ 4.345)를 곱하면 48 × 4.345 = <strong>208.56시간</strong>, 반올림해서 <strong>209시간</strong>입니다. 10,700원 × 209시간 = 2,236,300원. 이 금액에는 <strong>주휴수당 85,600원이 이미 들어 있습니다.</strong></p>
+<h3>② 일급·주급·월급은 시간급으로 환산해 비교합니다</h3>
+<table style="border-collapse: collapse; width: 100%; margin: 12px 0 20px; font-size: 14px;">
+<thead>
+<tr style="background-color: #0e1c29; color: #f7de84;">
+<th style="border: 1px solid #c9a227; padding: 9px 7px; text-align: left;">임금 단위</th>
+<th style="border: 1px solid #c9a227; padding: 9px 7px; text-align: left;">시간급 환산 방법</th>
+<th style="border: 1px solid #c9a227; padding: 9px 7px; text-align: left;">2027년 최저선</th>
+</tr>
+</thead>
+<tbody>
+<tr style="background-color: #fbf7ec;">
+<td style="border: 1px solid #ddd; padding: 8px 7px;"><strong>일급</strong></td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">일급 ÷ 1일 소정근로시간</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">8시간이면 85,600원</td>
+</tr>
+<tr>
+<td style="border: 1px solid #ddd; padding: 8px 7px;"><strong>주급</strong></td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">주급 ÷ (주 소정근로시간 + 주휴시간)</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">주 40시간이면 513,600원</td>
+</tr>
+<tr style="background-color: #fbf7ec;">
+<td style="border: 1px solid #ddd; padding: 8px 7px;"><strong>월급</strong></td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">월급 ÷ 월 최저임금 적용기준 시간(209시간)</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">2,236,300원</td>
+</tr>
+<tr>
+<td style="border: 1px solid #ddd; padding: 8px 7px;"><strong>도급제</strong></td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">임금 산정기간 임금 총액 ÷ 같은 기간 총근로시간</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">환산 시급 10,700원 이상</td>
+</tr>
+</tbody>
+</table>
+
+<h2>3. 주휴수당 — 2027년 주급·월급 계산표</h2>
+<h3>① 조건은 두 가지 — 4주 평균 주 15시간 이상 + 소정근로일 개근</h3>
+<p>주휴수당은 근로기준법 제55조 제1항의 유급휴일에서 나옵니다. 4주를 평균해 <strong>1주 소정근로시간이 15시간 이상</strong>이고(근로기준법 제18조 제3항) 그 주의 <strong>소정근로일을 모두 출근</strong>하면(같은 법 시행령 제30조 제1항) 지급합니다. 일주일 중 지각·조퇴는 결근으로 보지 않지만, 결근이 있으면 그 주 주휴수당은 없습니다.</p>
+<p><strong>상시 5인 미만 사업장도 주휴수당을 줘야 합니다.</strong> 근로기준법 시행령 별표 1은 상시 4명 이하 사업장에도 제55조 제1항(주휴일)을 적용하도록 정하고 있습니다. 반면 연장·야간·휴일 가산수당(제56조), 연차유급휴가(제60조)는 5인 이상 사업장에만 적용됩니다. 최저임금은 별개 법이라 직원이 1명인 가게도 10,700원을 지켜야 합니다.</p>
+<h3>② 주휴시간 공식 — 1주 소정근로시간 ÷ 40 × 8</h3>
+<p>주 40시간 이하 구간에서는 주휴시간이 항상 소정근로시간의 <strong>0.2배</strong>입니다(주 20시간이면 4시간, 주 15시간이면 3시간). 주휴수당 = 주휴시간 × 시간급. 통상근로자가 주 6일 근무하는 사업장이라면 그 사업장 기준일수로 따로 계산해야 합니다.</p>
+<h3>③ 2027년 시간급 10,700원 기준 — 주휴수당·주급·월 환산표</h3>
+<table style="border-collapse: collapse; width: 100%; margin: 12px 0 20px; font-size: 14px;">
+<thead>
+<tr style="background-color: #0e1c29; color: #f7de84;">
+<th style="border: 1px solid #c9a227; padding: 9px 7px; text-align: left;">1주 소정근로시간</th>
+<th style="border: 1px solid #c9a227; padding: 9px 7px; text-align: left;">주휴시간</th>
+<th style="border: 1px solid #c9a227; padding: 9px 7px; text-align: left;">주휴수당</th>
+<th style="border: 1px solid #c9a227; padding: 9px 7px; text-align: left;">주급 합계(근로+주휴)</th>
+<th style="border: 1px solid #c9a227; padding: 9px 7px; text-align: left;">월 환산(주급×4.345)</th>
+</tr>
+</thead>
+<tbody>
+<tr style="background-color: #fbf7ec;">
+<td style="border: 1px solid #ddd; padding: 8px 7px;">15시간 미만</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">없음</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">0원</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">일한 시간 × 10,700원</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">주휴수당 없음</td>
+</tr>
+<tr>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">15시간</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">3시간</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">32,100원</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">192,600원</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">약 834,600원</td>
+</tr>
+<tr style="background-color: #fbf7ec;">
+<td style="border: 1px solid #ddd; padding: 8px 7px;">18시간</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">3.6시간</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">38,520원</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">231,120원</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">약 1,004,200원</td>
+</tr>
+<tr>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">20시간</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">4시간</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">42,800원</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">256,800원</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">약 1,112,800원</td>
+</tr>
+<tr style="background-color: #fbf7ec;">
+<td style="border: 1px solid #ddd; padding: 8px 7px;">25시간</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">5시간</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">53,500원</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">321,000원</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">약 1,394,700원</td>
+</tr>
+<tr>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">30시간</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">6시간</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">64,200원</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">385,200원</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">약 1,669,200원</td>
+</tr>
+<tr style="background-color: #fbf7ec;">
+<td style="border: 1px solid #ddd; padding: 8px 7px;">35시간</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">7시간</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">74,900원</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">449,400원</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">약 1,952,600원</td>
+</tr>
+<tr>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">40시간</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">8시간</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">85,600원</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">513,600원</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">2,236,300원(209시간)</td>
+</tr>
+</tbody>
+</table>
+<p>※ 통상근로자가 주 5일(4주 20일) 근무하고, 2027년 최저임금으로 일하며, 그 주 소정근로일을 모두 개근했다는 가정의 세전 금액입니다. 시급이 최저임금보다 높으면 그만큼 올라갑니다. 월 환산은 주급 × 4.345주(1년 평균 주 수)로 어림한 값이라 지급 기준·그달의 주 수에 따라 몇만 원 차이가 날 수 있습니다.</p>
+<h3>④ “주휴수당 포함 시급 12,840원” — 위법 판별법</h3>
+<p>주휴수당을 시급에 포함해 지급하는 것 자체는 가능합니다. 다만 포함된 금액을 주휴시간까지 반영해 환산했을 때 최저임금 <strong>10,700원</strong> 이상이어야 합니다. 주 15~40시간 구간에서는 포함 시급이 기본 시급의 정확히 1.2배이므로, 공고에 적힌 포함 시급을 1.2로 나눠 보면 됩니다.</p>
+<table style="border-collapse: collapse; width: 100%; margin: 12px 0 20px; font-size: 14px;">
+<thead>
+<tr style="background-color: #0e1c29; color: #f7de84;">
+<th style="border: 1px solid #c9a227; padding: 9px 7px; text-align: left;">공고 시급(주휴 포함)</th>
+<th style="border: 1px solid #c9a227; padding: 9px 7px; text-align: left;">환산 시급(÷1.2)</th>
+<th style="border: 1px solid #c9a227; padding: 9px 7px; text-align: left;">2027년 판정</th>
+</tr>
+</thead>
+<tbody>
+<tr style="background-color: #fbf7ec;">
+<td style="border: 1px solid #ddd; padding: 8px 7px;">12,840원</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">10,700원</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">기준선(최저임금과 같음)</td>
+</tr>
+<tr>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">13,200원</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">11,000원</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">최저임금 이상</td>
+</tr>
+<tr style="background-color: #fbf7ec;">
+<td style="border: 1px solid #ddd; padding: 8px 7px;">12,500원</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">10,417원</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;"><strong>미달(283원 부족)</strong></td>
+</tr>
+<tr>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">12,000원</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">10,000원</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;"><strong>미달(700원 부족)</strong></td>
+</tr>
+</tbody>
+</table>
+<p>12,840원은 주휴수당까지 받은 <strong>체감 시급</strong>이고, 최저임금 위반을 따지는 기준선은 고시 시급 <strong>10,700원</strong>입니다. 두 숫자의 쓰임이 다르다는 점을 기억하세요.</p>
+
+<div style="background: rgb(247, 222, 132); border-radius: 12px; color: #0e1c29; margin: 28px 0px; padding: 24px; text-align: center;">
+<p style="font-size: 13px; font-weight: bold; letter-spacing: 1px; margin: 0px 0px 6px;">WORK SHEET · $7</p>
+<p style="font-size: 20px; font-weight: bold; margin: 0px 0px 10px;">한입 머니 체크리스트 — 직장인 고정비·절세·연말정산 점검표</p>
+<p style="margin: 0px 0px 16px;">2027년 최저임금·주휴수당·가산수당을 확인한 뒤에는 내 월급·고정비·세금 항목을 한 장으로 점검해 보세요. 12페이지 워크시트로 정리했습니다.</p>
+<p style="margin: 0px;"><a href="https://solasfactory.gumroad.com/l/exdcfg" style="background: rgb(14, 28, 41); border-radius: 8px; color: #f7de84; display: inline-block; font-weight: bold; padding: 12px 22px; text-decoration: none;">한입 머니 체크리스트 받기 · $7 →</a></p>
+</div>
+
+<h2>4. 수습 감액 — 2027년 최저임금 90%, 9,630원</h2>
+<p>수습 근로자는 요건을 모두 갖추면 최저임금의 <strong>90%</strong>까지 감액할 수 있습니다. 2027년 기준 <strong>9,630원</strong>이고, 주휴수당 포함 시급으로는 <strong>11,556원</strong>(9,630 × 1.2)이 기준선입니다.</p>
+<table style="border-collapse: collapse; width: 100%; margin: 12px 0 20px; font-size: 14px;">
+<thead>
+<tr style="background-color: #0e1c29; color: #f7de84;">
+<th style="border: 1px solid #c9a227; padding: 9px 7px; text-align: left;">요건(최저임금법 제5조)</th>
+<th style="border: 1px solid #c9a227; padding: 9px 7px; text-align: left;">확인할 것</th>
+</tr>
+</thead>
+<tbody>
+<tr style="background-color: #fbf7ec;">
+<td style="border: 1px solid #ddd; padding: 8px 7px;"><strong>① 1년 이상 근로계약</strong></td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">계약 기간이 1년 이상이어야 감액 대상(단기 알바는 해당 없음)</td>
+</tr>
+<tr>
+<td style="border: 1px solid #ddd; padding: 8px 7px;"><strong>② 수습 시작일부터 3개월 이내</strong></td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">수습 3개월이 지나면 10,700원 전액 적용</td>
+</tr>
+<tr style="background-color: #fbf7ec;">
+<td style="border: 1px solid #ddd; padding: 8px 7px;"><strong>③ 단순노무 업무가 아닐 것</strong></td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">단순노무 종사자는 감액 불가 — 10,700원 그대로</td>
+</tr>
+</tbody>
+</table>
+<p>세 요건을 모두 갖추지 못하면 수습이라도 <strong>9,630원이 아니라 10,700원</strong>을 줘야 합니다. “수습이라 90%”라는 말만 믿지 말고 근로계약서 기간과 업무 내용을 확인하세요.</p>
+
+<h2>5. 연장·야간·휴일 가산수당 — 2027년 최저임금 기준 얼마인가</h2>
+<table style="border-collapse: collapse; width: 100%; margin: 12px 0 20px; font-size: 14px;">
+<thead>
+<tr style="background-color: #0e1c29; color: #f7de84;">
+<th style="border: 1px solid #c9a227; padding: 9px 7px; text-align: left;">구분</th>
+<th style="border: 1px solid #c9a227; padding: 9px 7px; text-align: left;">가산율</th>
+<th style="border: 1px solid #c9a227; padding: 9px 7px; text-align: left;">2027년 최저임금 기준 시간당</th>
+</tr>
+</thead>
+<tbody>
+<tr style="background-color: #fbf7ec;">
+<td style="border: 1px solid #ddd; padding: 8px 7px;"><strong>연장근로</strong>(1일 8시간·1주 40시간 초과)</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">통상시급 × 1.5</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;"><strong>16,050원</strong></td>
+</tr>
+<tr>
+<td style="border: 1px solid #ddd; padding: 8px 7px;"><strong>야간근로</strong>(22시 ~ 다음 날 6시)</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">통상시급 × 0.5 추가(2배)</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">5,350원 추가 → <strong>21,400원</strong>(연장과 겹치면 2.5배)</td>
+</tr>
+<tr style="background-color: #fbf7ec;">
+<td style="border: 1px solid #ddd; padding: 8px 7px;"><strong>휴일근로</strong>(8시간 이내)</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">통상시급 × 1.5</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;"><strong>16,050원</strong></td>
+</tr>
+<tr>
+<td style="border: 1px solid #ddd; padding: 8px 7px;"><strong>휴일근로</strong>(8시간 초과)</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">통상시급 × 2</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;"><strong>21,400원</strong></td>
+</tr>
+</tbody>
+</table>
+<p>※ 가산수당(근로기준법 제56조)은 <strong>상시 5인 이상 사업장</strong>에만 적용됩니다. 5인 미만 사업장은 가산수당과 연차유급휴가는 없지만, <strong>최저임금(10,700원)과 주휴수당은 그대로 적용</strong>됩니다. “직원이 몇 명 안 되는 가게라 주휴수당은 없다”는 말은 틀립니다.</p>
+
+<h2>6. 최저임금에 들어가는 임금 · 빠지는 임금</h2>
+<table style="border-collapse: collapse; width: 100%; margin: 12px 0 20px; font-size: 14px;">
+<thead>
+<tr style="background-color: #0e1c29; color: #f7de84;">
+<th style="border: 1px solid #c9a227; padding: 9px 7px; text-align: left;">산입되는 임금</th>
+<th style="border: 1px solid #c9a227; padding: 9px 7px; text-align: left;">산입되지 않는 임금</th>
+</tr>
+</thead>
+<tbody>
+<tr style="background-color: #fbf7ec;">
+<td style="border: 1px solid #ddd; padding: 8px 7px;">기본급, 매월 1회 이상 정기적으로 지급하는 수당</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">연장·야간·휴일근로 임금과 가산수당</td>
+</tr>
+<tr>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">매월 지급하는 상여금 (2024년부터 <strong>전액 산입</strong>)</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">연차 유급휴가 미사용 수당</td>
+</tr>
+<tr style="background-color: #fbf7ec;">
+<td style="border: 1px solid #ddd; padding: 8px 7px;">식비·숙박비·교통비 등 현금성 복리후생비 (2024년부터 <strong>전액 산입</strong>)</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">현물로 지급하는 임금, 법정 주휴일 외 유급휴일 임금</td>
+</tr>
+<tr>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">주휴수당</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">—</td>
+</tr>
+</tbody>
+</table>
+<p>월급제라면 <strong>월급 ÷ 209시간</strong>이 10,700원 이상인지 확인합니다. 예를 들어 월급 210만 원에 식대 20만 원을 받으면 식대까지 합친 230만 원을 209시간으로 나눠 봐야 합니다(230만 원 ÷ 209 ≈ 11,005원). 반대로 연장수당 30만 원이 붙어 총 230만 원처럼 보여도, 연장수당은 산입에서 빠지므로 기본급만으로 2,236,300원을 넘는지 따로 봐야 합니다.</p>
+
+<h2>오늘의 한입 체크</h2>
+<div style="background: #0e1c29; border-radius: 12px; border: 1px solid #c9a227; color: white; margin: 16px 0 24px; padding: 20px 24px;">
+<p style="color: #f7de84; font-size: 13px; font-weight: bold; letter-spacing: 1px; margin: 0px 0px 10px;">TODAY’S CHECKLIST</p>
+<ul style="line-height: 1.9; margin: 0px; padding-left: 20px;">
+<li>☐ 2027년 최저임금 <strong>시간급 10,700원</strong> · 월 환산(209시간) <strong>2,236,300원</strong> — 2027.1.1~12.31 적용</li>
+<li>☐ 일급(8시간) <strong>85,600원</strong>, 수습 감액(90%) <strong>9,630원</strong></li>
+<li>☐ 주휴수당 조건: <strong>4주 평균 주 15시간 이상 + 소정근로일 개근</strong></li>
+<li>☐ 주휴시간 = 1주 소정근로시간 ÷ 40 × 8 (최대 8시간) · 주휴수당 = 주휴시간 × 10,700원</li>
+<li>☐ “주휴 포함 시급” 공고는 <strong>÷1.2 해서 10,700원 이상</strong>인지 확인 (2027년 기준선 12,840원)</li>
+<li>☐ <strong>5인 미만 사업장도</strong> 최저임금·주휴수당은 적용</li>
+<li>☐ 수습 감액 요건 3가지: 1년 이상 계약 · 수습 3개월 이내 · 단순노무 아님</li>
+<li>☐ 연장 1.5배 <strong>16,050원</strong>, 야간 추가 0.5배 5,350원(2배 21,400원) — 5인 이상 사업장</li>
+<li>☐ 최저임금 산입: 기본급·매월 수당·상여금·식대·주휴수당 / 제외: 연장·야간·휴일 가산수당, 연차 미사용수당</li>
+<li>☐ 월급제는 <strong>월급 ÷ 209시간 ≥ 10,700원</strong>인지 계산</li>
+</ul>
+</div>
+
+<h2>자주 묻는 질문</h2>
+<h3>Q. 알바 공고에 “시급 12,000원(주휴수당 포함)”이라고 적혀 있으면 합법인가요?</h3>
+<p>아닙니다. 주휴수당을 포함한 시급을 1.2로 나누면 10,000원이라 2027년 최저임금 10,700원에 <strong>700원 미달</strong>입니다. 포함 시급 <strong>12,840원</strong>이 최저임금 기준선이고, 이보다 낮으면 최저임금법 위반이 될 수 있습니다.</p>
+<h3>Q. 직원 4명 이하인 가게인데 주휴수당을 줘야 하나요?</h3>
+<p>네. 근로기준법 시행령 별표 1이 상시 4명 이하 사업장에도 주휴일(제55조 제1항)을 적용하도록 하고 있어 <strong>주휴수당을 지급해야 합니다.</strong> 다만 연장·야간·휴일 가산수당과 연차유급휴가는 5인 이상 사업장에만 적용됩니다.</p>
+<h3>Q. 주 15시간 미만으로 일하면 주휴수당이 없나요?</h3>
+<p>4주를 평균해 1주 소정근로시간이 <strong>15시간 미만</strong>이면 주휴일 규정 자체가 적용되지 않아 주휴수당이 없습니다. 다만 최저임금 10,700원은 그대로 적용됩니다.</p>
+<h3>Q. 방학 때만 잠깐 일하는 단기 알바도 수습 감액이 되나요?</h3>
+<p>수습 감액은 <strong>1년 이상의 기간을 정한 근로계약</strong>, 수습 시작일부터 3개월 이내, 단순노무가 아닌 업무라는 세 요건을 모두 갖춰야 합니다. 방학 기간만 일하는 단기 알바는 1년 이상 계약 요건을 못 채우므로 감액 대상이 아닙니다.</p>
+<h3>Q. 월급을 받는데 최저임금 맞는지 어떻게 계산하나요?</h3>
+<p>월급을 <strong>209시간</strong>(주 40시간 기준)으로 나눠 10,700원 이상인지 봅니다. 그 결과가 <strong>2,236,300원</strong> 이상이어야 하고, 식대·상여금 등 매월 정기적으로 받는 돈은 원칙적으로 산입됩니다. 반면 연장·야간·휴일 가산수당은 산입되지 않습니다.</p>
+<h3>Q. 최저임금보다 적게 받으면 어떻게 하나요?</h3>
+<p>최저임금 미달분은 <strong>차액을 청구</strong>할 수 있고, 사업주는 3년 이하 징역 또는 2천만 원 이하 벌금에 처해질 수 있습니다(최저임금법). 근로계약서·급여명세서·근무기록을 보관해 두고, 고용노동부 상담(1350)이나 관할 노동청 진정으로 확인하는 것이 가장 확실합니다.</p>
+<p>오늘 10분이면 충분합니다. <strong>10,700원 · 2,236,300원 · 주휴수당 조건 · 12,840원 기준선 · 수습 9,630원</strong> — 다섯 숫자만 기억하면 2027년 1월 급여명세서가 맞는지 스스로 점검할 수 있습니다.</p>
+
+<div style="background: rgb(247, 222, 132); border-radius: 12px; color: #0e1c29; margin: 28px 0px; padding: 24px; text-align: center;">
+<p style="font-size: 13px; font-weight: bold; letter-spacing: 1px; margin: 0px 0px 6px;">WORK SHEET · $7</p>
+<p style="font-size: 20px; font-weight: bold; margin: 0px 0px 10px;">한입 머니 체크리스트 — 직장인 고정비·절세·연말정산 점검표</p>
+<p style="margin: 0px 0px 16px;">2027년 최저임금·주휴수당·월급 계산 체크리스트를 표로 정리한 12페이지 워크시트입니다. 매달 급여·고정비·절세 항목을 한 장으로 점검해 보세요.</p>
+<p style="margin: 0px;"><a href="https://solasfactory.gumroad.com/l/exdcfg" style="background: rgb(14, 28, 41); border-radius: 8px; color: #f7de84; display: inline-block; font-weight: bold; padding: 12px 22px; text-decoration: none;">한입 머니 체크리스트 받기 · $7 →</a></p>
+</div>
+<p style="text-align: center; margin: 0 0 18px;"><a href="https://solasfactory.gumroad.com/l/notion-money-tracker" style="color: #8a6d1f; font-weight: bold;">＋ 월급·고정비·부수입을 한 화면에, 노션 머니 트래커 · $9 →</a></p>
+<p><em>이 글은 일반적인 노동·임금 정보 정리이며 개별 사업장의 법률 상담이 아닙니다. 2026년 12월 29일 기준 고용노동부 고시 제2026-60호(2026.8.5.)와 최저임금법 제5조·제6조·제10조, 근로기준법 제18조 제3항·제55조·제56조, 같은 법 시행령 제30조·별표 1·별표 2를 바탕으로 작성했습니다. 실제 임금 계산·감액 적용·미지급 신고는 고용노동부 상담(1350)이나 관할 지방고용노동청의 안내를 기준으로 확인하시길 권장합니다.</em></p>
+<p>© 2026 한입 브리핑</p>
