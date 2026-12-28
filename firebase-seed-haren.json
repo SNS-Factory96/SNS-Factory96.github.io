@@ -1,27 +1,18 @@
 {
   "actions": {
-    "08liter_ticket": {
+    "adsense_review": {
       "state": "todo"
     },
     "kove_partner_links": {
       "state": "todo"
     },
-    "onebite_insta": {
+    "panelnow_account": {
       "state": "todo"
     },
-    "powderroom_age20": {
+    "panelnow_surveys": {
       "state": "todo"
     },
-    "powderroom_gbh": {
-      "state": "todo"
-    },
-    "saramin_picks": {
-      "state": "todo"
-    },
-    "survey_accounts": {
-      "state": "todo"
-    },
-    "x_chat_pin": {
+    "txg_interview": {
       "state": "todo"
     },
     "youtube_link_auth": {
@@ -87,18 +78,18 @@
     },
     "kpis": [
       {
-        "badge": "kove 12/27 겨울 뷰티 4세트(16종) + 12/26 패션 20종 회신 대기",
+        "badge": "kove 12/22~27 추천 6세트 링크 변환 대기",
         "id": "publish",
-        "sub": "한입 4채널 · 오토파일럿 · 무역사 3채널 · kove 링크 대기",
+        "sub": "한입 4채널 · 오토파일럿 · 무역사 3채널 · kove 21:00 예정",
         "theme": "plum",
         "title": "오늘 4트랙 발행",
         "tone": "amber",
         "value": "3/4"
       },
       {
-        "badge": "4곳 사이트 연결 · ads.txt 라이브",
+        "badge": "누적 63편 (무역사 22 · 한입 19 · 오토 19 · kove 3)",
         "id": "adsense",
-        "sub": "3곳 심사 중 · be-reality66 보류 (12/29 재검토)",
+        "sub": "3곳 심사 중 · be-reality66 보류 → 12/29 10:00 재검토",
         "theme": "rose",
         "title": "애드센스 심사",
         "tone": "amber",
@@ -114,20 +105,20 @@
         "value": "5종"
       },
       {
-        "badge": "포스코와이드 최종지원 완료 · 서류 발표 대기",
+        "badge": "티엑스글로벌 대면 면접 12/30 15:00",
         "id": "jobs",
-        "sub": "포스코와이드 최종지원 완료(수험번호 100077) · ㈜리탈 인적성 제출 완료 · 1월 면접 대기",
+        "sub": "24건 지원 · 15곳 열람 · 포스코와이드 서류 발표 대기 · ㈜리탈 1월 면접 대기",
         "theme": "paper",
         "title": "사람인 구직",
-        "tone": "green",
+        "tone": "amber",
         "value": "24건"
       }
     ],
     "schedules": [
       {
-        "desc": "출석·체험단·발표 · 경쟁률 5:1 미만·선결제 제외 · 타오바오 제외",
-        "name": "아침 체험단 체크",
-        "short": "체험단 체크",
+        "desc": "파우더룸 출석 · 패널나우 새 설문 확인 (체험단 제외)",
+        "name": "아침 출석·설문 체크",
+        "short": "출석·설문",
         "time": "05:00"
       },
       {
@@ -137,7 +128,7 @@
         "time": "07:30"
       },
       {
-        "desc": "단독 기획 · 블로그·X·카톡·유튜브 쇼츠 (인스타 @onebite.fin 개설만)",
+        "desc": "단독 기획 · 블로그·X·카톡·유튜브 쇼츠 4채널",
         "name": "한입 브리핑 발행",
         "short": "한입 브리핑",
         "time": "09:00"
@@ -173,7 +164,7 @@
           "text": "심사 중",
           "tone": "amber"
         },
-        "bottleneck": "쿠팡 파트너스 사이트 등록 심사 중 · 12/22 26종 + 12/23 10종 + 12/24 16종 + 12/25 16종 + 12/26 20종 + 12/27 16종 링크 회신 대기",
+        "bottleneck": "쿠팡 파트너스 사이트 등록 심사 중 · 12/22~27 추천 6세트(104종) 링크 변환 대기",
         "id": "kove",
         "links": [
           {
@@ -230,7 +221,7 @@
             "state": "todo"
           }
         ],
-        "status": "12/27 겨울 뷰티 4세트(고유 16종) 보드 제작·전달 · 12/22 패션 26종·12/23 뷰티 10종·12/24 패션 16종·12/25 뷰티 16종·12/26 패션 20종과 함께 파트너스 링크 변환 대기",
+        "status": "12/27 겨울 뷰티 4세트(고유 16종) 보드 제작·전달 · 12/28 21:00 추천 발행 예정 · 12/22~27 6세트(104종) 링크 변환 대기",
         "tagline": "뷰티·패션 2카테고리 고정"
       },
       {
@@ -238,7 +229,7 @@
           "text": "심사 중",
           "tone": "amber"
         },
-        "bottleneck": "애드센스 심사 중 · 인스타 @onebite.fin은 개설만 됨 (게시물 0·로그인 수단 필요 — 12/27 세션 부재로 건너뜀)",
+        "bottleneck": "애드센스 심사 중 · 블로그·X·카톡·쇼츠 4채널 발행 중",
         "id": "onebite",
         "links": [
           {
@@ -256,10 +247,6 @@
           {
             "label": "유튜브 @onebite_fin",
             "url": "https://www.youtube.com/@onebite_fin"
-          },
-          {
-            "label": "인스타 @onebite.fin (개설만)",
-            "url": "https://www.instagram.com/onebite.fin/"
           },
           {
             "label": "한입 머니 체크리스트 $7",
@@ -295,7 +282,7 @@
             "state": "todo"
           }
         ],
-        "status": "12/27 「2027년 1월 1일 달라지는 전세대출·월세 세액공제·청약 체크리스트 — 1주택자 보증 축소부터 연 1,400만 원 한도까지」 — 블로그·X·카톡·유튜브 쇼츠 4채널 발행",
+        "status": "12/28 「2026 해외주식 양도소득세 마감일 총정리 — 미국주식 12월 29일·250만 원 공제·손익통산 22% 절세 체크리스트」 — 블로그·X·카톡·유튜브 쇼츠 4채널 발행",
         "tagline": "금융·IT·부동산"
       },
       {
@@ -317,6 +304,10 @@
           {
             "label": "7일 생활 리셋 플래너 $9",
             "url": "https://solasfactory.gumroad.com/l/otwpwl"
+          },
+          {
+            "label": "AI 경비·지출결의·예실 마감 보드",
+            "url": "https://sky-elm-fce.notion.site/AI-44457fa177b98181bed4cf46171e7230?source=copy_link"
           },
           {
             "label": "업무 인수인계 노션 템플릿",
@@ -368,7 +359,7 @@
             "state": "todo"
           }
         ],
-        "status": "12/27 「프로젝트 일정·WBS 관리 5분 컷 — 마일스톤·리스크·지연 보고를 한 번에 끝내는 AI 프롬프트 4종」 발행 + 전용 노션 템플릿 「AI 프로젝트 WBS·리스크·마일스톤 보드」(DB 3개·샘플 29행) 추가",
+        "status": "12/28 「월말 경비 정산·지출결의 5분 컷 — 법인카드·영수증 분류부터 예실 분석까지 끝내는 AI 프롬프트 4종」 발행 + 전용 노션 템플릿 「AI 경비·지출결의·예실 마감 보드」(DB 3개·샘플 31행) 추가",
         "tagline": "노션·AI 자동화"
       },
       {
@@ -434,7 +425,7 @@
             "state": "todo"
           }
         ],
-        "status": "12/27 스레드 12일차 해상보험계약 · 인스타 9일차 국제항공운송 · 쇼츠 8일차 국제운송의 개관 & 국제해상운송 · 퀴즈 75문제·85단어",
+        "status": "12/28 스레드 13일차 해상위험과 해상손해 · 인스타 10일차 국제복합운송 · 쇼츠 9일차 국제항공운송 · 퀴즈 80문제·90단어 (14회차)",
         "tagline": "국제무역사 1급 · 해외 토픽"
       },
       {
@@ -442,16 +433,12 @@
           "text": "적립 중",
           "tone": "green"
         },
-        "bottleneck": "패널나우 새 설문 2건(r122382 850P·b122398 100P) 응답 대기 · r122128(450P) 시작 버튼 2초 길게 누르기 보류 · 포인트 계좌 등록 필요 · 엠브레인 156797 12/27 마감 · 엠브레인은 AI 대리응답 금지 (메일 오면 직접 응답)",
+        "bottleneck": "새 설문 2건 확인 대기 · 정산 계좌 등록 필요",
         "id": "survey",
         "links": [
           {
             "label": "패널나우",
             "url": "https://www.panelnow.co.kr/"
-          },
-          {
-            "label": "엠브레인 패널파워",
-            "url": "https://www.panel.co.kr/"
           }
         ],
         "name": "설문 패널",
@@ -459,7 +446,7 @@
         "revenue": [
           "설문 적립"
         ],
-        "schedule": "매일 설문·출석 (엠브레인은 메일 오면 시우님 직접 응답)",
+        "schedule": "매일 05:00 아침 루틴에서 출석·새 설문 확인",
         "stages": [
           {
             "label": "가입",
@@ -478,15 +465,15 @@
             "state": "todo"
           }
         ],
-        "status": "패널나우 2,131P (12/25 새 설문 2건 r122382 850P·b122398 100P 대기) · Gallup r122128 450P 보류 · 엠브레인 5,550원+ (156797 12/27 마감)",
-        "tagline": "패널나우 · 엠브레인 앱테크"
+        "status": "패널나우 2,131P · 새 설문 2건 r122382 850P·b122398 100P 대기 · Gallup r122128 450P 보류",
+        "tagline": "패널나우 설문 적립"
       },
       {
         "badge": {
-          "text": "최종지원 완료",
-          "tone": "green"
+          "text": "면접 예정",
+          "tone": "amber"
         },
-        "bottleneck": "포스코와이드 서류 발표 대기 (수험번호 100077 · 12/25 제출) · ㈜리탈 1차 면접 연락 대기 (1월 중)",
+        "bottleneck": "티엑스글로벌 대면 면접 12/30(수) 15:00 · 포스코와이드 서류 발표 대기 · ㈜리탈 1차 면접 연락 대기 (1월 중)",
         "id": "jobs",
         "links": [
           {
@@ -526,61 +513,31 @@
             "state": "done"
           },
           {
-            "label": "서류 통과 1",
+            "label": "서류 통과",
             "state": "wait"
           },
           {
-            "label": "면접",
-            "state": "todo"
+            "label": "면접 12/30",
+            "state": "wait"
           }
         ],
-        "status": "총 24건 지원 · 15곳 열람 · 12/25 포스코와이드 송도 행정사무 최종지원 완료(수험번호 100077) · ㈜리탈 인적성(KHAI-P·O) 제출 완료 · ㈜텐시즌 종결 · 제이씨 인터내셔날 제안 거절(6,600M)",
+        "status": "총 24건 지원 · 15곳 열람 · 티엑스글로벌 대면 면접 확정(12/30 15:00) · 포스코와이드 최종지원 완료(수험번호 100077) · ㈜리탈 인적성(KHAI-P·O) 제출 완료",
         "tagline": "인천 · 송도/연수 정규직"
       }
     ],
     "v": 2
   },
   "ddays": {
-    "08l_chambungeo": {
-      "checked": false
-    },
-    "08l_gwimaek": {
-      "checked": false
-    },
-    "08l_suaire": {
-      "checked": false
-    },
-    "08l_willslip": {
-      "checked": false
-    },
-    "ediya_mundae": {
+    "adsense_review": {
       "checked": false
     },
     "lital_aptitude": {
       "checked": false
     },
-    "lush": {
-      "checked": false
-    },
     "posco_final": {
       "checked": false
     },
-    "pw_flelya": {
-      "checked": false
-    },
-    "pw_hanyul": {
-      "checked": false
-    },
-    "pw_noet": {
-      "checked": false
-    },
-    "pw_slowhuming": {
-      "checked": false
-    },
-    "quiz_broadcast": {
-      "checked": false
-    },
-    "quiz_nps": {
+    "txg_interview": {
       "checked": false
     }
   },
