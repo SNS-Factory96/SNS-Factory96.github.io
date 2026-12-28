@@ -1,0 +1,156 @@
+<style>
+#kv-f{max-width:660px;margin:0 auto;font-family:'Noto Sans KR','Apple SD Gothic Neo',sans-serif;color:#18181B !important;line-height:1.65;}
+#kv-f .kv-card{border:1px solid #E4E4E7;background:#FFFFFF;padding:14px 14px 16px;margin:0 0 12px;}
+#kv-f .kv-card img{width:100%;height:auto;display:block;}
+#kv-f .kv-btn{display:block;text-align:center;padding:11px 12px;background:#18181B !important;color:#FFFFFF !important;text-decoration:none !important;border:none !important;border-bottom:none !important;border-radius:999px;font-size:13.5px;font-weight:700;margin-top:10px;}
+#kv-f .kv-btn:hover{opacity:.86;}
+#kv-f .kv-top{display:inline-block;margin-top:6px;font-size:12px;color:#71717A !important;text-decoration:none !important;border-bottom:none !important;}
+</style>
+<div id="kv-f">
+<p style="text-align:center;font-family:Georgia,'Times New Roman',serif;font-size:24px;letter-spacing:.08em;margin:0 0 6px;color:#18181B !important;">kove</p>
+<h1 style="text-align:center;font-family:Georgia,'Noto Serif KR',serif;font-size:26px;font-weight:600;margin:0 0 8px;color:#18181B !important;">겨울 뷰티 리추얼 16종</h1>
+<p style="text-align:center;font-size:13.5px;color:#52525B !important;margin:0 0 14px;">한파 진정·보습 리페어 · 연말 쿨톤 메이크업 · 핸드·바디·헤어 오일 케어 · 나이트 홈케어 리추얼<br/>마음에 드는 제품은 버튼에서 바로 확인해 보세요.</p>
+<p style="font-size:11.5px;line-height:1.6;color:#71717A !important;background:#FAFAF9;border:1px solid #E4E4E7;padding:9px 12px;margin:0 0 14px;text-align:center;">이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
+<p style="text-align:center;margin:0 0 6px;"><a href="#sec01" style="display:inline-block;margin:0 4px 8px;padding:8px 16px;border:1px solid #18181B !important;border-bottom:1px solid #18181B !important;border-radius:999px;font-size:13px;font-weight:600;color:#18181B !important;text-decoration:none !important;">01 한파 리페어</a><a href="#sec02" style="display:inline-block;margin:0 4px 8px;padding:8px 16px;border:1px solid #18181B !important;border-bottom:1px solid #18181B !important;border-radius:999px;font-size:13px;font-weight:600;color:#18181B !important;text-decoration:none !important;">02 쿨톤 메이크업</a><a href="#sec03" style="display:inline-block;margin:0 4px 8px;padding:8px 16px;border:1px solid #18181B !important;border-bottom:1px solid #18181B !important;border-radius:999px;font-size:13px;font-weight:600;color:#18181B !important;text-decoration:none !important;">03 오일 케어</a><a href="#sec04" style="display:inline-block;margin:0 4px 8px;padding:8px 16px;border:1px solid #18181B !important;border-bottom:1px solid #18181B !important;border-radius:999px;font-size:13px;font-weight:600;color:#18181B !important;text-decoration:none !important;">04 나이트 리추얼</a></p>
+<section id="sec01" style="margin:34px 0 0;padding-top:28px;border-top:1px solid #E4E4E7;">
+<p style="margin:0 0 2px;font-family:Georgia,'Times New Roman',serif;font-size:13px;letter-spacing:.22em;color:#71717A !important;">SET 01 &#8212; BARRIER REPAIR</p>
+<h2 style="margin:0 0 6px;font-family:Georgia,'Noto Serif KR',serif;font-size:21px;font-weight:600;color:#18181B !important;">한파 장벽·보습 리페어 — 시카 크림 × 트러블 세럼 × 스프레이 세럼</h2>
+<p style="margin:0 0 14px;font-size:13.5px;color:#52525B !important;">한파로 붉어진 날에는 파티온 노스카나인 트러블 세럼을 먼저 발라 진정시키고, 그 위에 닥터지 레드 블레미쉬 시카 수딩 크림이나 셀리맥스 더 리얼 시카 수딩 크림으로 보습막을 얹는 순서예요. 낮에는 달바 화이트 트러플 퍼스트 스프레이 세럼을 손 대지 않고 뿌려 마무리하면 돼요.</p>
+<div class="kv-card"><a href="https://sns-factory96.github.io/blogger-thumbs/20261230/kove_ritual_set01.png" style="border-bottom:none !important;"><img alt="SET 01 한파 장벽·보습 리페어" src="https://sns-factory96.github.io/blogger-thumbs/20261230/kove_ritual_set01.png" loading="lazy"/></a></div>
+<div class="kv-card">
+<p style="margin:0 0 2px;font-size:12px;letter-spacing:.08em;color:#71717A !important;">진정크림</p>
+<p style="margin:0 0 4px;font-size:17px;font-weight:700;color:#18181B !important;">닥터지 레드 블레미쉬 시카 수딩 크림 50ml</p>
+<p style="margin:0 0 4px;font-size:14px;font-weight:600;color:#18181B !important;">16,480원</p>
+<p style="margin:0 0 4px;font-size:12.5px;line-height:1.65;color:#52525B !important;">화이트·그린 무광 자의 시카 진정 크림이에요. 상품평이 7만 4천 개가 넘어요.</p>
+<a class="kv-btn" href="https://link.coupang.com/a/jQQbZjwX3Q" target="_blank" rel="noopener sponsored nofollow">쿠팡에서 보기 &#8594;</a>
+</div>
+<div class="kv-card">
+<p style="margin:0 0 2px;font-size:12px;letter-spacing:.08em;color:#71717A !important;">수분크림</p>
+<p style="margin:0 0 4px;font-size:17px;font-weight:700;color:#18181B !important;">셀리맥스 더 리얼 시카 수딩 크림 50ml</p>
+<p style="margin:0 0 4px;font-size:14px;font-weight:600;color:#18181B !important;">9,900원</p>
+<p style="margin:0 0 4px;font-size:12.5px;line-height:1.65;color:#52525B !important;">민트·화이트 튜브의 가벼운 젤 크림이에요. 부담 없는 가격이에요.</p>
+<a class="kv-btn" href="https://link.coupang.com/a/jQQchFdfoq" target="_blank" rel="noopener sponsored nofollow">쿠팡에서 보기 &#8594;</a>
+</div>
+<div class="kv-card">
+<p style="margin:0 0 2px;font-size:12px;letter-spacing:.08em;color:#71717A !important;">트러블세럼</p>
+<p style="margin:0 0 4px;font-size:17px;font-weight:700;color:#18181B !important;">파티온 노스카나인 트러블 세럼 30ml</p>
+<p style="margin:0 0 4px;font-size:14px;font-weight:600;color:#18181B !important;">15,800원</p>
+<p style="margin:0 0 4px;font-size:12.5px;line-height:1.65;color:#52525B !important;">무광 화이트 드로퍼의 동아제약 진정 세럼이에요. 상품평 5,202개예요.</p>
+<a class="kv-btn" href="https://link.coupang.com/a/jQQcDZT4km" target="_blank" rel="noopener sponsored nofollow">쿠팡에서 보기 &#8594;</a>
+</div>
+<div class="kv-card">
+<p style="margin:0 0 2px;font-size:12px;letter-spacing:.08em;color:#71717A !important;">스프레이세럼</p>
+<p style="margin:0 0 4px;font-size:17px;font-weight:700;color:#18181B !important;">달바 화이트 트러플 퍼스트 스프레이 세럼 펩타이드 100ml</p>
+<p style="margin:0 0 4px;font-size:14px;font-weight:600;color:#18181B !important;">17,800원</p>
+<p style="margin:0 0 4px;font-size:12.5px;line-height:1.65;color:#52525B !important;">실버·화이트 보틀에 골드 캡이 달린 오일·세럼 이중 스프레이예요. 상품평이 1만 6천 개가 넘어요.</p>
+<a class="kv-btn" href="https://link.coupang.com/a/jQQc4junZc" target="_blank" rel="noopener sponsored nofollow">쿠팡에서 보기 &#8594;</a>
+</div>
+<p style="text-align:right;margin:8px 0 0;"><a class="kv-top" href="#kv-f">&#9650; 목록으로</a></p>
+</section>
+<section id="sec02" style="margin:34px 0 0;padding-top:28px;border-top:1px solid #E4E4E7;">
+<p style="margin:0 0 2px;font-family:Georgia,'Times New Roman',serif;font-size:13px;letter-spacing:.22em;color:#71717A !important;">SET 02 &#8212; COOL TONE MAKEUP</p>
+<h2 style="margin:0 0 6px;font-family:Georgia,'Noto Serif KR',serif;font-size:21px;font-weight:600;color:#18181B !important;">연말 모임 쿨톤·모노톤 메이크업 — 벨벳 쿠션 × 로즈 틴트 × 쿨 블러셔 × 12구 팔레트</h2>
+<p style="margin:0 0 14px;font-size:13.5px;color:#52525B !important;">에스쁘아 프로테일러 비벨벳 커버 쿠션 21호로 매트하게 베이스를 잡고, 3CE 벨벳 립 틴트로 로즈 톤 입술을 올린 뒤 데이지크 블렌딩 무드 치크 05 바이올렛 니트로 볼에 은은한 라일락을 더해요. 마지막으로 에스쁘아 아이 코어 팔레트 4호 긱 그레이로 눈가를 핑크·모브·그레이로 마무리하면 쿨톤 연말 룩이 완성돼요.</p>
+<div class="kv-card"><a href="https://sns-factory96.github.io/blogger-thumbs/20261230/kove_ritual_set02.png" style="border-bottom:none !important;"><img alt="SET 02 연말 모임 쿨톤 메이크업" src="https://sns-factory96.github.io/blogger-thumbs/20261230/kove_ritual_set02.png" loading="lazy"/></a></div>
+<div class="kv-card">
+<p style="margin:0 0 2px;font-size:12px;letter-spacing:.08em;color:#71717A !important;">쿠션</p>
+<p style="margin:0 0 4px;font-size:17px;font-weight:700;color:#18181B !important;">에스쁘아 프로테일러 비벨벳 커버 쿠션 뉴클래스 13g (퍼프 포함)</p>
+<p style="margin:0 0 4px;font-size:14px;font-weight:600;color:#18181B !important;">21호 아이보리 18,180원</p>
+<p style="margin:0 0 4px;font-size:12.5px;line-height:1.65;color:#52525B !important;">블랙·레드 컴팩트의 벨벳 매트 쿠션이에요. 호수·판매자에 따라 가격 차가 있으니 결제 전에 확인해 주세요.</p>
+<a class="kv-btn" href="https://link.coupang.com/a/jQQdth5Zng" target="_blank" rel="noopener sponsored nofollow">쿠팡에서 보기 &#8594;</a>
+</div>
+<div class="kv-card">
+<p style="margin:0 0 2px;font-size:12px;letter-spacing:.08em;color:#71717A !important;">립틴트</p>
+<p style="margin:0 0 4px;font-size:17px;font-weight:700;color:#18181B !important;">3CE 벨벳 립 틴트 4g</p>
+<p style="margin:0 0 4px;font-size:14px;font-weight:600;color:#18181B !important;">13,600원</p>
+<p style="margin:0 0 4px;font-size:12.5px;line-height:1.65;color:#52525B !important;">로즈-로즈우드 컬러의 벨벳 틴트예요. 상품평 4,511개예요.</p>
+<a class="kv-btn" href="https://link.coupang.com/a/jQQdN5FY84" target="_blank" rel="noopener sponsored nofollow">쿠팡에서 보기 &#8594;</a>
+</div>
+<div class="kv-card">
+<p style="margin:0 0 2px;font-size:12px;letter-spacing:.08em;color:#71717A !important;">블러셔</p>
+<p style="margin:0 0 4px;font-size:17px;font-weight:700;color:#18181B !important;">데이지크 블렌딩 무드 치크 05 바이올렛 니트</p>
+<p style="margin:0 0 4px;font-size:14px;font-weight:600;color:#18181B !important;">18,900원</p>
+<p style="margin:0 0 4px;font-size:12.5px;line-height:1.65;color:#52525B !important;">페일 핑크·라일락 4구 쿨톤 치크 팔레트예요. 상품평 3,810개예요.</p>
+<a class="kv-btn" href="https://link.coupang.com/a/jQQd742btY" target="_blank" rel="noopener sponsored nofollow">쿠팡에서 보기 &#8594;</a>
+</div>
+<div class="kv-card">
+<p style="margin:0 0 2px;font-size:12px;letter-spacing:.08em;color:#71717A !important;">아이팔레트</p>
+<p style="margin:0 0 4px;font-size:17px;font-weight:700;color:#18181B !important;">에스쁘아 아이 코어 팔레트 4호 긱 그레이</p>
+<p style="margin:0 0 4px;font-size:14px;font-weight:600;color:#18181B !important;">19,410원</p>
+<p style="margin:0 0 4px;font-size:12.5px;line-height:1.65;color:#52525B !important;">핑크·모브·그레이 12구 쿨톤 팔레트예요. 베이스·음영·글리터를 한 팔레트로 해결할 수 있어요.</p>
+<a class="kv-btn" href="https://link.coupang.com/a/jQQeACEH1w" target="_blank" rel="noopener sponsored nofollow">쿠팡에서 보기 &#8594;</a>
+</div>
+<p style="text-align:right;margin:8px 0 0;"><a class="kv-top" href="#kv-f">&#9650; 목록으로</a></p>
+</section>
+<section id="sec03" style="margin:34px 0 0;padding-top:28px;border-top:1px solid #E4E4E7;">
+<p style="margin:0 0 2px;font-family:Georgia,'Times New Roman',serif;font-size:13px;letter-spacing:.22em;color:#71717A !important;">SET 03 &#8212; OIL CARE RITUAL</p>
+<h2 style="margin:0 0 6px;font-family:Georgia,'Noto Serif KR',serif;font-size:21px;font-weight:600;color:#18181B !important;">겨울 핸드·바디·헤어 오일 케어 — 핸드크림 × 바디오일 × 헤어오일 × 립밤</h2>
+<p style="margin:0 0 14px;font-size:13.5px;color:#52525B !important;">손에는 포맨트 퍼퓸 핸드크림 코튼허그를 얇게 펴 바르고, 샤워 후 물기가 남은 몸에는 아로마티카 멜로우니스 바디오일을 발라 수분을 잡아 줘요. 마른 머리 끝에는 피노 헤어 오일 세럼을 한두 방울 바르고, 입술은 딘토 브론테 멜팅글로우 립밤 307 아그네스 그레이로 마무리하는 겨울 오일 케어 루틴이에요.</p>
+<div class="kv-card"><a href="https://sns-factory96.github.io/blogger-thumbs/20261230/kove_ritual_set03.png" style="border-bottom:none !important;"><img alt="SET 03 겨울 핸드·바디·헤어 오일 케어" src="https://sns-factory96.github.io/blogger-thumbs/20261230/kove_ritual_set03.png" loading="lazy"/></a></div>
+<div class="kv-card">
+<p style="margin:0 0 2px;font-size:12px;letter-spacing:.08em;color:#71717A !important;">핸드크림</p>
+<p style="margin:0 0 4px;font-size:17px;font-weight:700;color:#18181B !important;">포맨트 퍼퓸 핸드크림 코튼허그 30ml</p>
+<p style="margin:0 0 4px;font-size:14px;font-weight:600;color:#18181B !important;">16,800원</p>
+<p style="margin:0 0 4px;font-size:12.5px;line-height:1.65;color:#52525B !important;">블랙 튜브에 담긴 퍼퓸 핸드크림이에요. 중성적인 코튼향이에요.</p>
+<a class="kv-btn" href="https://link.coupang.com/a/jQQeTbMJDU" target="_blank" rel="noopener sponsored nofollow">쿠팡에서 보기 &#8594;</a>
+</div>
+<div class="kv-card">
+<p style="margin:0 0 2px;font-size:12px;letter-spacing:.08em;color:#71717A !important;">바디오일</p>
+<p style="margin:0 0 4px;font-size:17px;font-weight:700;color:#18181B !important;">아로마티카 멜로우니스 바디오일 매그놀리아 &amp; 샌달우드향 100ml</p>
+<p style="margin:0 0 4px;font-size:14px;font-weight:600;color:#18181B !important;">15,840원</p>
+<p style="margin:0 0 4px;font-size:12.5px;line-height:1.65;color:#52525B !important;">비건 바디오일이에요. 샤워 후 물기 남은 몸에 바르면 좋아요.</p>
+<a class="kv-btn" href="https://link.coupang.com/a/jQQhBnuKhU" target="_blank" rel="noopener sponsored nofollow">쿠팡에서 보기 &#8594;</a>
+</div>
+<div class="kv-card">
+<p style="margin:0 0 2px;font-size:12px;letter-spacing:.08em;color:#71717A !important;">헤어오일</p>
+<p style="margin:0 0 4px;font-size:17px;font-weight:700;color:#18181B !important;">피노 프리미엄 터치 헤어 오일 세럼 에어리 스무스 70ml</p>
+<p style="margin:0 0 4px;font-size:14px;font-weight:600;color:#18181B !important;">12,800원</p>
+<p style="margin:0 0 4px;font-size:12.5px;line-height:1.65;color:#52525B !important;">워터처럼 가벼운 제형의 헤어 오일 세럼이에요. 푸석한 모발 끝을 정돈해 줘요.</p>
+<a class="kv-btn" href="https://link.coupang.com/a/jQQhYbVVro" target="_blank" rel="noopener sponsored nofollow">쿠팡에서 보기 &#8594;</a>
+</div>
+<div class="kv-card">
+<p style="margin:0 0 2px;font-size:12px;letter-spacing:.08em;color:#71717A !important;">립밤</p>
+<p style="margin:0 0 4px;font-size:17px;font-weight:700;color:#18181B !important;">딘토 브론테 멜팅글로우 립밤 307 아그네스 그레이 1.7g</p>
+<p style="margin:0 0 4px;font-size:14px;font-weight:600;color:#18181B !important;">12,000원</p>
+<p style="margin:0 0 4px;font-size:12.5px;line-height:1.65;color:#52525B !important;">글로시 블랙 튜브의 멜팅 립밤이에요. 307 아그네스 그레이는 소프트 라일락 그레이 컬러예요.</p>
+<a class="kv-btn" href="https://link.coupang.com/a/jQQikBiyRg" target="_blank" rel="noopener sponsored nofollow">쿠팡에서 보기 &#8594;</a>
+</div>
+<p style="text-align:right;margin:8px 0 0;"><a class="kv-top" href="#kv-f">&#9650; 목록으로</a></p>
+</section>
+<section id="sec04" style="margin:34px 0 0;padding-top:28px;border-top:1px solid #E4E4E7;">
+<p style="margin:0 0 2px;font-family:Georgia,'Times New Roman',serif;font-size:13px;letter-spacing:.22em;color:#71717A !important;">SET 04 &#8212; NIGHT SLOW AGING</p>
+<h2 style="margin:0 0 6px;font-family:Georgia,'Noto Serif KR',serif;font-size:21px;font-weight:600;color:#18181B !important;">나이트 슬로우에이징 리추얼 — 레티놀 세럼 × PDRN 세럼 × 아이크림 × 클렌징 밤</h2>
+<p style="margin:0 0 14px;font-size:13.5px;color:#52525B !important;">저녁에는 헤이미쉬 올 클린 하이드레이팅 클렌징 밤으로 메이크업을 녹여내고, 셀리맥스 비타 A 레티놀 샷 타이트닝 세럼으로 탄력을, 코스알엑스 5 PDRN 콜라겐 세럼으로 광채를 더해요. 마지막으로 AHC 텐 레볼루션 리얼 아이크림을 눈가와 얼굴 전체에 바르는 나이트 리추얼이에요.</p>
+<div class="kv-card"><a href="https://sns-factory96.github.io/blogger-thumbs/20261230/kove_ritual_set04.png" style="border-bottom:none !important;"><img alt="SET 04 나이트 슬로우에이징 리추얼" src="https://sns-factory96.github.io/blogger-thumbs/20261230/kove_ritual_set04.png" loading="lazy"/></a></div>
+<div class="kv-card">
+<p style="margin:0 0 2px;font-size:12px;letter-spacing:.08em;color:#71717A !important;">레티놀세럼</p>
+<p style="margin:0 0 4px;font-size:17px;font-weight:700;color:#18181B !important;">셀리맥스 더 비타 A 레티놀 샷 타이트닝 세럼 30ml</p>
+<p style="margin:0 0 4px;font-size:14px;font-weight:600;color:#18181B !important;">16,700원</p>
+<p style="margin:0 0 4px;font-size:12.5px;line-height:1.65;color:#52525B !important;">레티놀 0.1%가 든 타이트닝 세럼이에요. 초기에는 격일로 소량 사용하는 게 좋아요.</p>
+<a class="kv-btn" href="https://link.coupang.com/a/jQQiFC71zw" target="_blank" rel="noopener sponsored nofollow">쿠팡에서 보기 &#8594;</a>
+</div>
+<div class="kv-card">
+<p style="margin:0 0 2px;font-size:12px;letter-spacing:.08em;color:#71717A !important;">PDRN세럼</p>
+<p style="margin:0 0 4px;font-size:17px;font-weight:700;color:#18181B !important;">코스알엑스 5 PDRN 콜라겐 인텐스 바이탈라이징 세럼 100ml</p>
+<p style="margin:0 0 4px;font-size:14px;font-weight:600;color:#18181B !important;">17,820원</p>
+<p style="margin:0 0 4px;font-size:12.5px;line-height:1.65;color:#52525B !important;">100ml 대용량 PDRN 콜라겐 세럼이에요. 레티놀과 함께 쓰면 보습·광채를 맡아요.</p>
+<a class="kv-btn" href="https://link.coupang.com/a/jQQi0I1MES" target="_blank" rel="noopener sponsored nofollow">쿠팡에서 보기 &#8594;</a>
+</div>
+<div class="kv-card">
+<p style="margin:0 0 2px;font-size:12px;letter-spacing:.08em;color:#71717A !important;">아이크림</p>
+<p style="margin:0 0 4px;font-size:17px;font-weight:700;color:#18181B !important;">AHC 텐 레볼루션 리얼 아이크림 포 페이스 35ml</p>
+<p style="margin:0 0 4px;font-size:14px;font-weight:600;color:#18181B !important;">8,880원</p>
+<p style="margin:0 0 4px;font-size:12.5px;line-height:1.65;color:#52525B !important;">얼굴 전체에 쓰는 데일리 아이크림이에요. 상품평이 1만 4천 개가 넘어요.</p>
+<a class="kv-btn" href="https://link.coupang.com/a/jQQjmYJiLI" target="_blank" rel="noopener sponsored nofollow">쿠팡에서 보기 &#8594;</a>
+</div>
+<div class="kv-card">
+<p style="margin:0 0 2px;font-size:12px;letter-spacing:.08em;color:#71717A !important;">클렌징밤</p>
+<p style="margin:0 0 4px;font-size:17px;font-weight:700;color:#18181B !important;">헤이미쉬 올 클린 하이드레이팅 클렌징 밤 120ml</p>
+<p style="margin:0 0 4px;font-size:14px;font-weight:600;color:#18181B !important;">16,200원</p>
+<p style="margin:0 0 4px;font-size:12.5px;line-height:1.65;color:#52525B !important;">진한 메이크업을 부드럽게 녹여내는 클렌징 밤이에요. 나이트 루틴의 첫 단계예요.</p>
+<a class="kv-btn" href="https://link.coupang.com/a/jQQjGZQaCy" target="_blank" rel="noopener sponsored nofollow">쿠팡에서 보기 &#8594;</a>
+</div>
+<p style="text-align:right;margin:8px 0 0;"><a class="kv-top" href="#kv-f">&#9650; 목록으로</a></p>
+</section>
+<p style="font-size:11px;line-height:1.7;color:#71717A !important;border-top:1px solid #E4E4E7;padding-top:12px;margin:34px 0 0;text-align:center;">이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.<br/>가격과 할인율, 재고는 달라질 수 있으니 결제 전에 상품 페이지에서 확인해 주세요.<br/><a href="https://kove-archive.blogspot.com/2026/12/winter-beauty-ritual-16.html" style="color:#18181B !important;">세트별로 비교한 글 보러 가기</a> &#183; <a href="https://linktr.ee/ko.ve_" style="color:#18181B !important;">linktr.ee/ko.ve_</a> &#183; <a href="https://instagram.com/ko.ve_" style="color:#18181B !important;">@ko.ve_</a></p>
+</div>
