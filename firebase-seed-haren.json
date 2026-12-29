@@ -1,15 +1,15 @@
 {
   "actions": {
-    "adsense_review": {
+    "fujitech_review": {
       "state": "todo"
     },
-    "kove_partner_links": {
+    "fukuoka_fuel": {
+      "state": "todo"
+    },
+    "kove_beauty_1229": {
       "state": "todo"
     },
     "panelnow_account": {
-      "state": "todo"
-    },
-    "panelnow_surveys": {
       "state": "todo"
     },
     "txg_interview": {
@@ -35,8 +35,8 @@
           "id": "be-reality66",
           "name": "하루 1개념 · 국제무역사 공부방",
           "pages": "3종 완료",
-          "review": "1차 검토 보류 · 12/29 10:00 재검토",
-          "reviewTone": "rose"
+          "review": "준비 중 · 12/28 21:07 재요청",
+          "reviewTone": "amber"
         },
         {
           "added": true,
@@ -45,7 +45,7 @@
           "id": "onebite-briefing",
           "name": "한입 브리핑",
           "pages": "3종 완료",
-          "review": "심사 중",
+          "review": "준비 중",
           "reviewTone": "amber"
         },
         {
@@ -55,7 +55,7 @@
           "id": "ai-autopilot-kr",
           "name": "AI 오토파일럿",
           "pages": "3종 완료",
-          "review": "심사 중",
+          "review": "준비 중 · ads.txt 재크롤 대기",
           "reviewTone": "amber"
         },
         {
@@ -65,7 +65,7 @@
           "id": "kove-archive",
           "name": "kove",
           "pages": "3종 완료",
-          "review": "심사 중",
+          "review": "준비 중 · ads.txt 재크롤 대기",
           "reviewTone": "amber"
         }
       ]
@@ -76,36 +76,174 @@
       "nick": "하렌",
       "title": "하렌 | 수익보드"
     },
+    "funnel": {
+      "note": "미노출 = 앱·웹에 수치가 없음 · 미확인 = 이번에 로그인 세션을 못 열음 · 블로그 4곳 검색 유입 0(소스·검색어는 Blogger 통계에 미노출) · kove 통계는 12/29 05:15 기준 · 기준 12/29 23:50 KST",
+      "rows": [
+        {
+          "clicks": "미노출",
+          "clicksSub": "아웃바운드 클릭 추적 없음",
+          "ctr": "—",
+          "group": "블로그",
+          "handle": "ai-autopilot-kr.blogspot.com",
+          "name": "AI 오토파일럿",
+          "note": "글 21편 · 검색 유입 0 · 외부 리퍼러 0 · 인기 글 연말 성과평가 2",
+          "views": "92",
+          "viewsSub": "7일 45 · 오늘 9"
+        },
+        {
+          "clicks": "미노출",
+          "clicksSub": "아웃바운드 클릭 추적 없음",
+          "ctr": "—",
+          "group": "블로그",
+          "handle": "onebite-briefing.blogspot.com",
+          "name": "한입 브리핑",
+          "note": "글 21편 · 검색 유입 0 · t.co 9(05:15) · 인기 글 전세대출·월세 10",
+          "views": "260",
+          "viewsSub": "7일 110 · 오늘 10"
+        },
+        {
+          "clicks": "미노출",
+          "clicksSub": "아웃바운드 클릭 추적 없음",
+          "ctr": "—",
+          "group": "블로그",
+          "handle": "kove-archive.blogspot.com",
+          "name": "kove 아카이브",
+          "note": "글 8편(12:00·18:00 공개) · 검색 유입 0 · SNS 19(facebook·threads) · 23:50 재조회 로그인 차단",
+          "views": "148",
+          "viewsSub": "7일 43 · 05:15 기준"
+        },
+        {
+          "clicks": "미노출",
+          "clicksSub": "아웃바운드 클릭 추적 없음",
+          "ctr": "—",
+          "group": "블로그",
+          "handle": "be-reality66.blogspot.com",
+          "name": "하루 1개념 · 국제무역사 공부방",
+          "note": "글 24편 · 인기 글 9차 국제항공운송 15 · 13차 해상위험 7 · 검색어 통계 미노출",
+          "views": "377",
+          "viewsSub": "7일 99 · 오늘 8"
+        },
+        {
+          "clicks": "미노출",
+          "clicksSub": "링크 클릭 통계 없음",
+          "ctr": "—",
+          "group": "스레드",
+          "handle": "threads.com/@berealty.96",
+          "name": "스레드 @berealty.96",
+          "note": "순 팔로워 +2 · 반응 4 · 인기 글 해상보험계약 40 · 해상·항공 운송규칙 33",
+          "views": "946",
+          "viewsSub": "최근 30일 · 조회한 사람 603"
+        },
+        {
+          "clicks": "미확인",
+          "clicksSub": "—",
+          "ctr": "—",
+          "group": "스레드",
+          "handle": "threads.com/@ko.ve_",
+          "name": "스레드 @ko.ve_",
+          "note": "12/30 재조회 예정",
+          "views": "미확인",
+          "viewsSub": "세션이 @berealty.96로 로그인됨"
+        },
+        {
+          "clicks": "0",
+          "clicksSub": "프로필 방문 0 · 외부 링크 누름 0",
+          "ctr": "—",
+          "group": "인스타",
+          "handle": "instagram.com/berealty.96",
+          "name": "인스타 @berealty.96",
+          "note": "웹 인사이트에서 조회수·조회한 사람 \"--\" · 게시물 반응 0",
+          "views": "미노출",
+          "viewsSub": "게시물 11 · 팔로워 0"
+        },
+        {
+          "clicks": "미확인",
+          "clicksSub": "—",
+          "ctr": "—",
+          "group": "인스타",
+          "handle": "instagram.com/ko.ve_",
+          "name": "인스타 @ko.ve_",
+          "note": "웹 세션이 @berealty.96라 인사이트 미확인",
+          "views": "미확인",
+          "viewsSub": "게시물 6 · 팔로워 0"
+        },
+        {
+          "clicks": "1",
+          "clicksSub": "누적 1클릭 · 7일 0클릭",
+          "ctr": "4%",
+          "group": "링크트리",
+          "handle": "linktr.ee/ko.ve_",
+          "name": "linktr.ee/ko.ve_",
+          "note": "Direct 유입 · 최상단 7개 링크 Publish · Bio 대가성 문구 복구 · New contacts 0",
+          "views": "25",
+          "viewsSub": "누적 25 · 7일 8"
+        },
+        {
+          "clicks": "0 판매",
+          "clicksSub": "체크아웃 데이터 0 · UTM 링크 0",
+          "ctr": "0%",
+          "group": "Gumroad",
+          "handle": "solasfactory.gumroad.com",
+          "name": "Gumroad 5종 상품",
+          "note": "상품별 조회: 스터디 플래너 18 · 머니 트래커 9 · 한입 체크리스트 7 · AI 프롬프트 4 · 7일 리셋 0 · Direct 25",
+          "views": "38",
+          "viewsSub": "11/29~12/29 · 판매 0 · $0"
+        }
+      ],
+      "summary": [
+        {
+          "k": "블로그 4곳 조회",
+          "s": "무역사 377 · 한입 260 · kove 148 · 오토 92",
+          "v": "877"
+        },
+        {
+          "k": "스레드 조회",
+          "s": "@berealty.96 최근 30일 · 조회한 사람 603",
+          "v": "946"
+        },
+        {
+          "k": "링크트리 CTR",
+          "s": "누적 25뷰 → 1클릭 · 7일 8뷰 0클릭",
+          "v": "4%"
+        },
+        {
+          "k": "Gumroad 전환",
+          "s": "조회 38 → 판매 0건 · $0",
+          "v": "0%"
+        }
+      ],
+      "updated": "2026-12-29 23:50 KST"
+    },
     "kpis": [
       {
-        "badge": "kove 12/22~27 추천 6세트 링크 변환 대기",
+        "badge": "kove 12/30 00:00·06:00·12:00 3편 예약 · 뷰티 4세트 승인 대기",
         "id": "publish",
-        "sub": "한입 4채널 · 오토파일럿 · 무역사 3채널 · kove 21:00 예정",
+        "sub": "한입 2편 · 오토 2편 · 무역사 3채널 · kove 2편 공개",
         "theme": "plum",
         "title": "오늘 4트랙 발행",
         "tone": "amber",
-        "value": "3/4"
+        "value": "4/4"
       },
       {
-        "badge": "누적 63편 (무역사 22 · 한입 19 · 오토 19 · kove 3)",
+        "badge": "누적 74편 (무역사 24 · 한입 21 · 오토 21 · kove 8)",
         "id": "adsense",
-        "sub": "3곳 심사 중 · be-reality66 보류 → 12/29 10:00 재검토",
+        "sub": "4곳 모두 준비 중 (정책 위반 0건) · GSC 3곳 등록·색인 요청",
         "theme": "rose",
         "title": "애드센스 심사",
         "tone": "amber",
-        "value": "3/4"
+        "value": "4/4"
       },
       {
-        "badge": "누적 판매 0건 (12/20 기준)",
+        "badge": "누적 판매 0건 · $0 (12/29 23:45 기준)",
         "id": "gumroad",
-        "sub": "$7~$9 PDF·노션 템플릿 게시",
+        "sub": "$7~$9 PDF·노션 템플릿 게시 · 조회 38 · 판매 0",
         "theme": "paper",
         "title": "Gumroad 상품",
         "tone": "rose",
         "value": "5종"
       },
       {
-        "badge": "티엑스글로벌 대면 면접 12/30 15:00",
+        "badge": "내일 12/30 15:00 티엑스글로벌 면접",
         "id": "jobs",
         "sub": "24건 지원 · 15곳 열람 · 포스코와이드 서류 발표 대기 · ㈜리탈 1월 면접 대기",
         "theme": "paper",
@@ -164,7 +302,7 @@
           "text": "심사 중",
           "tone": "amber"
         },
-        "bottleneck": "쿠팡 파트너스 사이트 등록 심사 중 · 12/22~27 추천 6세트(104종) 링크 변환 대기",
+        "bottleneck": "쿠팡 파트너스 사이트 등록 심사 중 · 12/29 뷰티 4세트(16종) 승인·링크 변환 대기 · 12/30 예약 3편",
         "id": "kove",
         "links": [
           {
@@ -221,7 +359,7 @@
             "state": "todo"
           }
         ],
-        "status": "12/27 겨울 뷰티 4세트(고유 16종) 보드 제작·전달 · 12/28 21:00 추천 발행 예정 · 12/22~27 6세트(104종) 링크 변환 대기",
+        "status": "12/29 겨울 뷰티 4세트(16종) 보드 전달 · 겨울 모노톤 코디(12:00)·뷰티 글램 케어 13종(18:00) 공개 · 12/30 00:00·06:00·12:00 3편 예약 · 4곳 프사·문구 리브랜딩",
         "tagline": "뷰티·패션 2카테고리 고정"
       },
       {
@@ -282,7 +420,7 @@
             "state": "todo"
           }
         ],
-        "status": "12/28 「2026 해외주식 양도소득세 마감일 총정리 — 미국주식 12월 29일·250만 원 공제·손익통산 22% 절세 체크리스트」 — 블로그·X·카톡·유튜브 쇼츠 4채널 발행",
+        "status": "12/29 「2026·2027 이직·퇴사 체크리스트 — 퇴직금 DB vs DC·연차수당·실업급여」(12:00) + 「2027 최저임금 10,700원」 (05:41) — X·카톡·쇼츠 3채널 발행(18:15~18:28)",
         "tagline": "금융·IT·부동산"
       },
       {
@@ -308,6 +446,10 @@
           {
             "label": "AI 경비·지출결의·예실 마감 보드",
             "url": "https://sky-elm-fce.notion.site/AI-44457fa177b98181bed4cf46171e7230?source=copy_link"
+          },
+          {
+            "label": "AI 미수금 회수·거래처 정산 추적 보드",
+            "url": "https://sky-elm-fce.notion.site/AI-44557fa177b98178a2b0f00f0bc6dc96?source=copy_link"
           },
           {
             "label": "업무 인수인계 노션 템플릿",
@@ -359,15 +501,15 @@
             "state": "todo"
           }
         ],
-        "status": "12/28 「월말 경비 정산·지출결의 5분 컷 — 법인카드·영수증 분류부터 예실 분석까지 끝내는 AI 프롬프트 4종」 발행 + 전용 노션 템플릿 「AI 경비·지출결의·예실 마감 보드」(DB 3개·샘플 31행) 추가",
+        "status": "12/29 「2027 신년사·새해 인사말」(05:38) + 「거래처 미수금 독촉·연체 안내 메일」(13:21) 발행 + 전용 노션 「AI 미수금 회수·거래처 정산 추적 보드」(DB 3개·샘플 33행) · 누적 21편",
         "tagline": "노션·AI 자동화"
       },
       {
         "badge": {
-          "text": "검토 보류",
-          "tone": "rose"
+          "text": "심사 중",
+          "tone": "amber"
         },
-        "bottleneck": "애드센스 보류 → 12/29 10:00 재검토 · OGQ 스티커 2세트 심사 중 (12/20·12/22) · 퀴즈 스토어 초안 비공개 보류",
+        "bottleneck": "애드센스 4곳 준비 중 (be-reality66 12/28 21:07 재요청) · OGQ 스티커 2세트 심사 중 (12/20·12/22) · 퀴즈 스토어 초안 비공개 보류",
         "id": "trade",
         "links": [
           {
@@ -425,7 +567,7 @@
             "state": "todo"
           }
         ],
-        "status": "12/28 스레드 13일차 해상위험과 해상손해 · 인스타 10일차 국제복합운송 · 쇼츠 9일차 국제항공운송 · 퀴즈 80문제·90단어 (14회차)",
+        "status": "12/29 스레드 14일차 해상보험증권과 협회적하약관 · 인스타 11일차 국제운송규칙과 클레임 · 쇼츠 10일차 국제복합운송 · 퀴즈 17회차 반영(누적 95문제·105단어)",
         "tagline": "국제무역사 1급 · 해외 토픽"
       },
       {
@@ -433,7 +575,7 @@
           "text": "적립 중",
           "tone": "green"
         },
-        "bottleneck": "새 설문 2건 확인 대기 · 정산 계좌 등록 필요",
+        "bottleneck": "패널나우 정산 계좌 등록 필요 · 새 설문 메일 대기",
         "id": "survey",
         "links": [
           {
@@ -465,7 +607,7 @@
             "state": "todo"
           }
         ],
-        "status": "패널나우 2,131P · 새 설문 2건 r122382 850P·b122398 100P 대기 · Gallup r122128 450P 보류",
+        "status": "파우더룸 35P(+1P, 12/29 출석) · 패널나우 2,193P · r122559 670P 조기 마감(22:30) · 퀵폴 6P 대기",
         "tagline": "패널나우 설문 적립"
       },
       {
@@ -521,7 +663,7 @@
             "state": "wait"
           }
         ],
-        "status": "총 24건 지원 · 15곳 열람 · 티엑스글로벌 대면 면접 확정(12/30 15:00) · 포스코와이드 최종지원 완료(수험번호 100077) · ㈜리탈 인적성(KHAI-P·O) 제출 완료",
+        "status": "총 24건 지원 · 15곳 열람 · 티엑스글로벌 대면 면접 확정(12/30 15:00) · 포스코와이드 최종지원 완료(수험번호 100077) · ㈜리탈 인적성 제출 완료 · 후지테크 확인본 검토 대기",
         "tagline": "인천 · 송도/연수 정규직"
       }
     ],
@@ -529,6 +671,9 @@
   },
   "ddays": {
     "adsense_review": {
+      "checked": false
+    },
+    "fukuoka_fuel": {
       "checked": false
     },
     "lital_aptitude": {
