@@ -1,0 +1,388 @@
+<div class="separator" style="clear: both; text-align: center;"><a href="https://sns-factory96.github.io/blogger-thumbs/20261229/onebite_1229_resign_thumb.png" style="display: block; padding: 1em 0; text-align: center;"><img alt="2026·2027 이직·퇴사 전 퇴직금 DB vs DC·연차수당·실업급여 체크리스트 — 손해 안 보는 퇴사일 계산법" border="0" data-original-height="675" data-original-width="1200" src="https://sns-factory96.github.io/blogger-thumbs/20261229/onebite_1229_resign_thumb.png" width="600"/></a></div>
+<p>2026년 12월 29일 화요일. 연말이면 "지금 그만둘까, 새해에 그만둘까"를 두고 계산기가 필요해집니다. 결론부터 말하면, <strong>2026년 12월 31일(목)이 마지막 근무일</strong>이면 실업급여(구직급여) 하한액은 2026년 최저임금 10,320원 기준으로 <strong>하루 66,048원</strong>이고, <strong>2027년 1월 4일(월)이 마지막 근무일</strong>이면 2027년 최저임금 10,700원 기준으로 <strong>하루 68,480원</strong>입니다. 같은 하루 8시간 근무라도 2027년 이직은 하루 <strong>2,432원</strong>, 120일이면 <strong>29만 1,840원</strong>, 270일이면 <strong>65만 6,640원</strong>이 더 큽니다.</p>
+<p>2027년 1월 1일(금)은 신정 공휴일이고 1월 2~3일은 주말이라, 2027년 기준을 받으려면 2027년 1월 4일(월) 이후를 마지막 근무일로 잡아야 합니다. 다만 퇴사일을 옮기면 <strong>퇴직금 평균임금(퇴직 전 3개월)</strong>, <strong>연차수당 정산</strong>, <strong>건강보험 임의계속가입 신청 시점</strong>까지 함께 움직입니다. 오늘은 고용보험법(시행 2026년 11월 27일, 법률 제21699호)·고용보험법 시행령 제68조·근로자퇴직급여 보장법·근로기준법·국민건강보험법 제110조와 고용노동부 고시 제2026-60호(2027년 최저임금)를 대조해, <strong>손해 안 보는 연말연초 퇴사일 계산법</strong>을 표와 체크리스트로 정리했습니다.</p>
+
+<h2>1. 한눈에 비교 — 2026년 12월 퇴사 vs 2027년 1월 퇴사</h2>
+<p>숫자는 모두 1일 소정근로시간 8시간(주 40시간) 기준입니다. 2027년 상한액 개정안은 아직 공포 전이므로, 아래 표는 <strong>현행 시행령(2026년 12월 28일 확인)</strong>을 기준으로 적었습니다.</p>
+<table style="border-collapse: collapse; width: 100%; margin: 12px 0 20px; font-size: 14px;">
+<thead>
+<tr style="background-color: #0e1c29; color: #f7de84;">
+<th style="border: 1px solid #c9a227; padding: 9px 7px; text-align: left;">항목</th>
+<th style="border: 1px solid #c9a227; padding: 9px 7px; text-align: left;">2026년 이직 (12/31까지)</th>
+<th style="border: 1px solid #c9a227; padding: 9px 7px; text-align: left;">2027년 이직 (1/4 이후)</th>
+<th style="border: 1px solid #c9a227; padding: 9px 7px; text-align: left;">근거·메모</th>
+</tr>
+</thead>
+<tbody>
+<tr style="background-color: #fbf7ec;">
+<td style="border: 1px solid #ddd; padding: 8px 7px;"><strong>최저임금(시간급)</strong></td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">10,320원</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;"><strong>10,700원</strong> (+380원)</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">고용노동부 고시 제2026-60호(2026.8.5)</td>
+</tr>
+<tr>
+<td style="border: 1px solid #ddd; padding: 8px 7px;"><strong>실업급여 하한액</strong><br/>(최저구직급여일액)</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">66,048원</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;"><strong>68,480원</strong> (+2,432원)</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">최저임금 × 8시간 × 80%<br/>고용보험법 제45조·제46조</td>
+</tr>
+<tr style="background-color: #fbf7ec;">
+<td style="border: 1px solid #ddd; padding: 8px 7px;"><strong>실업급여 상한액</strong></td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">68,100원</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">68,100원<br/>(개정안 약 70,568원, 공포 전)</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">기초일액 상한 113,500원 × 60%<br/>시행령 제68조</td>
+</tr>
+<tr>
+<td style="border: 1px solid #ddd; padding: 8px 7px;"><strong>실제 1일 지급액</strong></td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">66,048~68,100원</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;"><strong>68,480원</strong>(현행 시행령이면 월급과 무관)</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">하한이 상한보다 380원 높은 역전<br/>법 제46조 제2항에 따라 하한 지급</td>
+</tr>
+<tr style="background-color: #fbf7ec;">
+<td style="border: 1px solid #ddd; padding: 8px 7px;"><strong>30일 환산(하한)</strong></td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">1,981,440원</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">2,054,400원</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">+72,960원</td>
+</tr>
+<tr>
+<td style="border: 1px solid #ddd; padding: 8px 7px;"><strong>120일 총액(하한)</strong></td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">7,925,760원</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">8,217,600원</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">+291,840원</td>
+</tr>
+<tr style="background-color: #fbf7ec;">
+<td style="border: 1px solid #ddd; padding: 8px 7px;"><strong>270일 총액(하한)</strong></td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">17,832,960원</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">18,489,600원</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">+656,640원 (50세 이상·10년 이상)</td>
+</tr>
+<tr>
+<td style="border: 1px solid #ddd; padding: 8px 7px;"><strong>중소기업퇴직연금기금</strong><br/>(푸른씨앗) 가입 대상</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">상시 50명 미만</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;"><strong>상시 100명 미만</strong></td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">퇴직급여법 부칙(2027.1.1부터)</td>
+</tr>
+</tbody>
+</table>
+
+<h2>2. 실업급여(구직급여) — '이직일' 하나로 하루 2,432원이 갈린다</h2>
+<h3>계산 공식 3단계</h3>
+<p>실업급여 하루 금액(구직급여일액)은 <strong>① 기초일액 → ② 60% → ③ 상·하한 적용</strong> 순서로 구합니다.</p>
+<p style="background: #fbf7ec; border-left: 4px solid #c9a227; padding: 14px 16px; font-size: 16px;"><strong>구직급여일액 = 기초일액(퇴직 전 3개월 평균임금) × 60%</strong><br/><span style="font-size: 14px; color: #555;">단, 기초일액이 통상임금보다 적으면 통상임금 · 기초일액 상한 113,500원(→ 상한액 68,100원) · 하한액 = 이직일 당시 최저임금 × 1일 소정근로시간 × 80% (고용보험법 제45조·제46조, 시행령 제68조)</span></p>
+<p>하한액 계산에 쓰는 <strong>1일 소정근로시간</strong>은 근로계약에서 정한 시간입니다. 주 단위로 정했다면 <em>(주 소정근로시간 + 유급휴일 시간) ÷ 48 × 8</em>로 계산하므로(시행규칙 제91조의2), 주 40시간 근무자는 (40+8)÷48×8 = 8시간입니다. 1일 소정근로시간이 8시간보다 짧으면 하한액도 그만큼 낮아집니다.</p>
+<table style="border-collapse: collapse; width: 100%; margin: 12px 0 20px; font-size: 14px;">
+<thead>
+<tr style="background-color: #0e1c29; color: #f7de84;">
+<th style="border: 1px solid #c9a227; padding: 9px 7px; text-align: left;">1일 소정근로시간</th>
+<th style="border: 1px solid #c9a227; padding: 9px 7px; text-align: left;">2026년 이직 하한액</th>
+<th style="border: 1px solid #c9a227; padding: 9px 7px; text-align: left;">2027년 이직 하한액</th>
+<th style="border: 1px solid #c9a227; padding: 9px 7px; text-align: left;">차이</th>
+</tr>
+</thead>
+<tbody>
+<tr style="background-color: #fbf7ec;">
+<td style="border: 1px solid #ddd; padding: 8px 7px;"><strong>8시간</strong></td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">66,048원</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;"><strong>68,480원</strong></td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">+2,432원</td>
+</tr>
+<tr>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">7시간</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">57,792원</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">59,920원</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">+2,128원</td>
+</tr>
+<tr style="background-color: #fbf7ec;">
+<td style="border: 1px solid #ddd; padding: 8px 7px;">6시간</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">49,536원</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">51,360원</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">+1,824원</td>
+</tr>
+<tr>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">5시간</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">41,280원</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">42,800원</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">+1,520원</td>
+</tr>
+<tr style="background-color: #fbf7ec;">
+<td style="border: 1px solid #ddd; padding: 8px 7px;">4시간</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">33,024원</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">34,240원</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">+1,216원</td>
+</tr>
+</tbody>
+</table>
+
+<h3>2027년은 '상한 68,100원 vs 하한 68,480원' 역전이 생긴다</h3>
+<p>구직급여일액은 원칙적으로 기초일액의 60%지만, 이 금액이 하한액보다 적으면 <strong>하한액을 지급</strong>합니다(고용보험법 제46조 제2항). 2027년에는 최저임금이 10,700원으로 오르며 하한액이 68,480원이 되는데, 현행 시행령이 정한 상한액은 68,100원 그대로여서 <strong>하한이 상한보다 380원 높은 역전</strong>이 생깁니다. 이대로라면 2027년 1월 1일 이후 이직한 8시간 근무자는 월급이 250만 원이든 500만 원이든 <strong>하루 68,480원</strong>을 받게 됩니다.</p>
+<p>정부는 2026년 9월 22일 고용보험법 시행령 개정안(고용노동부 공고 제2026-446호)을 입법예고했습니다. 기초일액 상한을 "최저임금 × 8시간 × 1,000분의 1,374"(10,700원 기준 117,614.4원)로 바꿔 상한액을 <strong>약 70,568원</strong>(하한의 약 103%)으로 올리는 내용이고, 부칙상 2027년 1월 1일 시행·시행 전 이직자는 종전 규정 적용입니다. 다만 <strong>2026년 12월 28일 기준 공포 전</strong>이므로 확정 금액은 아닙니다. 퇴사 전에 고용24 공지와 국가법령정보센터에서 시행령 제68조가 개정됐는지 한 번 더 확인하세요.</p>
+
+<h3>기준은 신청일도, 자격상실일도 아닌 '이직일'</h3>
+<p>하한액은 <strong>이직일 당시 적용되던 최저임금</strong>으로 정합니다(고용보험법 제45조 제4항). 이직일은 <strong>마지막으로 근무한 날</strong>(이직확인서의 이직일)이고, 자격상실일은 그다음 날입니다. 그래서 12월 31일까지 일하고 그만두면 상실일이 1월 1일로 찍혀도 이직일은 2026년 12월 31일이라 2026년 최저임금이 적용됩니다. 1월에 신청해도 마찬가지입니다.</p>
+<table style="border-collapse: collapse; width: 100%; margin: 12px 0 20px; font-size: 14px;">
+<thead>
+<tr style="background-color: #0e1c29; color: #f7de84;">
+<th style="border: 1px solid #c9a227; padding: 9px 7px; text-align: left;">마지막 근무일(이직일)</th>
+<th style="border: 1px solid #c9a227; padding: 9px 7px; text-align: left;">요일</th>
+<th style="border: 1px solid #c9a227; padding: 9px 7px; text-align: left;">적용 최저임금</th>
+<th style="border: 1px solid #c9a227; padding: 9px 7px; text-align: left;">1일 하한액(8시간)</th>
+</tr>
+</thead>
+<tbody>
+<tr style="background-color: #fbf7ec;">
+<td style="border: 1px solid #ddd; padding: 8px 7px;"><strong>2026년 12월 31일</strong></td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">목요일</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">10,320원 (2026년)</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">66,048원</td>
+</tr>
+<tr>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">2027년 1월 1일</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">금요일 · 신정 공휴일</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">—</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">근무일이 아니면 이직일로 잡기 어려움</td>
+</tr>
+<tr style="background-color: #fbf7ec;">
+<td style="border: 1px solid #ddd; padding: 8px 7px;">2027년 1월 2~3일</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">토·일요일</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">—</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">주말</td>
+</tr>
+<tr>
+<td style="border: 1px solid #ddd; padding: 8px 7px;"><strong>2027년 1월 4일</strong></td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">월요일</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">10,700원 (2027년)</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;"><strong>68,480원</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>주의할 점</strong>: 서류상 "1월 1일자 퇴사"로 정리했는데 실제 마지막 근무일이 12월 31일이면 이직확인서의 이직일은 12월 31일이라 2026년 기준(66,048원)이 적용됩니다. 날짜를 기준에 맞춰 바꿔 신고하면 부정수급이 될 수 있으니, 이직확인서에 적힌 이직일을 그대로 확인하는 것이 안전합니다. 2027년 최저임금 인상이 주휴수당·수습 감액·월급 계산에 어떻게 반영되는지는 <a href="https://onebite-briefing.blogspot.com/2026/12/2027-minimum-wage-10700-allowance-calculator.html" style="color: #8a6d1f; font-weight: bold;">2027 최저임금 10,700원 — 주휴수당·수습 감액·연장수당 월급 계산 체크리스트</a>에서 따로 정리했습니다.</p>
+
+<h3>수급 요건 4가지와 소정급여일수</h3>
+<p>구직급여를 받으려면 ① 이직일 이전 기준기간(<strong>18개월</strong>) 동안 피보험단위기간이 통산 <strong>180일 이상</strong>, ② 근로의 의사와 능력이 있음에도 취업하지 못한 상태, ③ 비자발적 이직(수급자격 제한 사유에 해당하지 않을 것), ④ 재취업을 위한 적극적인 노력 — 네 가지를 모두 갖춰야 합니다(고용보험법 제40조). 수급기간은 <strong>이직일 다음 날부터 12개월</strong>이고, 수급자격 인정 후 <strong>대기기간 7일</strong>이 지나야 급여가 시작됩니다. 신청을 미루면 그만큼 수급기간만 줄어드니, 퇴사 후 회사에 이직확인서 제출을 요청하고 고용24 또는 관할 고용센터에서 바로 수급자격을 신청하세요.</p>
+<table style="border-collapse: collapse; width: 100%; margin: 12px 0 20px; font-size: 14px;">
+<thead>
+<tr style="background-color: #0e1c29; color: #f7de84;">
+<th style="border: 1px solid #c9a227; padding: 9px 7px; text-align: left;">피보험기간</th>
+<th style="border: 1px solid #c9a227; padding: 9px 7px; text-align: left;">50세 미만</th>
+<th style="border: 1px solid #c9a227; padding: 9px 7px; text-align: left;">50세 이상 · 장애인</th>
+</tr>
+</thead>
+<tbody>
+<tr style="background-color: #fbf7ec;">
+<td style="border: 1px solid #ddd; padding: 8px 7px;">1년 미만</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">120일</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">120일</td>
+</tr>
+<tr>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">1년 이상 3년 미만</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">150일</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">180일</td>
+</tr>
+<tr style="background-color: #fbf7ec;">
+<td style="border: 1px solid #ddd; padding: 8px 7px;">3년 이상 5년 미만</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">180일</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">210일</td>
+</tr>
+<tr>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">5년 이상 10년 미만</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">210일</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">240일</td>
+</tr>
+<tr style="background-color: #fbf7ec;">
+<td style="border: 1px solid #ddd; padding: 8px 7px;">10년 이상</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">240일</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">270일</td>
+</tr>
+</tbody>
+</table>
+<p style="font-size: 13px; color: #555;">고용보험법 제50조 및 별표 1 · 이직 당시 연령과 피보험기간 기준(2019.10.1. 이후 이직자). 피보험기간은 고용보험에 가입된 기간으로, 이전 사업장의 피보험기간도 3년 이내 공백이면 합산됩니다.</p>
+
+<h3>자발적 퇴사라도 인정되는 사유</h3>
+<p>"스스로 그만두면 실업급여는 못 받는다"가 원칙이지만, 고용보험법 시행규칙 별표 2가 정한 <strong>정당한 이직 사유</strong>에 해당하면 수급자격이 제한되지 않습니다. 대표적으로 ▲임금체불·최저임금 미달·근로조건 하향 등이 이직일 전 1년 이내에 2개월 이상 발생 ▲성희롱·성적인 괴롭힘·직장 내 괴롭힘 ▲차별대우 ▲도산·폐업 확실 또는 대량 감원 예정 ▲사업 양도·합병·조직 축소·경영 악화로 인한 권고사직·희망퇴직 ▲사업장 이전·전근·거소 이전으로 통근이 왕복 3시간 이상 곤란 ▲부모·동거 친족 간병 30일 이상(휴가·휴직 불허) ▲질병·부상으로 업무 수행 곤란(의사 소견) ▲임신·출산·8세 이하 자녀 육아(휴가·휴직 불허) ▲정년 도래·계약기간 만료 등이 있습니다. 해당되면 이직확인서·진단서·급여명세서 등 <strong>객관적 증빙</strong>을 챙기세요.</p>
+
+<h3>2027년 개편 논의 — 확정된 것과 아닌 것</h3>
+<p>2027년 실업급여와 관련해 기사에 자주 나오는 내용 중 <strong>아직 법령이 아닌</strong> 것이 많습니다. 2026년 12월 28일 기준으로 정리하면 다음과 같습니다.</p>
+<ul>
+<li><strong>확정</strong>: 2027년 최저임금 10,700원 → 하한액 68,480원(8시간).</li>
+<li><strong>공포 전</strong>: 상한액 연동 시행령 개정안(2027년 상한 약 70,568원).</li>
+<li><strong>국회 심의 중</strong>: 구직급여 주 6일 지급 법안(2026년 11월 30일 소관위 대안가결 → 12월 8일 법사위 수정가결 → 본회의 부의, 부칙상 2027년 4월 1일 시행 예정). 통과 전에는 현행 주 7일 지급입니다.</li>
+<li><strong>입법예고</strong>: 실업급여 보험료율 1.8% → 2.0% 인상안.</li>
+<li><strong>2028년 1월 1일 예정</strong>: 구직급여 산정 기준을 평균임금에서 <strong>보수</strong>로 바꾸는 고용보험법 개정(법률 제21473호, 2028년 1월 1일 이후 이직자부터 적용).</li>
+</ul>
+
+<h2>3. 퇴직금 — DB와 DC, 내 제도부터 확인</h2>
+<h3>공식은 '1일 평균임금 × 30 × 재직일수 ÷ 365'</h3>
+<p>퇴직금은 계속근로기간 1년에 대해 30일분 이상의 평균임금입니다(근로자퇴직급여 보장법 제8조). 1주 평균 소정근로시간이 15시간 미만이거나 계속근로기간이 1년 미만이면 퇴직금 의무가 없습니다.</p>
+<p style="background: #fbf7ec; border-left: 4px solid #c9a227; padding: 14px 16px; font-size: 16px;"><strong>퇴직금 = 1일 평균임금 × 30 × (재직일수 ÷ 365)</strong><br/><span style="font-size: 14px; color: #555;">1일 평균임금 = 퇴직일 이전 3개월 임금총액 ÷ 그 3개월의 총일수 · 평균임금이 통상임금보다 적으면 통상임금 적용(근로기준법 제2조)</span></p>
+<p>예를 들어 월급 300만 원으로 3년(재직일수 1,095일) 근무하고 퇴직 전 3개월(92일) 임금총액이 900만 원이면, 1일 평균임금은 97,826원이고 퇴직금은 <strong>약 880만 원</strong>(97,826 × 30 × 3)입니다.</p>
+
+<h3>퇴직 전 3개월에 상여금·성과급이 들어오면</h3>
+<p>평균임금에 들어가는 3개월은 <strong>퇴직일(마지막 근무일 다음 날) 이전 3개월</strong>입니다. 이 기간에 지급된 상여금·성과급은 임금총액에 포함됩니다. 위 예시에서 12월 성과급 300만 원이 3개월 안에 지급돼 임금총액이 1,200만 원이 되면 1일 평균임금은 130,435원으로 오르고, 퇴직금은 <strong>약 1,174만 원</strong>으로 <strong>293만 원가량</strong> 늘어납니다. 성과급·상여금 지급일이 코앞이라면 지급일 이후로 퇴사일을 잡는 것이 유리한지 확인해 보세요. 반대로 결근·휴직으로 임금이 줄어든 달이 3개월에 끼면 평균임금이 낮아질 수 있습니다.</p>
+
+<h3>DB·DC·퇴직금제도 비교표</h3>
+<table style="border-collapse: collapse; width: 100%; margin: 12px 0 20px; font-size: 14px;">
+<thead>
+<tr style="background-color: #0e1c29; color: #f7de84;">
+<th style="border: 1px solid #c9a227; padding: 9px 7px; text-align: left;">구분</th>
+<th style="border: 1px solid #c9a227; padding: 9px 7px; text-align: left;">퇴직금제도</th>
+<th style="border: 1px solid #c9a227; padding: 9px 7px; text-align: left;">확정급여형(DB)</th>
+<th style="border: 1px solid #c9a227; padding: 9px 7px; text-align: left;">확정기여형(DC)</th>
+</tr>
+</thead>
+<tbody>
+<tr style="background-color: #fbf7ec;">
+<td style="border: 1px solid #ddd; padding: 8px 7px;"><strong>급여 수준</strong></td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">1년당 30일분 평균임금<br/>(퇴직 시점 평균임금)</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">1년당 30일분 평균임금<br/>(퇴직일 기준)</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">매년 연간 임금총액의 1/12 이상<br/>+ 운용 수익(또는 손실)</td>
+</tr>
+<tr>
+<td style="border: 1px solid #ddd; padding: 8px 7px;"><strong>적립·운용 주체</strong></td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">회사 내부 적립</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">회사(사용자)가 운용<br/>수익률 책임도 회사</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;"><strong>근로자 본인</strong>이 운용<br/>수익·손실 모두 본인 몫</td>
+</tr>
+<tr style="background-color: #fbf7ec;">
+<td style="border: 1px solid #ddd; padding: 8px 7px;"><strong>유불리</strong></td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">임금 상승·근속에 비례</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">임금 상승률이 운용수익률보다 높으면 유리</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">운용을 잘하면 유리, 수수료·손실은 본인 부담</td>
+</tr>
+<tr>
+<td style="border: 1px solid #ddd; padding: 8px 7px;"><strong>중도인출</strong></td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">특정 사유만 가능<br/>(주택구입 등)</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">불가</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">무주택 주택구입, 6개월 이상 요양 등<br/>특정 사유만 가능</td>
+</tr>
+<tr style="background-color: #fbf7ec;">
+<td style="border: 1px solid #ddd; padding: 8px 7px;"><strong>퇴사 시</strong></td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">퇴직금을 IRP 계좌로 이전<br/>(55세 이후 퇴직 등 예외)</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">지급사유 발생일부터 14일 내<br/>IRP 계좌로 이전</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">적립금 전액을 IRP로 이전<br/>또는 연금·일시금 수령</td>
+</tr>
+</tbody>
+</table>
+<p><strong>내 제도 확인은 1분이면 됩니다.</strong> 회사는 DB·DC 가입자에게 매년 1회 이상 제도 교육을 해야 하므로(퇴직급여법 제32조), 사내 공지·규약·급여명세서에서 "확정급여형(DB)"인지 "확정기여형(DC)"인지 확인하세요. DC라면 <strong>매년 연간 임금총액의 1/12 이상</strong>이 내 퇴직연금 계좌에 들어왔는지(금융감독원 통합연금포털 '내연금조회' 또는 퇴직연금사업자 앱) 확인하는 것이 좋습니다. DC 가입자는 반기마다 1회 이상 운용방법을 바꿀 수 있고, 디폴트옵션(사전지정운용)이 설정된 사업장에서는 미선택 시 디폴트옵션으로 운용됩니다.</p>
+
+<h3>14일 지급 기한·IRP 이전·지연이자</h3>
+<p>퇴직금은 지급사유가 발생한 날부터 <strong>14일 이내</strong>에 지급해야 합니다(특별한 사정이 있으면 당사자 합의로 연장 가능). 2021년 4월 13일 개정으로 퇴직금은 근로자가 지정한 <strong>개인형퇴직연금(IRP) 계정</strong>으로 이전하는 방법으로 지급해야 합니다(55세 이후 퇴직 등 예외). 퇴사 전에 IRP 계좌를 미리 열어 두면 지급이 빨라집니다. 14일을 넘기면 지연이자(연 20%)와 고용노동부 진정·노동청 신고 대상이 되며, 퇴직금을 받을 권리는 <strong>3년</strong>간 행사하지 않으면 시효로 소멸합니다. IRP로 받으면 퇴직소득세는 바로 매기지 않고 나중에 연금으로 받을 때 과세하는 <strong>과세이연</strong>이 적용됩니다.</p>
+
+<h3>2026년 12월 퇴직연금 개편 논의 — 아직 법 통과 전</h3>
+<p>2026년 12월 16일 국회에서 근로자퇴직급여 보장법 <strong>전부개정안</strong>이 발의돼 12월 23일 입법토론회가 열렸습니다. 퇴직급여제도를 퇴직연금으로 일원화하고, DC·IRP에 <strong>기금형 퇴직연금</strong>을 도입하며, 사외적립 의무화를 2028년 상시 100명 이상 → 2029년 10~99명 → 2030년 10명 미만 사업장 순으로 단계 적용하는 내용입니다. 다만 <strong>법 개정 전</strong>이므로 지금은 현행 제도(DB·DC·퇴직금제도)가 그대로 적용됩니다. 2027년 1월 1일부터는 중소기업퇴직연금기금(푸른씨앗) 가입 대상이 <strong>상시 100명 미만 사업장</strong>으로 넓어지는 것만 이미 확정돼 있습니다.</p>
+
+<h2>4. 연차수당 — '연초 퇴사'가 유리한 경우와 아닌 경우</h2>
+<h3>연차는 며칠 생기나</h3>
+<p>보통 상시 5명 이상 사업장에서 1주 소정근로시간이 15시간 이상인 근로자에게 적용됩니다. 1년 미만 근로자는 1개월 개근 시 1일, 최대 11일이고, 1년간 80% 이상 출근하면 15일이 발생하며, 3년 이상 계속 근로하면 최초 1년을 초과하는 계속근로연수 매 2년마다 1일이 가산됩니다(최대 25일).</p>
+<h3>1년을 딱 채우면 11일, 하루 더 일하면 15일</h3>
+<p>대법원은 1년 기간제 근로계약이 만료된 근로자에게는 최대 11일의 연차가 부여된다고 판단했습니다(대법원 2021년 10월 14일 선고 2021다227100 판결). 15일의 연차는 1년 근로를 마친 <strong>다음 날에도 근로관계가 이어져야</strong> 추가로 발생하므로, 인사팀에 "1년+1일"로 퇴사일을 조정할 수 있는지 먼저 확인해 보세요. 1년을 넘겨 2년 이하로 근무하면 11일과 15일을 합쳐 최대 26일이 됩니다.</p>
+<h3>회계연도 기준 회사라면 1월 초 퇴사가 유리할 수 있다</h3>
+<p>연차 기산일은 입사일이 원칙이지만, 취업규칙으로 <strong>회계연도(1월 1일~12월 31일)</strong> 기준으로 일률 적용할 수 있습니다. 이 경우 2026년에 80% 이상 출근했다면 <strong>2027년 1월 1일에 2027년 연차(예: 15일)</strong>가 발생합니다. 그래서 <strong>1월 초에 퇴사하면 그해 연차 15일을 전부 미사용수당으로 정산</strong>받을 수 있는 경우가 생깁니다. 반대로 12월 말 퇴사하면 2026년 연차만 정산됩니다. 다만 고용노동부 해석은 회계연도 기준이 <strong>입사일 기준보다 근로자에게 불리하지 않아야</strong> 한다는 원칙(근로기준과-5802, 근로개선정책과-5352)이므로, 입사일 기준 연차가 더 많은 회사·입사일이라면 반대로 1월 초 퇴사가 불리할 수 있습니다. 내 회사 연차 기준(입사일/회계연도)과 잔여 연차를 미리 확인하세요.</p>
+<h3>미사용 연차수당 계산법</h3>
+<p>취업규칙에 별도 기준이 없으면 <strong>통상임금</strong>을 기초로 <em>통상시급 × 1일 소정근로시간 × 미사용일수</em>로 계산합니다(대법원 2019년 10월 18일 선고 2018다239110 판결). 월급 300만 원(월 209시간)이면 통상시급은 약 14,354원, 하루치(8시간)는 114,832원, 15일분은 <strong>약 172만 원</strong>입니다.</p>
+<p><strong>꼭 확인할 것</strong>: ① 회사가 <strong>연차 사용촉진</strong> 절차(근로기준법 제61조)를 법대로 밟았다면 미사용 연차의 보상 의무가 면제될 수 있으니, 서면 촉구·사용 시기 지정 통보를 받은 적이 있는지 확인 ② 연차수당 청구권 소멸시효는 3년 ③ 퇴직 시 임금·연차수당 등 금품은 원칙적으로 <strong>퇴직 후 14일 이내</strong>에 정산해야 합니다(근로기준법 제36조).</p>
+
+<h2>5. 건강보험 — 퇴직 후 '임의계속가입' 최대 36개월</h2>
+<h3>대상과 신청 기한</h3>
+<p>퇴직하면 직장가입자 자격을 잃고 지역가입자로 바뀝니다. 이때 <strong>임의계속가입</strong>을 신청하면 최대 <strong>36개월</strong> 동안 종전 직장의 보수월액 수준으로 보험료를 낼 수 있습니다(국민건강보험법 제110조). 대상은 <strong>퇴직 전 18개월 동안 직장가입자 자격 유지기간이 통산 1년(365일) 이상</strong>인 사람(개인사업장 대표자 제외)이고, 신청 기한은 지역가입자가 된 이후 <strong>최초로 고지받은 지역보험료의 납부기한에서 2개월이 지나기 이전</strong>까지입니다.</p>
+<p style="background: #fbf7ec; border-left: 4px solid #c9a227; padding: 14px 16px; font-size: 16px;"><strong>신청 기한 = 첫 지역보험료 고지서 납부기한 + 2개월</strong><br/><span style="font-size: 14px; color: #555;">예: 첫 고지서 납부기한이 2월 10일이면 4월 10일 전까지 신청 · 적용기간은 자격상실일부터 최대 36개월 · 첫 임의계속 보험료를 납부기한부터 2개월 지나도록 안 내면 자격 상실</span></p>
+<h3>보험료는 전액 본인 부담 — 2026년 건강보험료율 7.19%</h3>
+<p>임의계속가입자 보험료는 <strong>퇴직 월을 포함한 최근 12개월간 보수월액의 평균 × 직장가입자 보험료율</strong>(2026년 7.19%, 전년 대비 0.1%p 인상)에 장기요양보험료(2026년 0.9448%)를 더해 계산하며, <strong>전액 본인이 부담</strong>합니다. 직장 다닐 때는 회사와 절반씩 부담했지만(본인 3.595%) 임의계속가입자는 100%를 냅니다. 아래 표는 보수월액별 월 보험료 예시입니다.</p>
+<table style="border-collapse: collapse; width: 100%; margin: 12px 0 20px; font-size: 14px;">
+<thead>
+<tr style="background-color: #0e1c29; color: #f7de84;">
+<th style="border: 1px solid #c9a227; padding: 9px 7px; text-align: left;">최근 12개월 평균 보수월액</th>
+<th style="border: 1px solid #c9a227; padding: 9px 7px; text-align: left;">건강보험료 (7.19%)</th>
+<th style="border: 1px solid #c9a227; padding: 9px 7px; text-align: left;">장기요양보험료 (0.9448%)</th>
+<th style="border: 1px solid #c9a227; padding: 9px 7px; text-align: left;">합계 (전액 본인 부담)</th>
+<th style="border: 1px solid #c9a227; padding: 9px 7px; text-align: left;">재직 때 본인 부담(절반)</th>
+</tr>
+</thead>
+<tbody>
+<tr style="background-color: #fbf7ec;">
+<td style="border: 1px solid #ddd; padding: 8px 7px;">250만 원</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">179,750원</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">23,620원</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;"><strong>203,370원</strong></td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">101,685원</td>
+</tr>
+<tr>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">300만 원</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">215,700원</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">28,344원</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;"><strong>244,044원</strong></td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">122,022원</td>
+</tr>
+<tr style="background-color: #fbf7ec;">
+<td style="border: 1px solid #ddd; padding: 8px 7px;">400만 원</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">287,600원</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">37,792원</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;"><strong>325,392원</strong></td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">162,696원</td>
+</tr>
+<tr>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">500만 원</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">359,500원</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">47,240원</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;"><strong>406,740원</strong></td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">203,370원</td>
+</tr>
+</tbody>
+</table>
+<p>지역가입자 보험료는 <strong>소득월액 × 7.19% + 재산보험료부과점수 × 211.5원</strong>(2026년)으로 매겨집니다. 첫 지역보험료 고지서에 찍힌 금액과 임의계속 보험료를 비교해 <strong>더 적은 쪽</strong>을 선택하면 됩니다. 소득·재산이 적다면 지역보험료가 더 적을 수도 있습니다. 임의계속가입자도 직장가입자처럼 배우자·자녀 등을 피부양자로 등재할 수 있습니다. 신청은 The건강보험 앱, 국민건강보험공단 홈페이지, 지사 방문·팩스·우편, 고객센터(1577-1000)에서 할 수 있습니다.</p>
+<p style="font-size: 13px; color: #555;">참고: 국민연금은 퇴직 후 소득이 없으면 <strong>납부예외</strong>를 신청할 수 있지만, 납부예외 기간은 연금 가입기간에 산입되지 않습니다. 나중에 추납할 수 있는지, 임의가입이 유리한지는 국민연금공단(1355)에 확인하세요.</p>
+
+<h2>6. 손해 안 보는 퇴사일 계산 — 5단계 체크</h2>
+<ol>
+<li><strong>이직일 정하기</strong>: 12월 31일(목)이면 실업급여 하한 66,048원, 1월 4일(월)이면 68,480원. 하루 2,432원 × 소정급여일수(120~270일) = 최대 65만 6,640원 차이.</li>
+<li><strong>근속 1년 경계</strong>: 1년을 딱 채우고 퇴사하면 연차 11일, 1년+1일이면 15일이 추가로 발생할 수 있음.</li>
+<li><strong>상여금·성과급 지급일</strong>: 퇴직일 이전 3개월 안에 들어오는지 확인해 평균임금을 계산.</li>
+<li><strong>DB·DC 확인 + IRP 계좌</strong>: DC면 부담금 납입 확인, 퇴직금 받을 IRP 계좌 미리 개설.</li>
+<li><strong>연차 정산·건강보험</strong>: 회계연도 기준이면 1월 초 퇴사 유리 여부 확인, 첫 지역보험료 납부기한 + 2개월 안에 임의계속가입 신청.</li>
+</ol>
+
+<p>이직·퇴사로 소득이 두 곳에서 발생한 해에는 연말정산 서류도 함께 챙겨야 합니다. 의료비·교육비·기부금처럼 간소화 자료에 잘 안 뜨는 공제 항목은 <a href="https://onebite-briefing.blogspot.com/2026/12/2026-year-end-tax-medical-education-receipts.html" style="color: #8a6d1f; font-weight: bold;">2026 연말정산 의료비·교육비·기부금 세액공제 체크리스트 — 간소화에 안 뜨는 영수증 5가지</a>에서 확인해 보세요.</p>
+
+<h2>7. 자주 묻는 질문 (FAQ)</h2>
+<h3>Q. 12월 31일 퇴사와 1월 4일 퇴사, 실업급여가 얼마나 차이 나나요?</h3>
+<p>1일 8시간 기준으로 12월 31일 이직은 하한 66,048원, 1월 4일 이직은 하한 68,480원으로 <strong>하루 2,432원</strong> 차이입니다. 30일이면 72,960원, 120일이면 291,840원, 270일이면 656,640원 차이입니다. 2027년 1월 1일은 신정 공휴일이고 1월 2~3일이 주말이라, 2027년 기준을 받으려면 1월 4일(월) 이후를 마지막 근무일로 잡아야 합니다.</p>
+<h3>Q. 1월에 신청하면 오르나요?</h3>
+<p>아니요. 기준은 신청일이 아니라 <strong>이직일</strong>입니다. 12월에 이직하고 1월에 신청해도 2026년 최저임금 기준(66,048원)이 적용됩니다. 신청을 미루면 수급기간(이직일 다음 날부터 12개월)만 줄어듭니다.</p>
+<h3>Q. 자발적으로 사직해도 실업급여를 받을 수 있나요?</h3>
+<p>임금체불, 최저임금 미달, 직장 내 괴롭힘·성희롱, 권고사직, 계약기간 만료, 통근 왕복 3시간 이상 곤란, 간병, 질병 등 고용보험법 시행규칙 별표 2의 정당한 이직 사유에 해당하면 받을 수 있습니다. 증빙자료를 준비하고 관할 고용센터에 문의하세요.</p>
+<h3>Q. DB형과 DC형 중 어느 쪽이 유리한가요?</h3>
+<p>정답은 없습니다. <strong>DB형</strong>은 퇴직 시점의 평균임금으로 계산하므로 임금 상승률이 운용수익률보다 높으면 유리합니다. <strong>DC형</strong>은 본인이 운용해 수익률이 높으면 유리하지만 수수료와 손실도 본인 몫이고, 중도인출이 가능한 사유가 있습니다. 회사의 제도는 근로자가 임의로 바꿀 수 없는 경우가 많으니, 내 제도가 무엇인지·DC 부담금이 제대로 들어오는지부터 확인하세요.</p>
+<h3>Q. 퇴직금을 IRP로 받으면 세금은 어떻게 되나요?</h3>
+<p>IRP로 이전하면 퇴직소득세를 바로 내지 않고(과세이연), 나중에 연금으로 받을 때 과세합니다. 55세 이후 연금으로 나눠 받으면 세 부담이 줄어드는 구조이므로, 급하게 쓸 돈이 아니라면 IRP 계좌에서 운용하며 연금 수령을 검토해 보세요.</p>
+<h3>Q. 연차수당은 언제까지 받을 수 있나요?</h3>
+<p>퇴직 시 미사용 연차수당은 원칙적으로 퇴직 후 14일 이내에 정산해야 합니다. 청구권 소멸시효는 3년이지만, 회사가 연차 사용촉진 절차를 법대로 거쳤다면 수당이 지급되지 않을 수 있으니 촉진 통보 여부를 확인하세요.</p>
+<h3>Q. 건강보험 임의계속가입은 언제까지 신청해야 하나요?</h3>
+<p>지역가입자가 된 이후 <strong>최초로 고지받은 지역보험료의 납부기한에서 2개월이 지나기 이전</strong>까지입니다. 예를 들어 첫 고지서 납부기한이 2월 10일이면 4월 10일 전까지 신청해야 합니다. 기한을 넘기면 임의계속가입을 할 수 없습니다.</p>
+<h3>Q. 2027년부터 실업급여 제도가 크게 바뀌나요?</h3>
+<p>확정된 것은 2027년 최저임금 인상에 따른 하한액 68,480원(8시간)뿐입니다. 상한액 연동 시행령은 공포 전이고, 주 6일 지급 법안은 국회 본회의 심의 중, 보험료율 인상은 입법예고 단계입니다. 퇴사 전에 고용24 공지로 다시 확인하세요.</p>
+
+<h2>오늘의 한입 체크</h2>
+<div style="background: #0e1c29; border-radius: 12px; border: 1px solid #c9a227; color: white; margin: 16px 0 24px; padding: 20px 24px;">
+<p style="color: #f7de84; font-size: 13px; font-weight: bold; letter-spacing: 1px; margin: 0px 0px 10px;">TODAY’S CHECKLIST</p>
+<ul style="line-height: 1.9; margin: 0px; padding-left: 20px;">
+<li>☐ 마지막 근무일을 12/31(목)로 할지, 1/4(월) 이후로 할지 정함 — 실업급여 하한 66,048원 vs 68,480원</li>
+<li>☐ 이직일 기준임을 확인 — 신청일·자격상실일이 아님, 이직확인서 이직일과 실제 마지막 근무일 일치</li>
+<li>☐ 피보험단위기간 180일(18개월) 이상·비자발적 이직 등 수급 요건 확인</li>
+<li>☐ 근속 1년 경계면 연차 11일 vs 15일 — 퇴사일 조정 가능한지 인사팀에 확인</li>
+<li>☐ 회계연도 기준 회사면 1월 초 퇴사 시 2027년 연차 정산 여부 확인</li>
+<li>☐ 퇴직 전 3개월 안에 상여금·성과급이 들어오는지 확인</li>
+<li>☐ 내 퇴직급여 제도(DB·DC·퇴직금) 확인 · DC 부담금 연간 임금총액 1/12 이상 납입 확인</li>
+<li>☐ IRP 계좌 미리 개설 — 퇴직금은 14일 이내 IRP로 지급</li>
+<li>☐ 첫 지역보험료 고지서 납부기한 + 2개월 안에 건강보험 임의계속가입 신청</li>
+<li>☐ 2027년 상한액 시행령 공포 여부, 주 6일 지급 법안 통과 여부는 퇴사 전 재확인</li>
+</ul>
+</div>
+
+<div style="background: rgb(247, 222, 132); border-radius: 12px; color: #0e1c29; margin: 28px 0px; padding: 24px; text-align: center;">
+<p style="font-size: 13px; font-weight: bold; letter-spacing: 1px; margin: 0px 0px 6px;">WORK SHEET · $7</p>
+<p style="font-size: 20px; font-weight: bold; margin: 0px 0px 10px;">한입 머니 체크리스트 — 직장인 고정비·절세·연말정산 점검표</p>
+<p style="margin: 0px 0px 16px;">위 퇴사일 체크리스트와 고정비·절세 점검 항목을 표로 정리한 12페이지 워크시트입니다. 퇴직금 3개월 평균임금, 연차수당, 실업급여 예상액을 직접 적어 보며 내 퇴사일을 계산해 보세요.</p>
+<p style="margin: 0px;"><a href="https://solasfactory.gumroad.com/l/exdcfg" style="background: rgb(14, 28, 41); border-radius: 8px; color: #f7de84; display: inline-block; font-weight: bold; padding: 12px 22px; text-decoration: none;">한입 머니 체크리스트 받기 · $7 →</a></p>
+</div>
+<p style="text-align: center; margin: 0 0 18px;"><a href="https://solasfactory.gumroad.com/l/notion-money-tracker" style="color: #8a6d1f; font-weight: bold;">＋ 퇴직금·연차수당·실업급여 예상액과 월급·고정비를 한 화면에, 노션 머니 트래커 · $9 →</a></p>
+<p><em>이 글은 일반적인 노무·보험 정보 정리이며 개별 상담이나 법률 자문이 아닙니다. 2026년 12월 29일 기준 근로기준법, 근로자퇴직급여 보장법(법률 제21475호), 고용보험법(시행 2026.11.27., 법률 제21699호, 2028년 시행분 법률 제21473호) 및 시행령 제68조, 고용노동부 고시 제2026-60호(2027년 최저임금), 국민건강보험법 제110조, 국민건강보험공단 안내를 바탕으로 작성했습니다. 2027년 실업급여 상한액 시행령·주 6일 지급 법안은 공포·통과 전이므로 확정 금액이 아니며, 개인의 수급자격과 최종 지급액은 관할 고용센터·국민건강보험공단이 결정합니다. 퇴사 전에는 최신 공고를 확인하시길 권장합니다.</em></p>
+<p>© 2026 한입 브리핑</p>
