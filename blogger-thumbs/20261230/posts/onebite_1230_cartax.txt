@@ -1,0 +1,336 @@
+<div class="separator" style="clear: both; text-align: center;"><a href="https://sns-factory96.github.io/blogger-thumbs/20261230/onebite_1230_cartax_thumb.png" style="display: block; padding: 1em 0; text-align: center;"><img alt="2027년 1월 자동차세 연납 신청·할인율·카드 혜택 계산법 — 공제 마감일과 납부 전 체크리스트" border="0" data-original-height="675" data-original-width="1200" src="https://sns-factory96.github.io/blogger-thumbs/20261230/onebite_1230_cartax_thumb.png" width="600"/></a></div>
+<p>2026년 12월 30일 수요일. 매년 1월이면 “자동차세 연납하면 5% 할인된다”는 말이 돌지만, 막상 위택스에서 계산된 금액을 보면 연세액의 <strong>약 4.58%</strong>만 빠져 있습니다. 10% 할인이라는 말도 있습니다. 셋 다 틀리지 않았지만 그대로 믿으면 내 차 절약액을 잘못 계산합니다. 결론부터 정리하면 2027년 1월 연납의 법정 이자율은 <strong>연 5%</strong>(지방세법 시행령 제125조 제6항), 공제 대상은 <strong>2월 1일~12월 31일 334일분</strong>, 그래서 연세액 대비 실제 공제율은 <strong>약 4.58%</strong>입니다. 신청·납부 기간은 <strong>2027년 1월 16일(토)~2월 1일(월)</strong>입니다.</p>
+<p>오늘은 지방세법 제128조 제3항·같은 법 시행령 제125조(대통령령 제36878호, 2026년 12월 3일 시행), 지방세기본법 제24조 제1항, 지방세법 제127조·제151조(지방교육세 30%)를 대조해, <strong>2027년 1월 자동차세 연납의 공제율·마감일·배기량별 계산 예시·위택스 신청 경로·카드 납부 혜택과 주의사항</strong>을 한 번에 정리했습니다.</p>
+
+<h2>1. 2027년 1월 자동차세 연납 한눈에 보기</h2>
+<table style="border-collapse: collapse; width: 100%; margin: 12px 0 20px; font-size: 14px;">
+<thead>
+<tr style="background-color: #0e1c29; color: #f7de84;">
+<th style="border: 1px solid #c9a227; padding: 9px 7px; text-align: left;">구분</th>
+<th style="border: 1px solid #c9a227; padding: 9px 7px; text-align: left;">2027년 1월 연납 기준</th>
+<th style="border: 1px solid #c9a227; padding: 9px 7px; text-align: left;">근거·메모</th>
+</tr>
+</thead>
+<tbody>
+<tr style="background-color: #fbf7ec;">
+<td style="border: 1px solid #ddd; padding: 8px 7px;"><strong>신청·납부 기간</strong></td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;"><strong>2027년 1월 16일(토) ~ 2월 1일(월)</strong></td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">법정 기간 1월 16일~31일, 1월 31일이 일요일이라 기한 이월(지방세기본법 제24조 제1항)</td>
+</tr>
+<tr>
+<td style="border: 1px solid #ddd; padding: 8px 7px;"><strong>법정 이자율</strong></td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;"><strong>연 5%</strong> (공제 한도 10% 이내)</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">지방세법 제128조 제3항 · 시행령 제125조 제6항(2024년 말 개정으로 5% 고정)</td>
+</tr>
+<tr style="background-color: #fbf7ec;">
+<td style="border: 1px solid #ddd; padding: 8px 7px;"><strong>공제 대상 기간</strong></td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">2월 1일 ~ 12월 31일, <strong>334일분</strong></td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">이미 지난 1월분(31일)은 공제 제외 · 2027년은 평년 365일</td>
+</tr>
+<tr>
+<td style="border: 1px solid #ddd; padding: 8px 7px;"><strong>실제 공제율</strong></td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;"><strong>연세액 대비 약 4.58%</strong> (334÷365×5% = 4.575%)</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">지자체 안내는 4.57%·약 4.6%로 표기하기도 함(반올림·절사 차이)</td>
+</tr>
+<tr style="background-color: #fbf7ec;">
+<td style="border: 1px solid #ddd; padding: 8px 7px;"><strong>대상 차량</strong></td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">자동차세 납부 의무가 있는 차량 소유자(개인·법인, 소득·재산 기준 없음)</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">연세액 10만 원 이하 차량은 6월 일괄 부과 대상일 수 있음</td>
+</tr>
+<tr>
+<td style="border: 1px solid #ddd; padding: 8px 7px;"><strong>신청처</strong></td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">위택스(wetax.go.kr)·스마트위택스 / 서울 등록 차량은 이택스(etax.seoul.go.kr)·STAX</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">시·군·구청 세무과 방문·유선 신청도 가능</td>
+</tr>
+<tr style="background-color: #fbf7ec;">
+<td style="border: 1px solid #ddd; padding: 8px 7px;"><strong>납부 방법</strong></td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">신청 후 같은 기간 안에 카드·계좌이체·간편결제로 <strong>직접 납부</strong></td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">자동이체 불가 · 신청만 하고 미납하면 6월·12월 정기분으로 부과</td>
+</tr>
+<tr>
+<td style="border: 1px solid #ddd; padding: 8px 7px;"><strong>기존 연납자</strong></td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">2026년에 연납한 차량은 1월 중 연납 고지서·납부서가 자동 발송</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">처음 신청하거나 차량을 바꿨다면 1월 16일 이후 직접 신청</td>
+</tr>
+</tbody>
+</table>
+<p style="font-size: 13px; color: #555;">※ 2026년 1월에는 행정안전부가 신청·납부 기한을 2월 4일(수)까지 연장 운영한 사례가 있습니다. 2027년 실제 운영 기간과 마감 시각은 1월 초 위택스 공지와 관할 시·군·구 안내에서 한 번 더 확인하세요.</p>
+
+<h2>2. “5% 할인”이 실제로는 4.58%가 되는 이유</h2>
+<p>자동차세는 원래 6월(1~6월분)과 12월(7~12월분)에 절반씩 냅니다. 연납은 <strong>1월·3월·6월·9월의 16일부터 말일까지</strong> 아직 오지 않은 기간의 세액을 미리 내고 그 기간에 해당하는 세액의 이자를 공제받는 제도입니다(지방세법 제128조 제3항). 법에 적힌 100분의 10은 할인율이 아니라 <strong>공제 한도(상한)</strong>이고, 실제 숫자는 시행령이 정한 <strong>이자율 연 5%</strong>입니다.</p>
+<p style="background: #fbf7ec; border-left: 4px solid #c9a227; padding: 14px 16px; font-size: 16px;"><strong>1월 연납 공제액 = 연세액 × (334일 ÷ 365일) × 5%</strong><br/><span style="font-size: 14px; color: #555;">334일 = 납부기한 다음 날인 2월 1일부터 12월 31일까지 · 334÷365×5% = 4.5753%, 즉 연세액의 약 4.58%</span></p>
+<p>5%를 연세액 전체에 곱하지 않는 이유는 간단합니다. 1월에 내더라도 이미 지나간 <strong>1월분(31일)은 공제 대상에서 빠지기</strong> 때문입니다. 그래서 “5% 할인”이라는 안내와 고지서의 실제 공제액이 어긋나 보입니다. 지방자치단체마다 소수점 표기가 조금씩 달라 4.57%(절사)·약 4.6%(반올림)로 적기도 하지만, 법령대로 계산하면 <strong>4.58%</strong>입니다.</p>
+<table style="border-collapse: collapse; width: 100%; margin: 12px 0 20px; font-size: 14px;">
+<thead>
+<tr style="background-color: #0e1c29; color: #f7de84;">
+<th style="border: 1px solid #c9a227; padding: 9px 7px; text-align: left;">신청·납부 기간</th>
+<th style="border: 1px solid #c9a227; padding: 9px 7px; text-align: left;">공제 대상</th>
+<th style="border: 1px solid #c9a227; padding: 9px 7px; text-align: left;">계산식</th>
+<th style="border: 1px solid #c9a227; padding: 9px 7px; text-align: left;">연세액 대비 실제 공제율</th>
+</tr>
+</thead>
+<tbody>
+<tr style="background-color: #fbf7ec;">
+<td style="border: 1px solid #ddd; padding: 8px 7px;"><strong>1월 16일 ~ 31일</strong> (2027년은 2월 1일까지)</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">2월 1일 ~ 12월 31일 (334일)</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">연세액 × 334 ÷ 365 × 5%</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;"><strong>약 4.58%</strong></td>
+</tr>
+<tr>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">3월 16일 ~ 31일</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">4월 1일 ~ 12월 31일 (275일)</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">연세액 × 275 ÷ 365 × 5%</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">약 3.77%</td>
+</tr>
+<tr style="background-color: #fbf7ec;">
+<td style="border: 1px solid #ddd; padding: 8px 7px;">6월 16일 ~ 30일</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">제2기분(7~12월분) 세액</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">제2기분 세액 × 5%</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">약 2.50%</td>
+</tr>
+<tr>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">9월 16일 ~ 30일</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">제2기분 중 10~12월분 (92일)</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">제2기분 세액 × 92 ÷ 184 × 5%</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">약 1.25%</td>
+</tr>
+</tbody>
+</table>
+<p><strong>1월과 9월은 공제액이 약 3.7배 차이</strong>입니다. 같은 5%라도 “얼마나 남은 기간에 붙느냐”가 다르기 때문입니다. 6월·9월 연납은 상반기 세금을 따로 내야 하고 하반기분(제2기분)만 미리 내는 것이라 공제 폭이 확 줄어듭니다.</p>
+
+<h2>3. 내 차 1월 연납 절약액 — 배기량·차령별 계산 예시</h2>
+<h3>계산 공식 3단계</h3>
+<ol>
+<li><strong>자동차세 본세 구하기</strong>: 비영업용 승용차는 배기량 × cc당 세율입니다. 1,000cc 이하 <strong>80원</strong>, 1,000cc 초과~1,600cc 이하 <strong>140원</strong>, 1,600cc 초과 <strong>200원</strong>(지방세법 제127조 제1항). 차령 3년 이상부터는 매년 5%씩, 최대 50%까지 경감됩니다(12년 이상은 12년으로 계산).</li>
+<li><strong>지방교육세 더하기</strong>: 자동차세액의 <strong>30%</strong>가 지방교육세로 함께 붙습니다(지방세법 제151조 제1항 제7호).</li>
+<li><strong>1월 공제액 빼기</strong>: 본세 × 334 ÷ 365 × 5%. 자동차세가 줄면 지방교육세도 줄어든 자동차세액의 30%로 다시 매겨지므로, <strong>고지서 총액 기준 절약액은 공제액의 약 1.3배</strong>가 됩니다.</li>
+</ol>
+<table style="border-collapse: collapse; width: 100%; margin: 12px 0 20px; font-size: 14px;">
+<thead>
+<tr style="background-color: #0e1c29; color: #f7de84;">
+<th style="border: 1px solid #c9a227; padding: 9px 7px; text-align: left;">차량 예시 (비영업용 승용)</th>
+<th style="border: 1px solid #c9a227; padding: 9px 7px; text-align: left;">자동차세 본세</th>
+<th style="border: 1px solid #c9a227; padding: 9px 7px; text-align: left;">지방교육세(30%)</th>
+<th style="border: 1px solid #c9a227; padding: 9px 7px; text-align: left;">연세액 합계</th>
+<th style="border: 1px solid #c9a227; padding: 9px 7px; text-align: left;">1월 연납 절약액(약)</th>
+<th style="border: 1px solid #c9a227; padding: 9px 7px; text-align: left;">연납 납부액(약)</th>
+</tr>
+</thead>
+<tbody>
+<tr style="background-color: #fbf7ec;">
+<td style="border: 1px solid #ddd; padding: 8px 7px;">경차 998cc · 신차</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">79,840원</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">23,952원</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">103,792원</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">약 4,750원</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">약 99,050원</td>
+</tr>
+<tr>
+<td style="border: 1px solid #ddd; padding: 8px 7px;"><strong>준중형 1,598cc · 신차</strong></td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">223,720원</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">67,116원</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;"><strong>290,836원</strong></td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;"><strong>약 13,300원</strong></td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">약 277,540원</td>
+</tr>
+<tr style="background-color: #fbf7ec;">
+<td style="border: 1px solid #ddd; padding: 8px 7px;"><strong>중형 1,998cc · 신차</strong></td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">399,600원</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">119,880원</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;"><strong>519,480원</strong></td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;"><strong>약 23,800원</strong></td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">약 495,720원</td>
+</tr>
+<tr>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">중형 1,998cc · 5년차(15% 경감)</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">339,660원</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">101,898원</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">441,558원</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">약 20,200원</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">약 421,360원</td>
+</tr>
+<tr style="background-color: #fbf7ec;">
+<td style="border: 1px solid #ddd; padding: 8px 7px;">대형 2,497cc · 8년차(30% 경감)</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">349,580원</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">104,874원</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">454,454원</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">약 20,800원</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">약 433,660원</td>
+</tr>
+<tr>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">대형 3,342cc · 신차</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">668,400원</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">200,520원</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">868,920원</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">약 39,750원</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">약 829,170원</td>
+</tr>
+<tr style="background-color: #fbf7ec;">
+<td style="border: 1px solid #ddd; padding: 8px 7px;">전기차 (연 10만 원 정액)</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">100,000원</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">30,000원</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">130,000원</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">약 5,940원</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">약 124,060원</td>
+</tr>
+</tbody>
+</table>
+<p style="font-size: 13px; color: #555;">※ 10원 미만은 버리고 계산한 참고 금액입니다. 지자체 전산 처리와 조례에 따른 세율 조정(표준세율의 50% 범위), 감면(장애인·국가유공자·경차 등)에 따라 수십 원~수만 원 차이가 날 수 있으니 실제 금액은 위택스 신고 화면과 고지서를 기준으로 하세요.</p>
+<h3>예시로 따라가 보기 — 아반떼급 1,598cc 신차</h3>
+<p>1,598cc × 140원 = <strong>223,720원</strong>(본세). 지방교육세 30%는 67,116원, 고지서 연세액은 290,836원입니다. 1월 연납 공제액은 223,720원 × 334 ÷ 365 × 5% = 10,230원, 줄어든 본세에 맞춰 지방교육세도 10,230원 × 30% = 3,069원 줄어듭니다. 합치면 <strong>약 13,300원 절약</strong>, 내는 돈은 약 277,540원입니다. 같은 차라도 차령이 5년이면 15% 경감돼 절약액이 약 9,100원으로 줄어듭니다. <strong>오래된 차일수록 연납 이득이 작아진다</strong>는 점을 기억하세요.</p>
+<p style="font-size: 13px; color: #555;">전기·수소차는 배기량이 없어 ‘그 밖의 승용자동차’로 연 10만 원 정액 과세입니다(지방세법 제127조 제1항 제3호). 여기에 지방교육세 3만 원이 붙어 연 13만 원이고, 1월 연납 절약액은 약 5,940원입니다.</p>
+
+<h2>4. 위택스·이택스 신청 방법 — 6단계</h2>
+<p>서울 외 지역(인천·경기 포함)에 등록된 차량은 <strong>위택스(wetax.go.kr)</strong> 또는 <strong>스마트위택스 앱</strong>, 서울에 등록된 차량은 <strong>서울시 이택스(etax.seoul.go.kr)</strong> 또는 <strong>STAX 앱</strong>에서 신청합니다. 1월 연납 기간에는 위택스에서 서울 차량 신청이 제한될 수 있으니 서울 차량은 이택스를 쓰세요.</p>
+<table style="border-collapse: collapse; width: 100%; margin: 12px 0 20px; font-size: 14px;">
+<thead>
+<tr style="background-color: #0e1c29; color: #f7de84;">
+<th style="border: 1px solid #c9a227; padding: 9px 7px; text-align: left;">단계</th>
+<th style="border: 1px solid #c9a227; padding: 9px 7px; text-align: left;">할 일</th>
+<th style="border: 1px solid #c9a227; padding: 9px 7px; text-align: left;">화면·메뉴·주의</th>
+</tr>
+</thead>
+<tbody>
+<tr style="background-color: #fbf7ec;">
+<td style="border: 1px solid #ddd; padding: 8px 7px;"><strong>1</strong></td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">위택스·스마트위택스 접속</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">1월 16일 이전에는 신청 화면이 열리지 않음</td>
+</tr>
+<tr>
+<td style="border: 1px solid #ddd; padding: 8px 7px;"><strong>2</strong></td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">본인 인증 로그인</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">공동인증서·금융인증서·간편인증(카카오·네이버·토스·PASS 등) · 비회원 신청 가능</td>
+</tr>
+<tr style="background-color: #fbf7ec;">
+<td style="border: 1px solid #ddd; padding: 8px 7px;"><strong>3</strong></td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">메뉴 진입</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">[신청] → [연세액 납부] → [자동차세] → [연세액납부 신청] (환경개선부담금용 ‘연납 신청’과 구분)</td>
+</tr>
+<tr>
+<td style="border: 1px solid #ddd; padding: 8px 7px;"><strong>4</strong></td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">차량 선택·금액 확인</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">차량번호 조회 → 공제 반영 세액 확인 · 환급계좌는 선택 입력(미리 넣어 두면 환급이 편함)</td>
+</tr>
+<tr style="background-color: #fbf7ec;">
+<td style="border: 1px solid #ddd; padding: 8px 7px;"><strong>5</strong></td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">신청 후 <strong>직접 납부</strong></td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">신용·체크카드, 계좌이체, 간편결제 중 선택 · 자동이체는 적용되지 않음</td>
+</tr>
+<tr>
+<td style="border: 1px solid #ddd; padding: 8px 7px;"><strong>6</strong></td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">납부 완료 확인</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">[연세액납부 신청내역]에서 ‘납부 완료’와 전자납부번호 확인 · 전자영수증 저장</td>
+</tr>
+</tbody>
+</table>
+<p><strong>신청만 하고 기한 안에 납부하지 않으면</strong> 연납 공제는 적용되지 않고 6월·12월 정기분으로 다시 부과됩니다. 가산세가 붙지는 않지만, 신청해 둔 줄 알고 기한을 넘기면 그만큼 이득을 못 봅니다. 평소 자동이체로 자동차세를 내던 분도 연납은 자동이체가 되지 않으니 <strong>직접 납부</strong>해야 합니다. 온라인이 어려우면 관할 시·군·구청 세무과에 전화해 가상계좌를 받아 입금할 수도 있습니다.</p>
+
+<h2>5. 카드 혜택 체크 — “카드로 내면 더 이득”일까?</h2>
+<p>결론부터 말하면 <strong>자동차세 카드 납부만으로 확정되는 혜택은 거의 없고</strong>, 연납 공제 4.58%가 사실상 유일한 확정 이득입니다. 카드사별 이벤트나 청구할인은 시기·카드마다 달라 단정할 수 없으므로 아래 원칙만 확인하고, 구체적인 혜택은 쓰는 카드사 공지에서 확인하세요(2026년 12월 기준).</p>
+<table style="border-collapse: collapse; width: 100%; margin: 12px 0 20px; font-size: 14px;">
+<thead>
+<tr style="background-color: #0e1c29; color: #f7de84;">
+<th style="border: 1px solid #c9a227; padding: 9px 7px; text-align: left;">항목</th>
+<th style="border: 1px solid #c9a227; padding: 9px 7px; text-align: left;">지방세(자동차세) 카드 납부</th>
+<th style="border: 1px solid #c9a227; padding: 9px 7px; text-align: left;">메모</th>
+</tr>
+</thead>
+<tbody>
+<tr style="background-color: #fbf7ec;">
+<td style="border: 1px solid #ddd; padding: 8px 7px;"><strong>납부 대행수수료</strong></td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;"><strong>0원</strong> (지자체 부담)</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">신용·체크카드 모두 납세자 부담 없음 · 국세(신용 0.7%·체크 0.4%)와 다름</td>
+</tr>
+<tr>
+<td style="border: 1px solid #ddd; padding: 8px 7px;"><strong>신용카드 소득공제</strong></td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;"><strong>제외</strong></td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">국세·지방세는 연말정산 신용카드 등 사용금액에서 빠짐(조세특례제한법 제126조의2 제4항·시행령 제121조의2 제6항)</td>
+</tr>
+<tr style="background-color: #fbf7ec;">
+<td style="border: 1px solid #ddd; padding: 8px 7px;"><strong>포인트·마일리지 적립</strong></td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">일반적으로 <strong>적립 불가</strong></td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">카드사 안내상 지방세 납부액은 상품 포인트·마일리지 적립 제외 · 카드사별 상이</td>
+</tr>
+<tr>
+<td style="border: 1px solid #ddd; padding: 8px 7px;"><strong>전월 실적</strong></td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">대부분 <strong>실적 제외</strong></td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">실적을 채우려면 상품설명서에서 ‘세금 납부 실적 인정’ 여부 확인</td>
+</tr>
+<tr style="background-color: #fbf7ec;">
+<td style="border: 1px solid #ddd; padding: 8px 7px;"><strong>무이자 할부·청구할인</strong></td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">카드사·행사별 <strong>상이</strong></td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">2026년 12월 기준 자동차세 전용 확정 혜택 없음 · 카드사 공지 확인</td>
+</tr>
+<tr>
+<td style="border: 1px solid #ddd; padding: 8px 7px;"><strong>자동납부(자동이체)</strong></td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">연납에는 <strong>적용 안 됨</strong></td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">카드 자동납부는 정기분(6월·12월 등)에만 · 연납은 직접 결제</td>
+</tr>
+<tr style="background-color: #fbf7ec;">
+<td style="border: 1px solid #ddd; padding: 8px 7px;"><strong>결제 가능 시간·취소</strong></td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">위택스 07:00~23:30 전후(사이트 안내 확인)</td>
+<td style="border: 1px solid #ddd; padding: 8px 7px;">결제 후 취소 불가 · 본인 명의 카드만 · 마감일 밤은 피해 미리 납부</td>
+</tr>
+</tbody>
+</table>
+<p>정리하면 <strong>카드 포인트를 노리고 연납을 선택할 이유는 없고</strong>, “연납 공제 4.58%를 확정으로 받는다”는 목적에서 카드·계좌 중 편한 수단을 고르면 됩니다. 다만 카드 결제 시 <strong>무이자 할부</strong>가 되면 현금 흐름이 나아지는데, 할부 개월·무이자 조건은 카드사마다 다르고 자동차세 연납은 결제 취소가 안 되니 결제 전 카드사 앱에서 확인하세요. 카드 실적·포인트를 기준으로 카드를 고르는 분이라면, 자동차보험 갱신 특약과 함께 카드 혜택을 비교해 보는 것도 좋습니다. 자동차보험 편은 <a href="https://onebite-briefing.blogspot.com/2026/12/2026-auto-insurance-renewal-discount-guide.html" style="color: #8a6d1f; font-weight: bold;">2026 자동차보험 갱신 전 특약 5가지 — 마일리지·블랙박스·티맵 할인으로 연 20만 원 아끼는 법</a>에서 확인할 수 있습니다.</p>
+
+<h2>6. 놓치기 쉬운 5가지</h2>
+<ol>
+<li><strong>마감일은 1월 31일이 아니라 2월 1일(월)</strong>: 2027년 1월 31일이 일요일이라 지방세기본법 제24조 제1항에 따라 다음 날로 넘어갑니다. 공제 일수는 1월 31일 다음 날부터 세는 334일 기준으로 안내돼요. 다만 지자체 화면의 실제 기한을 확인하세요.</li>
+<li><strong>“10% 할인”은 옛말·상한 문구</strong>: 지방세법 제128조 제3항의 100분의 10은 공제 한도이고, 실제 이자율은 시행령 제125조 제6항의 5%입니다. 연세액 전체에 5%가 붙는 것도 아니어서 1월 실제 공제율은 약 4.58%입니다.</li>
+<li><strong>지방교육세도 함께 줄어든다</strong>: 고지서에서 자동차세 본세만 보고 계산하면 절약액을 30% 적게 잡습니다. 본세 공제액의 1.3배가 고지서 총액 기준 절약액입니다.</li>
+<li><strong>연세액 10만 원 이하 차량</strong>: 지방세법 제128조 제4항에 따라 6월 제1기분 부과 때 전액 일괄 부과될 수 있어 1월 연납 화면에 뜨지 않을 수 있습니다. 위택스에서 조회해 보세요.</li>
+<li><strong>연납 후 차를 팔거나 폐차하면 환급</strong>: 소유권 이전·말소 후 남은 기간에 해당하는 세액은 일할 계산해 돌려받습니다(지방세법 제130조 제3항). 일할계산 신청서(지방세법 시행규칙 별지 제72호서식)에 소유권 변동 증빙을 첨부해 신청하거나, 양도인이 동의하면 양수인에게 연납이 승계됩니다.</li>
+</ol>
+
+<h2>7. 1월을 놓쳤다면 — 3월·6월·9월 창구</h2>
+<p>1월을 놓쳐도 한 해가 끝난 건 아닙니다. 다만 공제율이 1월 4.58% → 3월 3.77% → 6월 2.50% → 9월 1.25%로 줄어듭니다. 1월 연납을 못 했다면 <strong>3월 16~31일 창구</strong>가 차선책이고, 6월·9월은 하반기분만 대상이라 금액이 적은 경차는 체감이 거의 없습니다. 3월 연납도 3월 31일이 지나면 마감되니 미리 알림을 걸어 두세요.</p>
+<p>절약은 자동차세 한 항목만으로 끝나지 않습니다. 통신비·구독료·배달비·공과금처럼 매달 새는 고정비를 함께 줄이면 연납 절약액보다 훨씬 큰 차이를 만들 수 있습니다. <a href="https://onebite-briefing.blogspot.com/2026/12/cut-living-costs-20-checklist.html" style="color: #8a6d1f; font-weight: bold;">생활비 아끼는 20가지 체크리스트 — 배달비·공과금·통신비·장보기까지</a>를 1월 연납과 함께 점검해 보세요.</p>
+
+<h2>8. 자주 묻는 질문 (FAQ)</h2>
+<h3>Q. 2027년 1월 자동차세 연납 마감일은 언제인가요?</h3>
+<p>법정 신청·납부 기간은 2027년 1월 16일(토)부터 1월 31일(일)까지이고, 1월 31일이 일요일이라 지방세기본법 제24조 제1항에 따라 <strong>2027년 2월 1일(월)</strong>까지입니다. 2026년 1월에는 2월 4일까지 연장 운영된 사례가 있으니 1월 초 위택스 공지로 실제 기한을 확인하세요.</p>
+<h3>Q. 5% 할인이 아니라 4.58%인 이유가 뭔가요?</h3>
+<p>법정 이자율 5%가 연세액 전체가 아니라 <strong>납부기한 다음 날부터 12월 31일까지 남은 기간(334일)의 세액</strong>에만 적용되기 때문입니다. 334÷365×5% = 4.5753%로 약 4.58%입니다. 여기에 지방교육세 30%도 같은 비율로 함께 줄어듭니다.</p>
+<h3>Q. 신청만 하고 납부를 안 하면 어떻게 되나요?</h3>
+<p>연납 공제는 적용되지 않고 6월·12월 정기분으로 부과됩니다. 별도 가산세는 없지만, 기한 안에 납부하지 않으면 연납 이득을 못 봅니다. 자동이체를 걸어 두었어도 연납은 자동이체가 안 되므로 직접 납부해야 합니다.</p>
+<h3>Q. 서울에 등록한 차인데 위택스에서 신청이 안 됩니다.</h3>
+<p>서울 등록 차량은 1월 연납 기간에 위택스 신청이 제한될 수 있습니다. <strong>서울시 이택스(etax.seoul.go.kr)</strong> 또는 <strong>STAX 앱</strong>에서 신고납부 → 자동차세 연납으로 신청하세요.</p>
+<h3>Q. 전기차도 연납이 되나요?</h3>
+<p>됩니다. 전기·수소차는 배기량과 관계없이 자동차세 연 10만 원 정액에 지방교육세 3만 원이 붙어 연 13만 원이고, 1월 연납 시 약 5,940원을 아낄 수 있습니다.</p>
+<h3>Q. 차령이 오래된 차는 연납이 손해인가요?</h3>
+<p>손해는 아닙니다. 다만 차령 3년 이상부터 매년 5%(최대 50%) 경감돼 본세 자체가 줄기 때문에, 공제액도 함께 줄어듭니다. 예를 들어 1,998cc 5년차는 신차 대비 절약액이 약 23,800원에서 약 20,200원으로 줄어듭니다.</p>
+<h3>Q. 연납한 뒤 차를 팔면 환급받나요?</h3>
+<p>네. 소유권 이전등록일 또는 말소등록일 이후 남은 기간에 해당하는 세액을 일할 계산해 환급합니다. 일할계산 신청서에 소유권 변동 증빙을 첨부해 제출하거나, 양도인이 동의하면 양수인에게 연납이 승계됩니다.</p>
+<h3>Q. 카드로 내면 포인트·소득공제 혜택이 있나요?</h3>
+<p>지방세 카드 납부는 대행수수료 0원이지만, 신용카드 소득공제 대상에서 제외되고 대부분 카드 포인트·전월 실적에서도 빠집니다. 무이자 할부·청구할인은 카드사별로 다르므로 쓰는 카드사 공지에서 확인하세요(2026년 12월 기준 확정 혜택 없음).</p>
+<h3>Q. 1월을 놓치면 3월에 내는 게 나은가요?</h3>
+<p>1월이 가장 이득이고, 놓쳤다면 3월(약 3.77%)이 차선입니다. 6월(2.50%)·9월(1.25%)은 하반기분만 대상이라 공제액이 크게 줄어듭니다.</p>
+
+<h2>오늘의 한입 체크</h2>
+<div style="background: #0e1c29; border-radius: 12px; border: 1px solid #c9a227; color: white; margin: 16px 0 24px; padding: 20px 24px;">
+<p style="color: #f7de84; font-size: 13px; font-weight: bold; letter-spacing: 1px; margin: 0px 0px 10px;">TODAY’S CHECKLIST</p>
+<ul style="line-height: 1.9; margin: 0px; padding-left: 20px;">
+<li>☐ 내 차 등록지 확인 — 서울이면 이택스·STAX, 그 외는 위택스·스마트위택스</li>
+<li>☐ 고지서·위택스에서 내 차 연세액(본세+지방교육세) 확인</li>
+<li>☐ 1월 16일(토)~2월 1일(월) 신청 알림 걸기 — 1월 31일은 일요일</li>
+<li>☐ 배기량·차령 경감 반영해 예상 절약액 계산(연세액의 약 4.58%)</li>
+<li>☐ 위택스 [신청] → [연세액 납부] → [자동차세] → [연세액납부 신청]</li>
+<li>☐ 신청 후 기한 안에 카드·계좌이체로 직접 납부(자동이체 불가)</li>
+<li>☐ 납부 완료·전자납부번호·전자영수증 확인</li>
+<li>☐ 카드 포인트·소득공제는 제외, 무이자 할부는 카드사 공지 확인</li>
+<li>☐ 1월을 놓쳤다면 3월 16~31일 창구 알림(약 3.77%)</li>
+<li>☐ 차를 팔거나 폐차할 땐 일할계산 환급 신청</li>
+</ul>
+</div>
+
+<div style="background: rgb(247, 222, 132); border-radius: 12px; color: #0e1c29; margin: 28px 0px; padding: 24px; text-align: center;">
+<p style="font-size: 13px; font-weight: bold; letter-spacing: 1px; margin: 0px 0px 6px;">WORK SHEET · $7</p>
+<p style="font-size: 20px; font-weight: bold; margin: 0px 0px 10px;">한입 머니 체크리스트 — 직장인 고정비·절세·연말정산 점검표</p>
+<p style="margin: 0px 0px 16px;">자동차세 연납·자동차보험·통신비·구독료까지 새는 돈을 한 장씩 점검하는 12페이지 워크시트입니다. 내 차 연세액과 예상 절약액을 직접 적어 보며 1월 절세 일정을 정리해 보세요.</p>
+<p style="margin: 0px;"><a href="https://solasfactory.gumroad.com/l/exdcfg" style="background: rgb(14, 28, 41); border-radius: 8px; color: #f7de84; display: inline-block; font-weight: bold; padding: 12px 22px; text-decoration: none;">한입 머니 체크리스트 받기 · $7 →</a></p>
+</div>
+<p style="text-align: center; margin: 0 0 18px;"><a href="https://solasfactory.gumroad.com/l/notion-money-tracker" style="color: #8a6d1f; font-weight: bold;">＋ 자동차세·보험료·고정비 납부 일정과 월급을 한 화면에, 올인원 머니 노션 트래커 · $9 →</a></p>
+<p><em>이 글은 일반적인 세무·금융 정보 정리이며 개별 세무 상담이 아닙니다. 2026년 12월 30일 기준 지방세법(시행 2026. 7. 1., 법률 제21308호) 제127조·제128조·제130조·제151조, 지방세법 시행령(시행 2026. 12. 3., 대통령령 제36878호) 제125조, 지방세기본법 제24조, 조세특례제한법 제126조의2 및 같은 법 시행령 제121조의2, 행정안전부·지방자치단체 연납 안내를 바탕으로 작성했습니다. 2027년 1월 연납 운영 기간과 실제 공제액은 관할 지자체·위택스 신고 화면·고지서가 최종 기준입니다.</em></p>
+<p>© 2026 한입 브리핑</p>
