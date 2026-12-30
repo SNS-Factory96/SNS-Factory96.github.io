@@ -1,0 +1,215 @@
+<div class="separator" style="clear: both; text-align: center;"><a href="https://sns-factory96.github.io/blogger-thumbs/20261230/autopilot_1230_yearend_tax.png" style="display: block; padding: 1em 0; text-align: center;"><img alt="2026 귀속 연말정산·증빙 서류 정리 5분 컷 — 직장인·이직자 누락 점검 AI 프롬프트 4종" border="0" data-original-height="675" data-original-width="1200" src="https://sns-factory96.github.io/blogger-thumbs/20261230/autopilot_1230_yearend_tax.png" width="600"/></a></div>
+<p style="color: #334155; font-size: 17px; line-height: 1.8;">매년 1월이 되면 회사 급여팀 공지가 올라오고, 그제야 부랴부랴 국세청 홈택스 <strong>간소화 서비스</strong>를 열어 봅니다. 그런데 막상 열어 보면 “안경값은 어디서 챙기지?”, “이직했는데 전 직장 서류는?”, “월세 영수증은 제출했나?” 같은 질문이 한꺼번에 쏟아집니다. 서류 하나를 빠뜨리면 돌려받을 수 있었던 세금도 그냥 넘어가기 쉽습니다.</p>
+<p style="color: #334155; font-size: 17px; line-height: 1.8;">이 글에서는 <strong>2026년 귀속 연말정산·증빙 서류</strong>를 <strong>5분 만에</strong> 정리하는 <strong>AI 프롬프트 4종</strong>을 정리했습니다. <strong>① 개인 맞춤 제출 서류 체크리스트(직장인·이직자·1인 사업자·부업 병행 구분) → ② 간소화 서비스 자동 누락 항목 점검 → ③ 이직자 원천징수영수증 확인·회사 문의 메일 → ④ 환급·추가납부 요약과 2027년 절세 액션 플랜</strong> 순서입니다. 노션 <strong>‘AI 연말정산·증빙·절세 체크리스트 보드’</strong>와 실전 체크리스트 6가지도 함께 담았습니다.</p>
+<div style="background: #ECFDF5; border-left: 5px solid #10B981; border-radius: 14px; border: 1px solid #A7F3D0; margin: 24px 0; padding: 20px 24px;">
+<p style="color: #047857; font-size: 12px; font-weight: 800; letter-spacing: 1.5px; margin: 0 0 10px;">한눈에 요약</p>
+<ul style="color: #111827; line-height: 1.8; margin: 0; padding-left: 20px;">
+<li><strong>Before “1월이 돼서야 서류를 뒤지며 1~2시간” → After 소득·가족·주거·이직 정보만 넣고 5분 만에 제출 서류·누락 항목·절세 플랜까지 정리.</strong></li>
+<li><strong>① 개인 맞춤 제출 서류 체크리스트 → ② 간소화 자동 누락 항목 점검(안경·콘택트렌즈, 월세, 기부금, 취학 전 학원비) → ③ 이직자 원천징수영수증 확인·회사 문의 메일 → ④ 환급 요약·2027년 절세 액션 플랜</strong> 프롬프트 4종을 그대로 붙여 넣습니다.</li>
+<li>결과는 노션 표 3개(서류 체크·누락 점검·이직자 타임라인)에 한 행씩 쌓습니다.</li>
+<li><strong>⚠️ 이 글은 세무·법률 자문이 아닙니다.</strong> 실제 공제 요건·한도·일정은 <strong>국세청 홈택스 공식 안내와 회사 급여/인사 담당자 안내</strong>를 우선 확인하세요. 주민등록번호·급여명세서 원본 같은 개인정보는 AI에 그대로 올리지 말고 <strong>마스킹·가명 처리</strong>하세요.</li>
+</ul>
+</div>
+<p style="background: #FEF2F2; border: 1px solid #FECACA; border-radius: 10px; color: #7F1D1D; font-size: 14px; line-height: 1.7; margin: 0 0 20px; padding: 12px 16px;"><strong>먼저 확인하세요.</strong> 이 글은 <strong>세무·법률 자문이 아닙니다</strong>. 공제 요건·한도·일정은 해마다 달라질 수 있으니, 실제 신청 전에는 <strong>국세청 홈택스 공식 안내</strong>와 <strong>회사 급여/인사 담당자 안내</strong>를 우선 확인하세요.</p>
+<h2>1단계. 연말정산 준비 Before/After</h2>
+<table style="border-collapse: collapse; margin: 10px 0 22px; width: 100%;">
+<thead>
+<tr>
+<th style="background: #ECFDF5; border: 1px solid #A7F3D0; color: #065F46; font-size: 14px; padding: 10px; text-align: left;">구분</th>
+<th style="background: #ECFDF5; border: 1px solid #A7F3D0; color: #065F46; font-size: 14px; padding: 10px; text-align: left;">Before — 1월이 돼서야 서류 찾기</th>
+<th style="background: #ECFDF5; border: 1px solid #A7F3D0; color: #065F46; font-size: 14px; padding: 10px; text-align: left;">After — 연말정산 서류 5분 컷</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="border: 1px solid #E2E8F0; color: #111827; font-size: 14px; padding: 10px; font-weight: 700;">준비 시점</td>
+<td style="border: 1px solid #E2E8F0; color: #334155; font-size: 14px; padding: 10px;">급여팀 공지를 보고 그제야 서류를 뒤짐</td>
+<td style="border: 1px solid #E2E8F0; color: #334155; font-size: 14px; padding: 10px;">12월 말~1월 초에 보드에 서류를 미리 채워 두고 기한만 확인</td>
+</tr>
+<tr>
+<td style="border: 1px solid #E2E8F0; color: #111827; font-size: 14px; padding: 10px; font-weight: 700;">서류 목록</td>
+<td style="border: 1px solid #E2E8F0; color: #334155; font-size: 14px; padding: 10px;">커뮤니티 글을 뒤지며 “이거 내야 하나?” 하나씩 검색</td>
+<td style="border: 1px solid #E2E8F0; color: #334155; font-size: 14px; padding: 10px;">내 소득·가족·주거·이직 상황에 맞는 제출 서류 표가 1분 만에</td>
+</tr>
+<tr>
+<td style="border: 1px solid #E2E8F0; color: #111827; font-size: 14px; padding: 10px; font-weight: 700;">누락 점검</td>
+<td style="border: 1px solid #E2E8F0; color: #334155; font-size: 14px; padding: 10px;">간소화 조회 화면만 보고 “다 됐다”고 넘어감</td>
+<td style="border: 1px solid #E2E8F0; color: #334155; font-size: 14px; padding: 10px;">안경·콘택트렌즈, 월세, 기부금, 취학 전 학원비처럼 자주 빠지는 항목을 따로 점검</td>
+</tr>
+<tr>
+<td style="border: 1px solid #E2E8F0; color: #111827; font-size: 14px; padding: 10px; font-weight: 700;">이직자</td>
+<td style="border: 1px solid #E2E8F0; color: #334155; font-size: 14px; padding: 10px;">전 직장 원천징수영수증을 언제 받아야 하는지, 공제가 겹치는지 헷갈림</td>
+<td style="border: 1px solid #E2E8F0; color: #334155; font-size: 14px; padding: 10px;">원천징수영수증 확인 항목 + 회사 급여팀 문의 메일 초안이 1분 안에</td>
+</tr>
+<tr>
+<td style="border: 1px solid #E2E8F0; color: #111827; font-size: 14px; padding: 10px; font-weight: 700;">환급 이후</td>
+<td style="border: 1px solid #E2E8F0; color: #334155; font-size: 14px; padding: 10px;">환급금 입금 확인하고 끝. 내년에도 또 같은 실수</td>
+<td style="border: 1px solid #E2E8F0; color: #334155; font-size: 14px; padding: 10px;">환급·추가납부 3줄 요약 + 2027년 절세 액션 3개까지 정리</td>
+</tr>
+</tbody>
+</table>
+<h3>연말정산 서류가 매년 꼬이는 이유</h3>
+<ul style="color: #334155; line-height: 1.8;">
+<li><strong>간소화 서비스는 ‘자동으로 잡히는 자료’만 보여 줍니다</strong>: 의료비·보험료·연금저축은 조회되지만, 안경·콘택트렌즈, 월세 영수증, 일부 기부금, 취학 전 아동 학원비처럼 직접 영수증을 챙겨야 하는 항목이 있습니다. 조회 화면만 보고 끝내면 놓치기 쉽습니다.</li>
+<li><strong>이직자는 ‘전 직장’ 서류가 따로 있습니다</strong>: 중도퇴사 후 이직하면 전 직장의 원천징수영수증을 받아 현 직장에 제출하고 합산신고 절차를 거칩니다. 전 직장에서 이미 공제받은 보험료·의료비 등이 겹치지 않는지도 확인해야 합니다.</li>
+<li><strong>일정은 해마다, 회사마다 다릅니다</strong>: 서류 제출 기한·간소화 개통일은 회사 급여팀 공지와 국세청 홈택스 안내가 기준입니다. 작년 커뮤니티 글의 날짜를 그대로 믿으면 안 됩니다.</li>
+<li><strong>12월 결산 서류와 뒤섞입니다</strong>: 12월 말에는 회사 경비 정산·지출결의·거래처 결산이 몰립니다. <a href="https://ai-autopilot-kr.blogspot.com/2026/12/ai-expense-settlement-budget-variance-prompts.html" rel="noopener" style="color: #047857; font-weight: 700; text-decoration: underline;" target="_blank">월말 경비 정산·지출결의 5분 컷</a> 글의 보드로 회사 서류를 먼저 정리하면 연말정산 서류도 한 번에 흐름이 잡힙니다.</li>
+</ul>
+<h2>2단계. 바로 쓰는 복붙 AI 프롬프트 4종</h2>
+<p style="color: #334155; font-size: 17px; line-height: 1.8;">아래 프롬프트를 ① → ④ 순서로 붙여 넣으면 연말정산 준비가 <strong>제출 서류 체크리스트 → 간소화 누락 점검 → 이직자 확인·문의 메일 → 환급 요약·절세 플랜</strong>으로 바뀝니다. 프롬프트마다 <strong>역할·맥락·금지사항·출력 형식</strong>을 넣었고, <strong>입력·출력 예시</strong>를 함께 적었으니 <strong>[대괄호] 안을 내 값</strong>으로 바꿔 쓰세요.</p>
+<h3>① 개인 맞춤 연말정산 제출 서류 체크리스트 — 직장인 / 이직자 / 1인 사업자·부업 병행 구분</h3>
+<div style="background: #F8FAFC; border-radius: 12px; border: 1px solid #E2E8F0; margin: 8px 0 14px; padding: 14px 18px;">
+<p style="color: #047857; font-size: 12px; font-weight: 800; letter-spacing: 1px; margin: 0 0 6px;">입력 예시</p>
+<p style="color: #334155; font-size: 14px; line-height: 1.75; margin: 0;">근로 유형: 직장인(이직자) / 2026년 총급여: [3,800만 원] / 부양가족: 배우자(소득 없음), 자녀 1명(5세) / 주거: 월세 [월 70만 원], 무주택 세대주 / 이직: 2026-06 전 직장 퇴사 → 2026-07 현 회사 입사 / 부업: 없음 / 연금저축: [월 20만 원] / 회사 서류 제출 기한: 2027-01-26</p>
+</div>
+<pre><code>너는 직장인 연말정산 준비를 돕는 급여·세무 실무 보조야. 아래 내 상황을 보고 2026년 귀속 연말정산 제출 서류 체크리스트를 만들어 줘.
+
+[근로 유형] 직장인(이직자) / [총급여] [3,800만 원]
+[부양가족] 배우자(소득 없음), 자녀 1명(5세) / [주거] 월세 [월 70만 원], 무주택 세대주
+[이직] 2026-06 전 직장 퇴사 → 2026-07 현 회사 입사 / [부업] 없음
+[연금저축·IRP] [월 20만 원] / [회사 제출 기한] 2027-01-26
+
+- 먼저 [근로 유형]이 "직장인 / 이직자 / 1인 사업자·부업 병행" 중 어디에 해당하는지 한 줄로 구분하고, 유형별로 꼭 챙겨야 할 서류를 다르게 표시
+- 표로: 서류명 | 구분(간소화 자동 조회·직접 발급·회사 제출 양식) | 대상 | 공제 구분 | 제출처 | 준비 방법
+- 간소화에서 자동 조회되지 않을 수 있는 서류(안경·콘택트렌즈, 월세 영수증, 취학 전 학원비 등)는 "직접 발급"으로 표시
+- 내가 준 값만 쓰고 모르는 값은 [확인 필요]로 표시. 세율·한도·날짜는 지어내지 말 것
+- 이 답은 일반 안내이며 세무·법률 자문이 아니라는 점과, 공제 요건·한도·일정은 국세청 홈택스 공식 안내와 회사 급여/인사 담당자 안내로 확인하라는 문구를 마지막에 1줄
+- 출력: ① 유형 판정 1줄 ② 제출 서류 표 ③ 우선순위 Top 3 ④ 확인 필요 3줄</code></pre>
+<div style="background: #ECFDF5; border-radius: 12px; border: 1px solid #A7F3D0; margin: 10px 0 22px; padding: 14px 18px;">
+<p style="color: #047857; font-size: 12px; font-weight: 800; letter-spacing: 1px; margin: 0 0 6px;">출력 예시</p>
+<p style="color: #111827; font-size: 14px; line-height: 1.75; margin: 0;"><strong>유형</strong> 직장인 + 이직자(전 직장·현 직장 소득 합산 필요)<br/><strong>표(요약)</strong> 전 직장 원천징수영수증 | 직접 발급 | 이직자 | 회사 제출 · 월세 현금영수증·계좌이체 내역 | 직접 발급 | 월세·주거 | 세액공제 | 회사 제출 · 안경·콘택트렌즈 영수증 | 직접 발급 | 의료·안경 | 세액공제 | 회사 제출 · 보장성 보험료·연금저축 납입증명서 | 간소화 자동 조회 | 직장인 공통 | 홈택스 조회<br/><strong>우선순위 Top 3</strong> ① 전 직장 원천징수영수증 ② 월세 현금영수증·임대차계약서 ③ 부양가족 확인 서류<br/><strong>확인 필요</strong> ☐ 전 직장 공제 항목 ☐ 회사 제출 기한 ☐ 월세 요건 · ※ 공제 요건·한도는 국세청 홈택스와 회사 급여 담당자 안내로 확인하세요.</p>
+</div>
+<h3>② 간소화 서비스 자동 누락 항목 점검 — 안경·콘택트렌즈, 월세, 기부금, 취학 전 학원비</h3>
+<div style="background: #F8FAFC; border-radius: 12px; border: 1px solid #E2E8F0; margin: 8px 0 14px; padding: 14px 18px;">
+<p style="color: #047857; font-size: 12px; font-weight: 800; letter-spacing: 1px; margin: 0 0 6px;">입력 예시</p>
+<p style="color: #334155; font-size: 14px; line-height: 1.75; margin: 0;">총급여: [3,800만 원] / 작년에 공제받은 항목: 보장성 보험료, 의료비, 연금저축 / 올해 지출: 안경 [25만 원], 월세 [월 70만 원], 기부금 [30만 원], 취학 전 학원비 [월 40만 원] / 간소화 조회 결과: 의료비·연금저축·보험료 조회됨</p>
+</div>
+<pre><code>너는 연말정산 누락 점검을 돕는 실무 보조야. 아래 목록을 보고 간소화 서비스에서 자동으로 조회되지 않을 수 있는 공제 항목을 점검해 줘.
+
+[총급여] [3,800만 원]
+[작년에 공제받은 항목] 보장성 보험료, 의료비, 연금저축
+[올해 지출] 안경 [25만 원], 월세 [월 70만 원], 기부금 [30만 원], 취학 전 학원비 [월 40만 원]
+[간소화 조회 결과] 의료비·연금저축·보험료 조회됨
+
+- ① 자동 조회될 가능성이 높은 항목 ② 내가 직접 챙겨야 할 수 있는 항목(안경·콘택트렌즈, 월세, 기부금, 취학 전 학원비 등)으로 나눠 표로: 항목 | 왜 누락될 수 있는지 | 내가 준비할 증빙 | 확인할 요건
+- 각 항목에 "국세청 홈택스 공식 안내와 회사 급여 담당자 안내로 최종 확인"이라는 확인 포인트를 붙일 것
+- 내가 준 값만 쓰고 모르는 값은 [확인 필요]로 표시. 한도·공제율은 단정하지 말고 "홈택스 확인 필요"로 남길 것
+- 개인정보 안내: 주민등록번호·급여명세서 원본·계좌번호·회사명은 AI에 그대로 넣지 말고 [생년월일 ******]·[회사A]처럼 마스킹해서 넣으라고 출력 첫 줄에 1줄 안내
+- 출력: ① 마스킹 안내 1줄 ② 자동 조회 예상 / 직접 챙길 항목 표 ③ 오늘 바로 준비할 3가지 ④ 면책 1줄</code></pre>
+<div style="background: #ECFDF5; border-radius: 12px; border: 1px solid #A7F3D0; margin: 10px 0 22px; padding: 14px 18px;">
+<p style="color: #047857; font-size: 12px; font-weight: 800; letter-spacing: 1px; margin: 0 0 6px;">출력 예시</p>
+<p style="color: #111827; font-size: 14px; line-height: 1.75; margin: 0;"><strong>마스킹 안내</strong> 주민등록번호·급여명세서 원본·계좌번호·회사명은 [생년월일 ******]·[회사A]처럼 가려서 입력하세요.<br/><strong>자동 조회 예상</strong> 의료비(병원·약국), 보장성 보험료, 연금저축·IRP<br/><strong>직접 챙길 항목</strong> 안경·콘택트렌즈 구입비 | 간소화 미조회·시력보정용 | 안경원 영수증 | 한도 홈택스 확인 · 월세 | 현금영수증 미등록·계좌이체는 자동 조회 안 됨 | 임대차계약서·계좌이체 내역 | 무주택 세대주·전입신고 · 기부금 | 기부처 영수증 필요 | 기부금 영수증 | 공제 대상 확인 · 취학 전 학원비 | 간소화 미조회 | 학원 현금영수증 | 취학 전 아동·한도 확인<br/><strong>오늘 준비 3가지</strong> ☐ 안경원 영수증 ☐ 월세 이체 내역 ☐ 학원 현금영수증 요청<br/><strong>※</strong> 일반 안내이며 세무·법률 자문이 아닙니다. 요건·한도는 국세청 홈택스와 회사 급여 담당자 안내로 확인하세요.</p>
+</div>
+<h3>③ 이직자(중도퇴사·합산신고) 원천징수영수증 확인 &amp; 회사 문의 메일 초안</h3>
+<div style="background: #F8FAFC; border-radius: 12px; border: 1px solid #E2E8F0; margin: 8px 0 14px; padding: 14px 18px;">
+<p style="color: #047857; font-size: 12px; font-weight: 800; letter-spacing: 1px; margin: 0 0 6px;">입력 예시</p>
+<p style="color: #334155; font-size: 14px; line-height: 1.75; margin: 0;">전 직장: [회사A], 근무 2026-01~2026-06, 퇴사일 2026-06-30 / 현 직장: [회사B], 입사일 2026-07-01 / 전 직장 원천징수영수증: 아직 못 받음 / 전 직장에서 공제받은 항목: 보장성 보험료, 의료비 / 문의처: [인사팀 김OO 대리]</p>
+</div>
+<pre><code>너는 이직자의 연말정산을 돕는 실무 보조야. 전 직장·현 직장 합산신고에 필요한 확인 사항을 정리하고, 회사 급여팀에 보낼 문의 메일 초안을 써 줘.
+
+[전 직장] [회사A] / 근무 [2026-01~2026-06] / 퇴사일 [2026-06-30]
+[현 직장] [회사B] / 입사일 [2026-07-01]
+[전 직장 원천징수영수증] 아직 못 받음 / [전 직장에서 공제받은 항목] 보장성 보험료, 의료비
+[문의처] [인사팀 김OO 대리]
+
+- ① 이직자(중도퇴사)가 확인해야 할 것 체크리스트 5개 이내: 전 직장 원천징수영수증, 전 직장 공제 항목 중복 여부, 합산신고 동의서, 회사 제출 기한, 원천징수영수증에 빠진 공제
+- ② 회사 급여팀에 보낼 문의 메일: 제목 후보 2개, 본문 5문단 이내 250자 안팎(① 인사 ② 이직 사실과 근무기간 ③ 전 직장 원천징수영수증 수령·제출 방법 문의 ④ 전 직장 공제 항목 중복 확인 ⑤ 감사 인사)
+- 말투: 정중한 비즈니스 존댓말. "반드시·즉시" 같은 단정 표현과 추측성 단정 금지
+- 내가 준 값만 쓰고 모르는 값은 [확인 필요]로 표시
+- 합산신고·공제 방식은 단정하지 말고 "회사 급여 담당자와 홈택스 공식 안내로 확인"하라는 줄을 마지막에 1줄
+- 출력: ① 확인 체크리스트 ② 메일 제목 2개 ③ 메일 본문 ④ 회신 없을 때 3일 뒤 후속 조치 1줄</code></pre>
+<div style="background: #ECFDF5; border-radius: 12px; border: 1px solid #A7F3D0; margin: 10px 0 22px; padding: 14px 18px;">
+<p style="color: #047857; font-size: 12px; font-weight: 800; letter-spacing: 1px; margin: 0 0 6px;">출력 예시</p>
+<p style="color: #111827; font-size: 14px; line-height: 1.75; margin: 0;"><strong>확인 체크리스트</strong> ☐ 전 직장 원천징수영수증 ☐ 전 직장 공제 항목 중복 확인 ☐ 합산신고 동의서 ☐ 회사 제출 기한 ☐ 빠진 공제 확인<br/><strong>제목</strong> 1) “[회사B] 이직자 연말정산 전 직장 원천징수영수증 제출 문의” 2) “전 직장 원천징수영수증 수령·제출 방법 문의드립니다”<br/><strong>본문</strong> 안녕하세요, 올해 7월 입사한 [이름]입니다. 2026년 1월~6월 [회사A] 재직 후 6월 30일 퇴사해 이직했습니다. 전 직장 원천징수영수증을 아직 받지 못해 수령·제출 방법과 제출 기한을 여쭙고자 연락드렸습니다. 전 직장에서 보장성 보험료·의료비 공제를 받은 이력이 있어 합산신고 시 중복 여부도 확인 부탁드립니다. 감사합니다.<br/><strong>후속 조치</strong> 회신 없으면 3일 뒤 유선 확인 · ※ 절차는 회사 급여 담당자와 홈택스 공식 안내로 확인하세요.</p>
+</div>
+<p style="color: #334155; font-size: 17px; line-height: 1.8;">※ ③의 합산신고·원천징수영수증 절차는 회사·상황마다 다를 수 있습니다. 메일을 보내기 전에 전 직장 퇴사일과 근무기간을 원천징수영수증·재직증명서로 확인하고, 정확한 절차는 <strong>회사 급여/인사 담당자 안내와 국세청 홈택스 공식 안내</strong>를 우선 확인하세요.</p>
+<h3>④ 환급·추가납부 결과 요약 &amp; 2027년 절세 액션 플랜</h3>
+<div style="background: #F8FAFC; border-radius: 12px; border: 1px solid #E2E8F0; margin: 8px 0 14px; padding: 14px 18px;">
+<p style="color: #047857; font-size: 12px; font-weight: 800; letter-spacing: 1px; margin: 0 0 6px;">입력 예시</p>
+<p style="color: #334155; font-size: 14px; line-height: 1.75; margin: 0;">2026년 연말정산 결과: 결정세액 [1,240,000원], 기납부세액 [1,520,000원] → 환급 [280,000원] / 올해 공제 항목: 보장성 보험료 [40만 원], 의료비 [120만 원], 연금저축 [240만 원] / 내년 목표: 월세 세액공제 챙기기, 연금저축 한도 채우기</p>
+</div>
+<pre><code>너는 직장인의 절세 플랜을 정리하는 실무 보조야. 2026년 귀속 연말정산 결과를 한눈에 요약하고 2027년 절세 액션 플랜을 만들어 줘.
+
+[2026년 결과] 결정세액 [1,240,000원] / 기납부세액 [1,520,000원] / 환급 [280,000원]
+[올해 공제 항목] 보장성 보험료 40만 원, 의료비 120만 원, 연금저축 240만 원
+[내년 목표] 월세 세액공제 챙기기, 연금저축 한도 채우기
+
+- ① 3줄 요약: 결과(환급/추가납부) · 가장 크게 작용한 공제 1개 · 내년에 아쉬운 점 1개
+- ② 표: 공제 항목 | 2026년 내 금액 | 반영 여부 | 2027년에 바꿀 것 1가지
+- ③ 2027년 절세 액션 3개: "언제까지(월·분기) → 무엇을(증빙·납입·신청) → 얼마나" 형식으로 구체적으로
+- ④ 내가 준 숫자만 쓰고, 세법·한도·공제율은 지어내지 말고 [확인 필요]로 표시. "홈택스·회사 급여 담당자 확인" 문구를 마지막에 1줄
+- 금지: 수익률 보장, 단정적인 환급액 예측, 개인정보(주민등록번호·계좌번호) 포함
+- 출력: ① 3줄 요약 ② 공제 항목 표 ③ 액션 플랜 3개 ④ 다음 달 첫 행동 1줄</code></pre>
+<div style="background: #ECFDF5; border-radius: 12px; border: 1px solid #A7F3D0; margin: 10px 0 22px; padding: 14px 18px;">
+<p style="color: #047857; font-size: 12px; font-weight: 800; letter-spacing: 1px; margin: 0 0 6px;">출력 예시</p>
+<p style="color: #111827; font-size: 14px; line-height: 1.75; margin: 0;"><strong>3줄 요약</strong> 2026년 280,000원 환급 예상 · 가장 크게 작용한 공제는 연금저축 240만 원 · 내년에는 월세 세액공제 증빙이 아쉬움<br/><strong>공제 항목 표</strong> 보장성 보험료 40만 원 | 반영 | 2027년엔 자동이체 내역만 확인 · 의료비 120만 원 | 반영 | 안경·콘택트렌즈 영수증도 챙기기 · 연금저축 240만 원 | 반영 | 연도 중 납입 한도 확인<br/><strong>절세 액션 3개</strong> ① 1월 26일까지 → 월세 임대차계약서·계좌이체 내역 제출 → 세액공제 누락 방지 ② 매월 25일 → 연금저축·IRP 자동이체 → 연간 한도까지 ③ 6월·12월 → 의료비·안경 영수증 모아 두기 → 연말 몰아서 찾지 않기<br/><strong>다음 달 첫 행동</strong> 1월 5일까지 월세 현금영수증 등록 확인 · ※ 홈택스·회사 급여 담당자 확인 필요</p>
+</div>
+<p style="color: #334155; font-size: 17px; line-height: 1.8;">※ ④에서 뽑은 2027년 절세 액션 3개는 <a href="https://ai-autopilot-kr.blogspot.com/2026/12/2027-annual-goal-okr-ai-prompts.html" rel="noopener" style="color: #047857; font-weight: 700; text-decoration: underline;" target="_blank">2027 신년 목표·연간 계획 20분 컷</a> 글의 OKR 보드에 함께 넣어 두면 1년 동안 잊지 않고 챙길 수 있습니다.</p>
+<div style="background: #ECFDF5; border-left: 5px solid #10B981; border-radius: 14px; border: 1px solid #A7F3D0; margin: 32px 0 28px; padding: 24px;">
+<p style="color: #047857; font-size: 12px; font-weight: 700; letter-spacing: 1.5px; margin: 0 0 6px;">NOTION TEMPLATE · PROMPT PACK</p>
+<p style="color: #111827; font-size: 19px; font-weight: 700; line-height: 1.45; margin: 0 0 8px;">AI 연말정산·증빙·절세 체크리스트 보드 + AI 업무 자동화 프롬프트 팩</p>
+<p style="color: #374151; font-size: 14px; line-height: 1.75; margin: 0 0 18px;">이 글의 프롬프트 4종과 <strong>간소화·추가 제출 서류 체크 / 공제 항목별 누락 점검 / 이직자·특수 상황 타임라인 표(샘플 34행)</strong>를 노션 템플릿으로 만들었습니다. 복제 링크로 바로 쓰고, PDF 15페이지 프롬프트 팩은 $9입니다.</p>
+<p style="margin: 0 0 10px; text-align: center;"><a href="https://solasfactory.gumroad.com/l/mrmxrw" rel="noopener" style="background: #10B981; border-radius: 9999px; color: white; display: inline-block; font-size: 15px; font-weight: 700; padding: 14px 26px; text-decoration: none;" target="_blank">프롬프트 팩 구매하기 · $9 →</a></p>
+<p style="margin: 0; text-align: center;"><a href="https://sky-elm-fce.notion.site/AI-44657fa177b981d19a88c51dcf80427f?source=copy_link" rel="noopener" style="background: #111827; border: 1.5px solid #111827; border-radius: 9999px; color: #FFFFFF; display: inline-block; font-size: 14px; font-weight: 700; padding: 11px 22px; text-decoration: none;" target="_blank">노션 템플릿 복제하기 →</a></p>
+</div>
+<h2>3단계. 노션 ‘AI 연말정산·증빙·절세 체크리스트 보드’로 정리하기</h2>
+<p style="color: #334155; font-size: 17px; line-height: 1.8;">프롬프트 결과를 노션 표 3개에 한 행씩 옮겨 적습니다. 표가 채워지면 “이번 주에 뭘 내야 하지?”라는 질문에 보드만 열면 답이 나옵니다.</p>
+<table style="border-collapse: collapse; margin: 10px 0 22px; width: 100%;">
+<thead>
+<tr>
+<th style="background: #ECFDF5; border: 1px solid #A7F3D0; color: #065F46; font-size: 14px; padding: 10px; text-align: left;">노션 표</th>
+<th style="background: #ECFDF5; border: 1px solid #A7F3D0; color: #065F46; font-size: 14px; padding: 10px; text-align: left;">핵심 속성</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="border: 1px solid #E2E8F0; color: #111827; font-size: 14px; padding: 10px; font-weight: 700;">간소화·추가 제출 서류 체크</td>
+<td style="border: 1px solid #E2E8F0; color: #334155; font-size: 14px; padding: 10px;">서류명 · 구분(간소화 자동 조회·직접 발급·영수증·회사 제출 양식) · 대상(직장인 공통·이직자·부양가족·월세·주거·의료·안경·교육·기부) · 공제 구분 · 제출처 · 제출 기한 · 상태(확인 전·조회 완료·영수증 확보·제출 완료·해당 없음) · 확인 방법 · 필요 · 비고</td>
+</tr>
+<tr>
+<td style="border: 1px solid #E2E8F0; color: #111827; font-size: 14px; padding: 10px; font-weight: 700;">공제 항목별 누락 점검</td>
+<td style="border: 1px solid #E2E8F0; color: #334155; font-size: 14px; padding: 10px;">공제 항목 · 구분(인적공제·의료비·교육비·기부금·보험료·주택자금·월세·연금계좌·신용카드 등·세액공제·세액감면) · 요건 메모 · 확인 서류 · 간소화 조회 · 점검 상태(미점검·점검 중·누락 발견·반영 완료·해당 없음) · 환급 영향 · 누락 의심 · 비고</td>
+</tr>
+<tr>
+<td style="border: 1px solid #E2E8F0; color: #111827; font-size: 14px; padding: 10px; font-weight: 700;">이직자·특수 상황 타임라인</td>
+<td style="border: 1px solid #E2E8F0; color: #334155; font-size: 14px; padding: 10px;">할 일 · 시점(12월~1월 초·1월 중순·1월 말·2월·5월) · 구분(이직자·중도퇴사·부업·사업소득·부양가족·공통) · 주체(본인·회사 급여팀·전 직장·홈택스) · 관련 서류 · 마감일 · 상태(예정·진행 중·완료·확인 필요) · 메모</td>
+</tr>
+</tbody>
+</table>
+<ul style="color: #334155; line-height: 1.8;">
+<li><strong>상태 흐름</strong>: 확인 전 → 조회 완료 → 영수증 확보 → 제출 완료 순으로 바꾸고, 해당 없으면 <strong>해당 없음</strong>으로 둡니다. 기한이 지난 행은 <strong>확인 필요</strong>로 표시해 먼저 처리합니다.</li>
+<li><strong>이직자 타임라인</strong>: 전 직장 원천징수영수증 요청 → 홈택스 간소화 조회 → 회사 제출 → 전 직장 공제 항목 겹침 확인 → 2월 결과 통지 확인 순서로 마감일을 넣어 둡니다.</li>
+<li><strong>5분 루틴</strong>: DB 1에 자동 조회 서류·직접 챙길 서류 입력(2분) → DB 2에서 내 해당 항목 점검·프롬프트 ② 실행(2분) → DB 3에 마감일을 넣고 프롬프트 ④로 2027년 절세 액션 3개 정리(1분).</li>
+<li><strong>요건 메모</strong>: 한도·공제율은 해마다 바뀔 수 있으니 템플릿 메모는 참고용으로 두고 신청 전 국세청 홈택스 공식 안내로 다시 확인합니다.</li>
+</ul>
+<h2>실전 체크리스트 6가지</h2>
+<div style="background: #F8FAFC; border-radius: 14px; border: 1px solid #E2E8F0; margin: 8px 0 24px; padding: 20px 24px;">
+<p style="color: #047857; font-size: 13px; font-weight: 800; letter-spacing: 0.06em; margin: 0 0 12px;">CHECKLIST · 연말정산 제출 전 확인 6가지</p>
+<p style="color: #111827; font-size: 15px; line-height: 1.6; margin: 0 0 10px;"><span style="color: #10b981; font-weight: 800;">☐</span> <strong>회사가 공지한 서류 제출 기한</strong>과 제출 양식을 확인했는가 (급여팀 공지·인사 시스템)</p>
+<p style="color: #111827; font-size: 15px; line-height: 1.6; margin: 0 0 10px;"><span style="color: #10b981; font-weight: 800;">☐</span> 국세청 홈택스 <strong>간소화 서비스</strong>에서 올해 자료를 조회하고 작년과 달라진 항목을 확인했는가</p>
+<p style="color: #111827; font-size: 15px; line-height: 1.6; margin: 0 0 10px;"><span style="color: #10b981; font-weight: 800;">☐</span> <strong>간소화에서 빠지는 항목</strong>(안경·콘택트렌즈, 월세 영수증, 기부금, 취학 전 학원비 등)은 영수증·증빙을 직접 챙겼는가</p>
+<p style="color: #111827; font-size: 15px; line-height: 1.6; margin: 0 0 10px;"><span style="color: #10b981; font-weight: 800;">☐</span> <strong>이직자</strong>라면 전 직장 원천징수영수증을 받아 현 직장에 제출하고, 전 직장 공제 항목과 겹치지 않는지 확인했는가</p>
+<p style="color: #111827; font-size: 15px; line-height: 1.6; margin: 0 0 10px;"><span style="color: #10b981; font-weight: 800;">☐</span> <strong>부양가족</strong>(나이·소득 요건·주소)과 형제·자매 중복 공제 여부를 가족과 확인했는가</p>
+<p style="color: #111827; font-size: 15px; line-height: 1.6; margin: 0 0 10px;"><span style="color: #10b981; font-weight: 800;">☐</span> 공제 요건·한도·일정을 <strong>국세청 홈택스 공식 안내와 회사 급여/인사 담당자 안내</strong>로 최종 확인했는가</p>
+</div>
+<h2>주의사항 &amp; 보안 팁</h2>
+<p style="color: #334155; font-size: 17px; line-height: 1.8;"><strong>보안·개인정보</strong>: 주민등록번호, 급여명세서 원본, 계좌번호, 회사명, 가족 실명은 AI에 그대로 올리지 마세요. 프롬프트에는 <strong>[생년월일 ******]·[회사A]·[금액]·[부모 62세, 소득 없음]</strong>처럼 마스킹·가명 처리한 값만 넣고, 원본 서류는 회사 제출용으로만 보관하세요. 외부 AI 입력이 금지된 자료는 사내 승인 도구만 쓰세요.</p>
+<p style="color: #334155; font-size: 17px; line-height: 1.8;"><strong>면책</strong>: 이 글과 프롬프트는 참고용 정보이며 <strong>세무·법률 자문이 아닙니다</strong>. 공제 요건·한도·일정은 해마다 달라질 수 있으므로, 신청 전에는 <strong>국세청 홈택스 공식 안내</strong>와 <strong>회사 급여/인사 담당자 안내</strong>를 우선 확인하세요.</p>
+<h2>자주 묻는 질문 (FAQ)</h2>
+<h3>간소화 서비스만 쓰면 추가 서류는 필요 없나요?</h3>
+<p style="color: #334155; font-size: 17px; line-height: 1.8;">아니요. 간소화 서비스에서 자동 조회되는 자료가 있지만, 안경·콘택트렌즈, 월세 영수증, 일부 기부금, 취학 전 아동 학원비처럼 직접 챙겨야 하는 항목이 있습니다. ‘공제 항목별 누락 점검’ 표로 한 번 더 확인하고, 실제 공제 요건·한도는 국세청 홈택스 공식 안내와 회사 급여/인사 담당자 안내를 우선 확인하세요.</p>
+<h3>이직을 했어요(중도퇴사). 연말정산은 어떻게 하나요?</h3>
+<p style="color: #334155; font-size: 17px; line-height: 1.8;">전 직장의 원천징수영수증(지급명세서)을 받아 현 직장에 제출하고, 현 직장에서 전 직장 소득과 합산해 연말정산하는 절차를 거칩니다. 전 직장에서 이미 공제받은 항목(보험료·의료비 등)이 겹치지 않는지 확인하고, 제출 기한·합산신고 동의서는 회사 급여팀 안내를 따르세요. 재취업하지 않은 기간이 있으면 5월 종합소득세 신고로 정산될 수 있으니 홈택스 안내를 확인하세요.</p>
+<h3>부업(프리랜서 3.3% 등) 소득이 있는데 연말정산에 합산되나요?</h3>
+<p style="color: #334155; font-size: 17px; line-height: 1.8;">근로소득 연말정산에는 사업소득이 합산되지 않는 것이 일반적이며, 사업소득은 다음 해 5월 종합소득세 신고에서 정산합니다. 소득 규모에 따라 건강보험 피부양자 자격 등에 영향이 있을 수 있으니 금액과 신고 일정은 홈택스·건강보험공단 안내로 확인하세요.</p>
+<h3>AI에 급여명세서와 주민등록번호를 그대로 올려도 되나요?</h3>
+<p style="color: #334155; font-size: 17px; line-height: 1.8;">안 됩니다. 주민등록번호·계좌번호·회사명·급여명세서 원본은 [생년월일 ******]·[회사A]·[금액]처럼 마스킹·가명 처리해서 넣으세요. 이 글은 세무·법률 자문이 아니므로 공제 요건·한도·일정은 국세청 홈택스 공식 안내와 회사 급여/인사 담당자 안내를 우선 확인하세요.</p>
+<p style="color: #334155; font-size: 17px; line-height: 1.8;">오늘 5분만 내세요. 노션 보드를 복제해 DB 1에 간소화 서류와 직접 챙길 영수증을 한 줄씩 넣고, 프롬프트 ②에 안경·월세·학원비 지출을 붙여 넣어 보세요. 2026년 귀속 연말정산·증빙 서류 정리는 5분이면 끝납니다.</p>
+<div style="background: #ECFDF5; border-left: 5px solid #10B981; border-radius: 14px; border: 1px solid #A7F3D0; margin: 36px 0 8px; padding: 26px 24px;">
+<p style="color: #047857; font-size: 12px; font-weight: 700; letter-spacing: 1.5px; margin: 0 0 6px;">PROMPT PACK · $9</p>
+<p style="color: #111827; font-size: 19px; font-weight: 700; line-height: 1.45; margin: 0 0 8px;">AI 오토파일럿 · 노션 루틴 &amp; AI 업무 자동화 프롬프트 팩</p>
+<p style="color: #374151; font-size: 14px; line-height: 1.75; margin: 0 0 18px;">이 글의 프롬프트와 연말정산·증빙 정리 루틴을 PDF 15페이지 + 노션 템플릿으로 정리했습니다.</p>
+<p style="margin: 0 0 12px; text-align: center;"><a href="https://solasfactory.gumroad.com/l/mrmxrw" rel="noopener" style="background: #10B981; border-radius: 9999px; color: white; display: inline-block; font-size: 15px; font-weight: 700; padding: 14px 26px; text-decoration: none;" target="_blank">프롬프트 팩 구매하기 · $9 →</a></p>
+<p style="color: #374151; font-size: 13px; line-height: 1.7; margin: 0; text-align: center;">노션 템플릿만 먼저 써보기 → <a href="https://sky-elm-fce.notion.site/AI-44657fa177b981d19a88c51dcf80427f?source=copy_link" rel="noopener" style="color: #047857; font-weight: 700; text-decoration: underline;" target="_blank">AI 연말정산·증빙·절세 체크리스트 보드 템플릿 복제하기</a></p>
+</div>
+<p style="color: #64748B; font-size: 13px; line-height: 1.7; margin: 16px 0 0;">※ 이 글은 일반적인 연말정산 서류 정리 참고용 정보이며 세무·법률 자문이 아닙니다. 공제 요건·한도·일정은 국세청 홈택스 공식 안내와 회사 급여/인사 담당자 안내를 확인하세요.<br/>© 2026 AI 오토파일럿</p>
