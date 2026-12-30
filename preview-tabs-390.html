@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><title>하렌 수익보드 모바일 390 미리보기</title>
+<style>html,body{margin:0;padding:0;background:#e9e4de} iframe{display:block;width:390px;height:844px;border:0;background:#FAF6F0}</style></head>
+<body>
+<iframe id="fr" src="/?cb=1231m" title="모바일 390 미리보기"></iframe>
+<script>
+document.getElementById('fr').addEventListener('load', function () {
+  var w = this.contentWindow, d = this.contentDocument;
+  var q = new URLSearchParams(location.search);
+  if (q.get('tab') === 'perf' && d) { var b = d.getElementById('tab-btn-perf'); if (b) b.click(); }
+  if (q.get('y') && w) { try { w.scrollTo(0, parseInt(q.get('y'), 10)); } catch (e) {} }
+});
+</script>
+</body></html>
