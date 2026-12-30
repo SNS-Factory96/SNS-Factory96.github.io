@@ -190,19 +190,48 @@
         { k: '링크트리 CTR', v: '4%', s: '누적 25뷰 → 1클릭 · 7일 7뷰 0클릭' },
         { k: 'Gumroad 전환', v: '0%', s: '조회 41 → 판매 0건 · $0' }
       ],
-      note: '미노출 = 앱·웹에 수치가 없음 · 미확인 = 이번에 로그인 세션을 못 열음 · 블로그 트래픽 소스·검색어는 Blogger 통계에 미노출 · @ko.ve_ 스레드 인사이트는 웹 계정 전환 미지원으로 미확인 · 기준 12/30 23:45 KST',
+      note: '통계 미제공 = 앱·웹에 수치가 없음 · 미확인 = 이번에 로그인 세션을 못 열음 · 블로그 트래픽 소스·검색어는 Blogger 통계에서 제공하지 않음 · @ko.ve_ 스레드 인사이트는 웹 계정 전환 미지원으로 미확인 · 기준 12/30 23:45 KST',
       rows: [
-        { group: '블로그', name: 'AI 오토파일럿', handle: 'ai-autopilot-kr.blogspot.com', views: '96', viewsSub: '7일 37 · 오늘 2', clicks: '미노출', clicksSub: '아웃바운드 클릭 추적 없음', ctr: '—', note: '글 22편(12/30 연말정산 공개) · 검색어·리퍼러 통계 미노출' },
-        { group: '블로그', name: '한입 브리핑', handle: 'onebite-briefing.blogspot.com', views: '334', viewsSub: '7일 162 · 오늘 30', clicks: '미노출', clicksSub: '아웃바운드 클릭 추적 없음', ctr: '—', note: '글 22편(12/30 자동차세 연납 공개) · 검색어·리퍼러 통계 미노출' },
-        { group: '블로그', name: 'kove 아카이브', handle: 'kove-archive.blogspot.com', views: '176', viewsSub: '7일 56 · 오늘 3', clicks: '미노출', clicksSub: '아웃바운드 클릭 추적 없음', ctr: '—', note: '글 11편(12/30 00:00·06:00·12:00 3편 공개) · 검색어·리퍼러 통계 미노출' },
-        { group: '블로그', name: '하루 1개념 · 국제무역사 공부방', handle: 'be-reality66.blogspot.com', views: '385', viewsSub: '7일 100 · 오늘 7', clicks: '미노출', clicksSub: '아웃바운드 클릭 추적 없음', ctr: '—', note: '글 25편(18차 추심결제방식 12/30 16:05 공개) · 검색어·리퍼러 통계 미노출' },
-        { group: '스레드', name: '스레드 @berealty.96', handle: 'threads.com/@berealty.96', views: '988', viewsSub: '최근 30일 · 조회한 사람 627', clicks: '미노출', clicksSub: '링크 클릭 통계 없음', ctr: '—', note: '순 팔로워 +2 · 반응 4 · 상위 글 12차 41회 · 11차 37회 · 14차 35회 · 15차 24회' },
+        { group: '블로그', name: 'AI 오토파일럿', handle: 'ai-autopilot-kr.blogspot.com', views: '96', viewsSub: '7일 37 · 오늘 2', clicks: '통계 미제공', clicksSub: '아웃바운드 클릭 추적 없음', ctr: '—', note: '글 22편(12/30 연말정산 공개) · 검색어·리퍼러 통계 미제공' },
+        { group: '블로그', name: '한입 브리핑', handle: 'onebite-briefing.blogspot.com', views: '334', viewsSub: '7일 162 · 오늘 30', clicks: '통계 미제공', clicksSub: '아웃바운드 클릭 추적 없음', ctr: '—', note: '글 22편(12/30 자동차세 연납 공개) · 검색어·리퍼러 통계 미제공' },
+        { group: '블로그', name: 'kove 아카이브', handle: 'kove-archive.blogspot.com', views: '176', viewsSub: '7일 56 · 오늘 3', clicks: '통계 미제공', clicksSub: '아웃바운드 클릭 추적 없음', ctr: '—', note: '글 11편(12/30 00:00·06:00·12:00 3편 공개) · 검색어·리퍼러 통계 미제공' },
+        { group: '블로그', name: '하루 1개념 · 국제무역사 공부방', handle: 'be-reality66.blogspot.com', views: '385', viewsSub: '7일 100 · 오늘 7', clicks: '통계 미제공', clicksSub: '아웃바운드 클릭 추적 없음', ctr: '—', note: '글 25편(18차 추심결제방식 12/30 16:05 공개) · 검색어·리퍼러 통계 미제공' },
+        { group: '스레드', name: '스레드 @berealty.96', handle: 'threads.com/@berealty.96', views: '988', viewsSub: '최근 30일 · 조회한 사람 627', clicks: '통계 미제공', clicksSub: '링크 클릭 통계 없음', ctr: '—', note: '순 팔로워 +2 · 반응 4 · 상위 글 12차 41회 · 11차 37회 · 14차 35회 · 15차 24회' },
         { group: '스레드', name: '스레드 @ko.ve_', handle: 'threads.com/@ko.ve_', views: '미확인', viewsSub: '세션 @berealty.96 · 웹 전환 미지원', clicks: '미확인', clicksSub: '—', ctr: '—', note: 'Threads 웹은 다계정 전환 불가 · @ko.ve_ 팔로워 0 · 게시물 3' },
-        { group: '인스타', name: '인스타 @berealty.96', handle: 'instagram.com/berealty.96', views: '미노출', viewsSub: '게시물 12 · 팔로워 0', clicks: '0', clicksSub: '프로필 방문 0 · 외부 링크 누름 0', ctr: '—', note: '12일차 게시물(12/30) 조회수·조회한 사람 "--" · 게시물 반응 0' },
+        { group: '인스타', name: '인스타 @berealty.96', handle: 'instagram.com/berealty.96', views: '통계 미제공', viewsSub: '게시물 12 · 팔로워 0', clicks: '0', clicksSub: '프로필 방문 0 · 외부 링크 누름 0', ctr: '—', note: '12일차 게시물(12/30) 조회수·조회한 사람 "--" · 게시물 반응 0' },
         { group: '인스타', name: '인스타 @ko.ve_', handle: 'instagram.com/ko.ve_', views: '124', viewsSub: '첫 릴스(12/30) · 조회한 사람 105', clicks: '0', clicksSub: '프로필 활동 0 · 좋아요·댓글·저장·공유 0', ctr: '—', note: '게시물 7 · 팔로워 0 · 릴스 비팔로워 100% · 계정 개요(최근 30일) 조회수 0 표시' },
         { group: '링크트리', name: 'linktr.ee/ko.ve_', handle: 'linktr.ee/ko.ve_', views: '25', viewsSub: '누적 25 · 7일 7', clicks: '1', clicksSub: '누적 1클릭 · 7일 0클릭', ctr: '4%', note: 'Direct 유입 · 15개 링크 1페이지 · 최상단 7개 링크 Publish · New contacts 0' },
         { group: 'Gumroad', name: 'Gumroad 5종 상품', handle: 'solasfactory.gumroad.com', views: '41', viewsSub: '11/30~12/30 · 판매 0 · $0', clicks: '0 판매', clicksSub: '체크아웃 데이터 0 · UTM 링크 0', ctr: '0%', note: '상품별 조회: 스터디 플래너 18 · 머니 트래커 9 · 한입 체크리스트 8 · AI 프롬프트 5 · 7일 리셋 1 · Direct 28' }
       ]
+    },
+    searchIndex: {
+      updated: '2026-12-31 00:29 KST',
+      method: '구글 site:도메인 검색 · 네이버 site:도메인·도메인·최신 글 제목 검색 직접 확인 (읽기 전용)',
+      summary: [
+        { k: '구글 노출 블로그', v: '4 / 4', s: '4곳 모두 site: 검색결과에 홈 이상 표시' },
+        { k: '구글 확인 결과', v: '12건', s: '생략 결과 포함 · 홈 4 · 글·페이지 8' },
+        { k: '네이버 노출', v: '0 / 4', s: 'site: 결과 없음 · 제목·도메인 검색에도 없음' },
+        { k: '12/30 글 노출', v: '0 / 4', s: '구글 결과에 12/30 새 글 없음' }
+      ],
+      rows: [
+        { id: 'ai-autopilot-kr', name: 'AI 오토파일럿', host: 'ai-autopilot-kr.blogspot.com', state: '일부 노출', tone: 'amber',
+          google: '2건', googleNote: '기본 1건(홈) · 생략 포함 2건 · 12/30 글 없음',
+          googleRep: '홈 + 12/20 주간보고 요약 글 1편',
+          naver: '0건', naverNote: 'site: 결과 없음 · 연말정산 제목 검색에도 없음' },
+        { id: 'onebite-briefing', name: '한입 브리핑', host: 'onebite-briefing.blogspot.com', state: '일부 노출', tone: 'amber',
+          google: '2건', googleNote: '기본 1건(홈) · 생략 포함 2건 · 12/30 글 없음',
+          googleRep: '홈 + 12/20 신용점수제 글 1편',
+          naver: '0건', naverNote: 'site: 결과 없음 · 자동차세 제목 검색에도 없음' },
+        { id: 'kove-archive', name: 'kove 아카이브', host: 'kove-archive.blogspot.com', state: '일부 노출', tone: 'amber',
+          google: '4건', googleNote: '기본 3건 · 생략 포함 4건 · 12/30 글 없음',
+          googleRep: '홈 + 모음 페이지 2곳 + 12/19 뷰티 글 1편',
+          naver: '0건', naverNote: 'site: 결과 없음 · 겨울 패션 제목 검색에도 없음' },
+        { id: 'be-reality66', name: '하루 1개념 · 국제무역사 공부방', host: 'be-reality66.blogspot.com', state: '일부 노출', tone: 'amber',
+          google: '4건', googleNote: '생략 포함 4건 · 12/30 글 없음 · 청소년 유해 결과 제외 안내',
+          googleRep: '홈 + 12/13 무역계약·해외 토픽 글 + 2025/02 글',
+          naver: '0건', naverNote: 'site: 결과 없음 · 추심결제방식 제목 검색에도 없음' }
+      ],
+      note: '확인 시각 2026-12-31 00:29 KST · 구글은 로그인(un.realty.96@gmail.com)·부평 KR 기준 site:도메인 검색, 네이버는 site:도메인·도메인·최신 글 제목 검색. 구글은 전체 색인 건수를 표시하지 않아 화면에 실제로 표시된 결과 수만 셌고, 기본 검색은 유사 결과를 생략하므로 생략 결과 포함(filter=0) 수를 함께 적음. be-reality66은 구글에서 청소년에게 유해한 결과 제외 안내가 떠 성인인증 없이 일부 결과를 보지 못함. 네이버는 blogspot.com 결과에 robots.txt로 인해 정보를 수집할 수 없습니다 라고 표시하며 4곳 모두 결과가 없음. GSC 등록·색인 요청(12/29~30) 반영은 다음 날 이후 다시 확인 필요.'
     }
   };
 
@@ -390,6 +419,7 @@
     renderKpis();
     renderTracks();
     renderFunnel();
+    renderSearchIndex();
     renderAdsense();
     updateSyncLabel();
   }
@@ -602,7 +632,7 @@
       h('span', { text: 'CTR' })
     ));
     ((f && f.rows) || []).forEach(function (r) {
-      var mute = (r.views === '미노출' || r.views === '미확인');
+      var mute = (r.views === '통계 미제공' || r.views === '미확인');
       wrap.appendChild(h('div', { class: 'fn-row' },
         h('div', { class: 'fn-main' },
           h('div', { class: 'fn-title' },
@@ -631,6 +661,70 @@
 
     var note = $('funnel-note');
     if (note) note.textContent = (f && f.note) || '';
+  }
+
+  function renderSearchIndex() {
+    var s = (state.board && state.board.searchIndex) || DEFAULT_BOARD.searchIndex;
+    if (!s) return;
+    var sub = $('search-sub');
+    if (sub) sub.textContent = s.method || '구글 site: 검색 · 네이버 검색 직접 확인 (읽기 전용)';
+    var upd = $('search-updated');
+    if (upd) upd.textContent = s.updated ? (s.updated + ' 확인') : '—';
+
+    var sum = $('search-summary');
+    if (sum) {
+      sum.textContent = '';
+      (s.summary || []).forEach(function (it) {
+        sum.appendChild(h('div', { class: 'si-stat' },
+          h('div', { class: 'si-stat-k', text: it.k }),
+          h('div', { class: 'si-stat-v', text: it.v }),
+          h('div', { class: 'si-stat-s', text: it.s })
+        ));
+      });
+    }
+
+    var wrap = $('search-table');
+    if (!wrap) return;
+    wrap.textContent = '';
+    wrap.appendChild(h('div', { class: 'si-head' },
+      h('span', { text: '블로그' }),
+      h('span', { text: '구글 노출' }),
+      h('span', { text: '대표 노출' }),
+      h('span', { text: '네이버' })
+    ));
+    (s.rows || []).forEach(function (r) {
+      var links = h('div', { class: 'si-links' },
+        h('a', { class: 'tlink', href: 'https://www.google.com/search?q=' + encodeURIComponent('site:' + r.host) }, '구글 site: 검색', h('span', { html: ICONS.ext })),
+        h('a', { class: 'tlink', href: 'https://search.naver.com/search.naver?query=' + encodeURIComponent(r.host) }, '네이버 검색', h('span', { html: ICONS.ext }))
+      );
+      wrap.appendChild(h('div', { class: 'si-row', 'data-id': r.id },
+        h('div', { class: 'si-main' },
+          h('div', { class: 'si-title' },
+            h('span', { class: 'si-name', text: r.name }),
+            r.state ? h('span', { class: 'pill ' + (r.tone || 'amber') }, h('span', { class: 'dot' }), r.state) : null
+          ),
+          h('span', { class: 'si-host', text: r.host }),
+          links
+        ),
+        h('div', { class: 'si-cell' },
+          h('span', { class: 'cell-k', text: '구글 노출' }),
+          h('span', { class: 'cell-v', text: r.google }),
+          h('span', { class: 'cell-s', text: r.googleNote })
+        ),
+        h('div', { class: 'si-cell' },
+          h('span', { class: 'cell-k', text: '대표 노출' }),
+          h('span', { class: 'cell-v sm', text: r.googleRep })
+        ),
+        h('div', { class: 'si-cell mute' },
+          h('span', { class: 'cell-k', text: '네이버' }),
+          h('span', { class: 'cell-v', text: r.naver }),
+          h('span', { class: 'cell-s', text: r.naverNote })
+        )
+      ));
+    });
+
+    var note = $('search-note');
+    if (note) note.textContent = s.note || '';
   }
 
   function asCell(label, ok, value, cls) {
@@ -795,8 +889,41 @@
     refreshTimer = setTimeout(refresh, 350);
   }
 
+  /* ---------------- 탭 전환 ---------------- */
+  function initTabs() {
+    var btns = document.querySelectorAll('.tab-btn');
+    var panels = document.querySelectorAll('.tab-panel');
+    if (!btns.length || !panels.length) return;
+    var saved = null;
+    try { saved = sessionStorage.getItem('haren:tab'); } catch (e) { /* 저장소 막힘 무시 */ }
+    function activate(name) {
+      var found = false;
+      panels.forEach(function (p) {
+        if (p.getAttribute('data-tab-panel') === name) found = true;
+      });
+      if (!found) name = 'ops';
+      btns.forEach(function (b) {
+        var on = b.getAttribute('data-tab') === name;
+        b.setAttribute('aria-selected', on ? 'true' : 'false');
+        b.classList.toggle('is-active', on);
+      });
+      panels.forEach(function (p) {
+        p.hidden = p.getAttribute('data-tab-panel') !== name;
+      });
+    }
+    btns.forEach(function (b) {
+      b.addEventListener('click', function () {
+        var name = b.getAttribute('data-tab');
+        activate(name);
+        try { sessionStorage.setItem('haren:tab', name); } catch (e) { /* 저장소 막힘 무시 */ }
+      });
+    });
+    activate(saved === 'perf' ? 'perf' : 'ops');
+  }
+
   /* ---------------- 시작 ---------------- */
   function boot() {
+    initTabs();
     if (window.HB && window.HB.initial) {
       applyPayload(window.HB.initial);
     } else {

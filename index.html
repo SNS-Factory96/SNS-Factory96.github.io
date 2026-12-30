@@ -4,10 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#FAF6F0">
-  <meta name="description" content="하렌 | 수익보드 — 오늘의 할 일, 핵심 숫자 4칸, 수익 트랙 파이프라인, 구글 애드센스 현황">
+  <meta name="description" content="하렌 | 수익보드 — 운영·할 일(할 일·D-day·핵심 숫자·수익 트랙)과 성과·퍼널·검색(전환 퍼널·검색 노출·애드센스) 2탭 대시보드">
   <title>하렌 | 수익보드</title>
   <link rel="icon" href="assets/favicon.png">
-  <link rel="stylesheet" href="style.css?v=6fcde8a7">
+  <link rel="stylesheet" href="style.css?v=abf69efb">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
@@ -42,7 +42,13 @@
     <div class="schedule-scroll" id="schedule-strip" aria-label="오늘 자동 스케줄 시간표"></div>
   </header>
 
+  <nav class="tabbar" role="tablist" aria-label="수익보드 탭">
+    <button class="tab-btn is-active" type="button" role="tab" id="tab-btn-ops" aria-controls="tab-ops" aria-selected="true" data-tab="ops">운영 · 할 일</button>
+    <button class="tab-btn" type="button" role="tab" id="tab-btn-perf" aria-controls="tab-perf" aria-selected="false" data-tab="perf">성과 · 퍼널 · 검색</button>
+  </nav>
+
   <main>
+    <div class="tab-panel" id="tab-ops" role="tabpanel" aria-labelledby="tab-btn-ops" data-tab-panel="ops">
 
     <!-- 1. 내가 직접 해야 할 일 & D-day -->
     <section class="panel actions-panel" aria-labelledby="actions-title">
@@ -82,6 +88,10 @@
       <div class="tracks" id="track-list"></div>
     </section>
 
+    </div>
+
+    <div class="tab-panel" id="tab-perf" role="tabpanel" aria-labelledby="tab-btn-perf" data-tab-panel="perf" hidden>
+
     <!-- 4. 전환 퍼널 (조회수 → 클릭 → 수익) -->
     <section class="panel funnel-panel" aria-labelledby="funnel-title">
       <div class="panel-head">
@@ -96,7 +106,21 @@
       <p class="funnel-hint" id="funnel-note"></p>
     </section>
 
-    <!-- 5. 구글 애드센스 현황 -->
+    <!-- 5. 실제 검색 노출(색인) 현황 -->
+    <section class="panel search-panel" aria-labelledby="search-title">
+      <div class="panel-head">
+        <div>
+          <h2 class="panel-title" id="search-title">실제 검색 노출(색인) 현황</h2>
+          <p class="panel-sub" id="search-sub">구글 site: 검색 · 네이버 검색 직접 확인 (읽기 전용)</p>
+        </div>
+        <span class="pill amber"><span class="dot"></span><span id="search-updated">2026-12-31 확인</span></span>
+      </div>
+      <div class="search-summary" id="search-summary"></div>
+      <div class="search-table" id="search-table"></div>
+      <p class="search-note" id="search-note"></p>
+    </section>
+
+    <!-- 6. 구글 애드센스 현황 -->
     <section class="panel adsense-panel" aria-labelledby="adsense-title">
       <div class="panel-head">
         <div>
@@ -114,6 +138,7 @@
       <div class="as-table" id="adsense-table"></div>
     </section>
 
+    </div>
   </main>
 
   <footer class="foot">
@@ -124,6 +149,6 @@
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <script type="module" src="data-firebase.js"></script>
-<script src="app.js?v=86a021fd"></script>
+<script src="app.js?v=ceea876b"></script>
 </body>
 </html>
