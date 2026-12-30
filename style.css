@@ -393,6 +393,7 @@ section { min-width: 0; }
 
 /* ---------- 5. 전환 퍼널 ---------- */
 .dday-kind.k-여행 { background: var(--gold-soft); color: var(--gold-ink); }
+.dday-kind.k-이체 { background: var(--rose-2); color: var(--rose-ink); }
 .funnel-panel { background: linear-gradient(180deg, #FFFDF9 0%, #FCF6F0 100%); }
 .funnel-summary { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin-bottom: 12px; }
 @media (min-width: 720px) { .funnel-summary { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; } }
