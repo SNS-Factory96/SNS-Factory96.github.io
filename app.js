@@ -24,10 +24,10 @@
       { time: '21:30', name: '국제무역사 퀴즈 5+5', short: '무역사 퀴즈', desc: '국제무역사·무역영어 퀴즈 미니앱 저녁 5문제·5단어 누적' }
     ],
     kpis: [
-      { id: 'publish', title: '오늘 4트랙 발행', value: '4/4', sub: '한입 2편 · 오토 2편 · 무역사 3채널 · kove 2편 공개', badge: 'kove 12/30 00:00·06:00·12:00 3편 예약 · 뷰티 4세트 승인 대기', tone: 'amber', theme: 'plum' },
-      { id: 'adsense', title: '애드센스 심사', value: '4/4', sub: '4곳 모두 준비 중 (정책 위반 0건) · GSC 3곳 등록·색인 요청', badge: '누적 74편 (무역사 24 · 한입 21 · 오토 21 · kove 8)', tone: 'amber', theme: 'rose' },
-      { id: 'gumroad', title: 'Gumroad 상품', value: '5종', sub: '$7~$9 PDF·노션 템플릿 게시 · 조회 38 · 판매 0', badge: '누적 판매 0건 · $0 (12/29 23:45 기준)', tone: 'rose', theme: 'paper' },
-      { id: 'jobs', title: '사람인 구직', value: '24건', sub: '24건 지원 · 15곳 열람 · 포스코와이드 서류 발표 대기 · ㈜리탈 1월 면접 대기', badge: '내일 12/30 15:00 티엑스글로벌 면접', tone: 'amber', theme: 'paper' }
+      { id: 'publish', title: '오늘 4트랙 발행', value: '4/4', sub: '한입 자동차세 연납 4채널 · 오토 연말정산 · 무역사 3채널 · kove 7번 글+첫 릴스', badge: 'kove 패션 4세트(20종)·뷰티 4세트(16종) 링크 변환 대기', tone: 'amber', theme: 'plum' },
+      { id: 'adsense', title: '애드센스 심사', value: '4/4', sub: '4곳 모두 준비 중 (정책 위반 0건) · GSC 3곳 등록·색인 요청', badge: '누적 80편 (무역사 25 · 한입 22 · 오토 22 · kove 11)', tone: 'amber', theme: 'rose' },
+      { id: 'gumroad', title: 'Gumroad 상품', value: '5종', sub: '$7~$9 PDF·노션 템플릿 게시 · 조회 41 · 판매 0', badge: '누적 판매 0건 · $0 (12/30 23:36 기준)', tone: 'rose', theme: 'paper' },
+      { id: 'jobs', title: '사람인 구직', value: '25건', sub: '25건 지원 · 15곳 열람 · 티엑스글로벌 면접 완료(결과 대기) · 포스코와이드·㈜리탈 결과 대기', badge: '후지테크코리아 지원 완료 (12/30 12:29)', tone: 'amber', theme: 'paper' }
     ],
     tracks: [
       {
@@ -36,15 +36,17 @@
           { label: 'kove-archive.blogspot.com', url: 'https://kove-archive.blogspot.com/' },
           { label: '/p/winter-lookbook-4.html · 겨울 룩북 4세트', url: 'https://kove-archive.blogspot.com/p/winter-lookbook-4.html' },
           { label: '/p/winter-beauty-4.html · 겨울 뷰티 4선', url: 'https://kove-archive.blogspot.com/p/winter-beauty-4.html' },
+          { label: '12/30 겨울 패션 클래식 20종', url: 'https://kove-archive.blogspot.com/2026/12/winter-classic-layers-20.html' },
           { label: '/p/4.html · 링크 모음', url: 'https://kove-archive.blogspot.com/p/4.html' },
           { label: 'linktr.ee/ko.ve_', url: 'https://linktr.ee/ko.ve_' },
           { label: '인스타 @ko.ve_', url: 'https://www.instagram.com/ko.ve_/' },
+          { label: '릴스 7번 겨울 패션 · 첫 3D 캐릭터', url: 'https://www.instagram.com/ko.ve_/reel/DhjGMSHg4iz/' },
           { label: '스레드 @ko.ve_', url: 'https://www.threads.com/@ko.ve_' }
         ],
         revenue: ['쿠팡 파트너스', '애드센스'],
         schedule: '매일 21:00 쿠팡 추천 · 뷰티·패션 고정 → 전 채널 발행',
-        status: '12/29 겨울 뷰티 4세트(16종) 보드 전달 · 겨울 모노톤 코디(12:00)·뷰티 글램 케어 13종(18:00) 공개 · 12/30 00:00·06:00·12:00 3편 예약 · 4곳 프사·문구 리브랜딩',
-        bottleneck: '쿠팡 파트너스 사이트 등록 심사 중 · 12/29 뷰티 4세트(16종) 승인·링크 변환 대기 · 12/30 예약 3편',
+        status: '12/30 7번 「겨울 패션 클래식 20종」(12:00) 공개 · 첫 3D 캐릭터 릴스 @ko.ve_ 업로드(124회 조회) · 겨울 패션 4세트(20종) 보드 전달 · 누적 11편',
+        bottleneck: '쿠팡 파트너스 사이트 등록 심사 중 · 12/29 뷰티 4세트(16종)·12/30 패션 4세트(20종) 승인·링크 변환 대기',
         badge: { text: '심사 중', tone: 'amber' },
         stages: [
           { label: '발행', state: 'done' },
@@ -65,7 +67,7 @@
         ],
         revenue: ['애드센스', '$7·$9 Gumroad'],
         schedule: '매일 09:00 단독 기획 · 블로그·X·카톡·유튜브 쇼츠 4채널',
-        status: '12/29 「2026·2027 이직·퇴사 체크리스트 — 퇴직금 DB vs DC·연차수당·실업급여」(12:00) + 「2027 최저임금 10,700원」 (05:41) — X·카톡·쇼츠 3채널 발행(18:15~18:28)',
+        status: '12/30 「2027년 1월 자동차세 연납 신청·할인율·카드 혜택 계산법」(09:30) — 블로그·X·카톡·쇼츠(JSu2aYaLHTc) 4채널 발행 완료 · 누적 22편',
         bottleneck: '애드센스 심사 중 · 블로그·X·카톡·쇼츠 4채널 발행 중',
         badge: { text: '심사 중', tone: 'amber' },
         stages: [
@@ -83,6 +85,7 @@
           { label: '7일 생활 리셋 플래너 $9', url: 'https://solasfactory.gumroad.com/l/otwpwl' },
           { label: 'AI 경비·지출결의·예실 마감 보드', url: 'https://sky-elm-fce.notion.site/AI-44457fa177b98181bed4cf46171e7230?source=copy_link' },
           { label: 'AI 미수금 회수·거래처 정산 추적 보드', url: 'https://sky-elm-fce.notion.site/AI-44557fa177b98178a2b0f00f0bc6dc96?source=copy_link' },
+          { label: 'AI 연말정산·증빙·절세 체크리스트 보드', url: 'https://sky-elm-fce.notion.site/AI-44657fa177b981d19a88c51dcf80427f?source=copy_link' },
           { label: '업무 인수인계 노션 템플릿', url: 'https://sky-elm-fce.notion.site/AI-43e57fa177b981479ceef7517f2f96f8?source=copy_link' },
           { label: '연말 성과평가 노션 템플릿', url: 'https://sky-elm-fce.notion.site/AI-43f57fa177b98131ace0e015f714e7ce?source=copy_link' },
           { label: '연봉 협상·면접 노션 템플릿', url: 'https://sky-elm-fce.notion.site/AI-44057fa177b981679a34e599947c901e?source=copy_link' },
@@ -92,7 +95,7 @@
         ],
         revenue: ['애드센스', '$9 Gumroad'],
         schedule: '매일 13:00 단독 기획 · 노션 템플릿 + Gumroad 연계 발행',
-        status: '12/29 「2027 신년사·새해 인사말」(05:38) + 「거래처 미수금 독촉·연체 안내 메일」(13:21) 발행 + 전용 노션 「AI 미수금 회수·거래처 정산 추적 보드」(DB 3개·샘플 33행) · 누적 21편',
+        status: '12/30 「2026 귀속 연말정산·증빙 서류 정리 5분 컷」(13:21) 발행 + 전용 노션 「AI 연말정산·증빙·절세 체크리스트 보드」(DB 3개·샘플 34행) · 누적 22편',
         bottleneck: '애드센스 심사 중',
         badge: { text: '심사 중', tone: 'amber' },
         stages: [
@@ -115,7 +118,7 @@
         ],
         revenue: ['애드센스', 'OGQ 스티커', '$7 Gumroad'],
         schedule: '매일 17:00 스레드·인스타·유튜브 쇼츠 3채널 · 07:30·21:30 퀴즈 5+5 누적',
-        status: '12/29 스레드 14일차 해상보험증권과 협회적하약관 · 인스타 11일차 국제운송규칙과 클레임 · 쇼츠 10일차 국제복합운송 · 퀴즈 17회차 반영(누적 95문제·105단어)',
+        status: '12/30 스레드 15일차(1편 출제예상 30선) · 인스타 12일차 해상보험계약 · 쇼츠 11일차 국제운송규칙 · 블로그 18차 추심결제방식 공개(25편) · 퀴즈 19회차 반영(누적 105문제·115단어)',
         bottleneck: '애드센스 4곳 준비 중 (be-reality66 12/28 21:07 재요청) · OGQ 스티커 2세트 심사 중 (12/20·12/22) · 퀴즈 스토어 초안 비공개 보류',
         badge: { text: '심사 중', tone: 'amber' },
         stages: [
@@ -132,8 +135,8 @@
         ],
         revenue: ['설문 적립'],
         schedule: '매일 05:00 아침 루틴에서 출석·새 설문 확인',
-        status: '파우더룸 35P(+1P, 12/29 출석) · 패널나우 2,193P · r122559 670P 조기 마감(22:30) · 퀵폴 6P 대기',
-        bottleneck: '패널나우 정산 계좌 등록 필요 · 새 설문 메일 대기',
+        status: '파우더룸 36점(+1점, 12/30 05:05) · 패널나우 2,302P(출석 4/10 · 퀵폴 2건 +9P · 보너스 +100P) · 유료 설문 진행 중단',
+        bottleneck: '패널나우 유료 설문 중단(2,302P 보유) · 정산 계좌 미등록',
         badge: { text: '적립 중', tone: 'green' },
         stages: [
           { label: '가입', state: 'done' },
@@ -148,19 +151,20 @@
           { label: '사람인', url: 'https://www.saramin.co.kr/' },
           { label: '입사지원 현황', url: 'https://www.saramin.co.kr/zf_user/persons/apply-status-list' },
           { label: '티엑스글로벌 공고 · 포워딩 운영·서류', url: 'https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55922070' },
+          { label: '후지테크코리아 공고 · 구매', url: 'https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55820583' },
           { label: '포스코와이드 공고 · 행정사무', url: 'https://poscowide.applyin.co.kr/jobs/24057' },
           { label: '포스코와이드 지원확인·수정', url: 'https://poscowide.applyin.co.kr/jobs/24057/applications/check-status' }
         ],
         revenue: ['정규직 이직'],
         schedule: '공고 맞춤 이력서 수정 → 입사지원 → A4 PDF 저장',
-        status: '총 24건 지원 · 15곳 열람 · 티엑스글로벌 대면 면접 확정(12/30 15:00) · 포스코와이드 최종지원 완료(수험번호 100077) · ㈜리탈 인적성 제출 완료 · 후지테크 확인본 검토 대기',
-        bottleneck: '티엑스글로벌 대면 면접 12/30(수) 15:00 · 포스코와이드 서류 발표 대기 · ㈜리탈 1차 면접 연락 대기 (1월 중)',
-        badge: { text: '면접 예정', tone: 'amber' },
+        status: '총 25건 지원 · 15곳 열람 · 후지테크코리아 지원 완료(12/30 12:29, 사본 40873890) · 티엑스글로벌 송도 면접 완료(15:00, 결과·면접비 대기) · 포스코와이드·㈜리탈 결과 대기',
+        bottleneck: '티엑스글로벌 면접 결과·면접비 대기 · 포스코와이드 서류 발표 대기 · ㈜리탈 1차 면접 연락 대기 (1월 중)',
+        badge: { text: '결과 대기', tone: 'amber' },
         stages: [
-          { label: '지원 24건', state: 'done' },
+          { label: '지원 25건', state: 'done' },
           { label: '열람 15곳', state: 'done' },
-          { label: '서류 통과', state: 'wait' },
-          { label: '면접 12/30', state: 'wait' }
+          { label: '면접 12/30 완료', state: 'done' },
+          { label: '결과 대기', state: 'wait' }
         ]
       }
     ],
@@ -179,43 +183,74 @@
       ]
     },
     funnel: {
-      updated: '2026-12-29 23:50 KST',
+      updated: '2026-12-30 23:45 KST',
       summary: [
-        { k: '블로그 4곳 조회', v: '877', s: '무역사 377 · 한입 260 · kove 148 · 오토 92' },
-        { k: '스레드 조회', v: '946', s: '@berealty.96 최근 30일 · 조회한 사람 603' },
-        { k: '링크트리 CTR', v: '4%', s: '누적 25뷰 → 1클릭 · 7일 8뷰 0클릭' },
-        { k: 'Gumroad 전환', v: '0%', s: '조회 38 → 판매 0건 · $0' }
+        { k: '블로그 4곳 조회', v: '991', s: '무역사 385 · 한입 334 · kove 176 · 오토 96' },
+        { k: '스레드 조회', v: '988', s: '@berealty.96 최근 30일 · 조회한 사람 627' },
+        { k: '링크트리 CTR', v: '4%', s: '누적 25뷰 → 1클릭 · 7일 7뷰 0클릭' },
+        { k: 'Gumroad 전환', v: '0%', s: '조회 41 → 판매 0건 · $0' }
       ],
-      note: '미노출 = 앱·웹에 수치가 없음 · 미확인 = 이번에 로그인 세션을 못 열음 · 블로그 4곳 검색 유입 0(소스·검색어는 Blogger 통계에 미노출) · kove 통계는 12/29 05:15 기준 · 기준 12/29 23:50 KST',
+      note: '통계 미제공 = 앱·웹에 수치가 없음 · 미확인 = 이번에 로그인 세션을 못 열음 · 블로그 트래픽 소스·검색어는 Blogger 통계에서 제공하지 않음 · @ko.ve_ 스레드 인사이트는 웹 계정 전환 미지원으로 미확인 · 기준 12/30 23:45 KST',
       rows: [
-        { group: '블로그', name: 'AI 오토파일럿', handle: 'ai-autopilot-kr.blogspot.com', views: '92', viewsSub: '7일 45 · 오늘 9', clicks: '미노출', clicksSub: '아웃바운드 클릭 추적 없음', ctr: '—', note: '글 21편 · 검색 유입 0 · 외부 리퍼러 0 · 인기 글 연말 성과평가 2' },
-        { group: '블로그', name: '한입 브리핑', handle: 'onebite-briefing.blogspot.com', views: '260', viewsSub: '7일 110 · 오늘 10', clicks: '미노출', clicksSub: '아웃바운드 클릭 추적 없음', ctr: '—', note: '글 21편 · 검색 유입 0 · t.co 9(05:15) · 인기 글 전세대출·월세 10' },
-        { group: '블로그', name: 'kove 아카이브', handle: 'kove-archive.blogspot.com', views: '148', viewsSub: '7일 43 · 05:15 기준', clicks: '미노출', clicksSub: '아웃바운드 클릭 추적 없음', ctr: '—', note: '글 8편(12:00·18:00 공개) · 검색 유입 0 · SNS 19(facebook·threads) · 23:50 재조회 로그인 차단' },
-        { group: '블로그', name: '하루 1개념 · 국제무역사 공부방', handle: 'be-reality66.blogspot.com', views: '377', viewsSub: '7일 99 · 오늘 8', clicks: '미노출', clicksSub: '아웃바운드 클릭 추적 없음', ctr: '—', note: '글 24편 · 인기 글 9차 국제항공운송 15 · 13차 해상위험 7 · 검색어 통계 미노출' },
-        { group: '스레드', name: '스레드 @berealty.96', handle: 'threads.com/@berealty.96', views: '946', viewsSub: '최근 30일 · 조회한 사람 603', clicks: '미노출', clicksSub: '링크 클릭 통계 없음', ctr: '—', note: '순 팔로워 +2 · 반응 4 · 인기 글 해상보험계약 40 · 해상·항공 운송규칙 33' },
-        { group: '스레드', name: '스레드 @ko.ve_', handle: 'threads.com/@ko.ve_', views: '미확인', viewsSub: '세션이 @berealty.96로 로그인됨', clicks: '미확인', clicksSub: '—', ctr: '—', note: '12/30 재조회 예정' },
-        { group: '인스타', name: '인스타 @berealty.96', handle: 'instagram.com/berealty.96', views: '미노출', viewsSub: '게시물 11 · 팔로워 0', clicks: '0', clicksSub: '프로필 방문 0 · 외부 링크 누름 0', ctr: '—', note: '웹 인사이트에서 조회수·조회한 사람 "--" · 게시물 반응 0' },
-        { group: '인스타', name: '인스타 @ko.ve_', handle: 'instagram.com/ko.ve_', views: '미확인', viewsSub: '게시물 6 · 팔로워 0', clicks: '미확인', clicksSub: '—', ctr: '—', note: '웹 세션이 @berealty.96라 인사이트 미확인' },
-        { group: '링크트리', name: 'linktr.ee/ko.ve_', handle: 'linktr.ee/ko.ve_', views: '25', viewsSub: '누적 25 · 7일 8', clicks: '1', clicksSub: '누적 1클릭 · 7일 0클릭', ctr: '4%', note: 'Direct 유입 · 최상단 7개 링크 Publish · Bio 대가성 문구 복구 · New contacts 0' },
-        { group: 'Gumroad', name: 'Gumroad 5종 상품', handle: 'solasfactory.gumroad.com', views: '38', viewsSub: '11/29~12/29 · 판매 0 · $0', clicks: '0 판매', clicksSub: '체크아웃 데이터 0 · UTM 링크 0', ctr: '0%', note: '상품별 조회: 스터디 플래너 18 · 머니 트래커 9 · 한입 체크리스트 7 · AI 프롬프트 4 · 7일 리셋 0 · Direct 25' }
+        { group: '블로그', name: 'AI 오토파일럿', handle: 'ai-autopilot-kr.blogspot.com', views: '96', viewsSub: '7일 37 · 오늘 2', clicks: '통계 미제공', clicksSub: '아웃바운드 클릭 추적 없음', ctr: '—', note: '글 22편(12/30 연말정산 공개) · 검색어·리퍼러 통계 미제공' },
+        { group: '블로그', name: '한입 브리핑', handle: 'onebite-briefing.blogspot.com', views: '334', viewsSub: '7일 162 · 오늘 30', clicks: '통계 미제공', clicksSub: '아웃바운드 클릭 추적 없음', ctr: '—', note: '글 22편(12/30 자동차세 연납 공개) · 검색어·리퍼러 통계 미제공' },
+        { group: '블로그', name: 'kove 아카이브', handle: 'kove-archive.blogspot.com', views: '176', viewsSub: '7일 56 · 오늘 3', clicks: '통계 미제공', clicksSub: '아웃바운드 클릭 추적 없음', ctr: '—', note: '글 11편(12/30 00:00·06:00·12:00 3편 공개) · 검색어·리퍼러 통계 미제공' },
+        { group: '블로그', name: '하루 1개념 · 국제무역사 공부방', handle: 'be-reality66.blogspot.com', views: '385', viewsSub: '7일 100 · 오늘 7', clicks: '통계 미제공', clicksSub: '아웃바운드 클릭 추적 없음', ctr: '—', note: '글 25편(18차 추심결제방식 12/30 16:05 공개) · 검색어·리퍼러 통계 미제공' },
+        { group: '스레드', name: '스레드 @berealty.96', handle: 'threads.com/@berealty.96', views: '988', viewsSub: '최근 30일 · 조회한 사람 627', clicks: '통계 미제공', clicksSub: '링크 클릭 통계 없음', ctr: '—', note: '순 팔로워 +2 · 반응 4 · 상위 글 12차 41회 · 11차 37회 · 14차 35회 · 15차 24회' },
+        { group: '스레드', name: '스레드 @ko.ve_', handle: 'threads.com/@ko.ve_', views: '미확인', viewsSub: '세션 @berealty.96 · 웹 전환 미지원', clicks: '미확인', clicksSub: '—', ctr: '—', note: 'Threads 웹은 다계정 전환 불가 · @ko.ve_ 팔로워 0 · 게시물 3' },
+        { group: '인스타', name: '인스타 @berealty.96', handle: 'instagram.com/berealty.96', views: '통계 미제공', viewsSub: '게시물 12 · 팔로워 0', clicks: '0', clicksSub: '프로필 방문 0 · 외부 링크 누름 0', ctr: '—', note: '12일차 게시물(12/30) 조회수·조회한 사람 "--" · 게시물 반응 0' },
+        { group: '인스타', name: '인스타 @ko.ve_', handle: 'instagram.com/ko.ve_', views: '124', viewsSub: '첫 릴스(12/30) · 조회한 사람 105', clicks: '0', clicksSub: '프로필 활동 0 · 좋아요·댓글·저장·공유 0', ctr: '—', note: '게시물 7 · 팔로워 0 · 릴스 비팔로워 100% · 계정 개요(최근 30일) 조회수 0 표시' },
+        { group: '링크트리', name: 'linktr.ee/ko.ve_', handle: 'linktr.ee/ko.ve_', views: '25', viewsSub: '누적 25 · 7일 7', clicks: '1', clicksSub: '누적 1클릭 · 7일 0클릭', ctr: '4%', note: 'Direct 유입 · 15개 링크 1페이지 · 최상단 7개 링크 Publish · New contacts 0' },
+        { group: 'Gumroad', name: 'Gumroad 5종 상품', handle: 'solasfactory.gumroad.com', views: '41', viewsSub: '11/30~12/30 · 판매 0 · $0', clicks: '0 판매', clicksSub: '체크아웃 데이터 0 · UTM 링크 0', ctr: '0%', note: '상품별 조회: 스터디 플래너 18 · 머니 트래커 9 · 한입 체크리스트 8 · AI 프롬프트 5 · 7일 리셋 1 · Direct 28' }
       ]
+    },
+    searchIndex: {
+      updated: '2026-12-31 00:29 KST',
+      method: '구글 site:도메인 검색 · 네이버 site:도메인·도메인·최신 글 제목 검색 직접 확인 (읽기 전용)',
+      summary: [
+        { k: '구글 노출 블로그', v: '4 / 4', s: '4곳 모두 site: 검색결과에 홈 이상 표시' },
+        { k: '구글 확인 결과', v: '12건', s: '생략 결과 포함 · 홈 4 · 글·페이지 8' },
+        { k: '네이버 노출', v: '0 / 4', s: 'site: 결과 없음 · 제목·도메인 검색에도 없음' },
+        { k: '12/30 글 노출', v: '0 / 4', s: '구글 결과에 12/30 새 글 없음' }
+      ],
+      rows: [
+        { id: 'ai-autopilot-kr', name: 'AI 오토파일럿', host: 'ai-autopilot-kr.blogspot.com', state: '일부 노출', tone: 'amber',
+          google: '2건', googleNote: '기본 1건(홈) · 생략 포함 2건 · 12/30 글 없음',
+          googleRep: '홈 + 12/20 주간보고 요약 글 1편',
+          naver: '0건', naverNote: 'site: 결과 없음 · 연말정산 제목 검색에도 없음' },
+        { id: 'onebite-briefing', name: '한입 브리핑', host: 'onebite-briefing.blogspot.com', state: '일부 노출', tone: 'amber',
+          google: '2건', googleNote: '기본 1건(홈) · 생략 포함 2건 · 12/30 글 없음',
+          googleRep: '홈 + 12/20 신용점수제 글 1편',
+          naver: '0건', naverNote: 'site: 결과 없음 · 자동차세 제목 검색에도 없음' },
+        { id: 'kove-archive', name: 'kove 아카이브', host: 'kove-archive.blogspot.com', state: '일부 노출', tone: 'amber',
+          google: '4건', googleNote: '기본 3건 · 생략 포함 4건 · 12/30 글 없음',
+          googleRep: '홈 + 모음 페이지 2곳 + 12/19 뷰티 글 1편',
+          naver: '0건', naverNote: 'site: 결과 없음 · 겨울 패션 제목 검색에도 없음' },
+        { id: 'be-reality66', name: '하루 1개념 · 국제무역사 공부방', host: 'be-reality66.blogspot.com', state: '일부 노출', tone: 'amber',
+          google: '4건', googleNote: '생략 포함 4건 · 12/30 글 없음 · 청소년 유해 결과 제외 안내',
+          googleRep: '홈 + 12/13 무역계약·해외 토픽 글 + 2025/02 글',
+          naver: '0건', naverNote: 'site: 결과 없음 · 추심결제방식 제목 검색에도 없음' }
+      ],
+      note: '확인 시각 2026-12-31 00:29 KST · 구글은 로그인(un.realty.96@gmail.com) · KR 검색 환경 기준 site:도메인 검색, 네이버는 site:도메인·도메인·최신 글 제목 검색. 구글은 전체 색인 건수를 표시하지 않아 화면에 실제로 표시된 결과 수만 셌고, 기본 검색은 유사 결과를 생략하므로 생략 결과 포함(filter=0) 수를 함께 적음. be-reality66은 구글에서 청소년에게 유해한 결과 제외 안내가 떠 성인인증 없이 일부 결과를 보지 못함. 네이버는 blogspot.com 결과에 robots.txt로 인해 정보를 수집할 수 없습니다 라고 표시하며 4곳 모두 결과가 없음. GSC 등록·색인 요청(12/29~30) 반영은 다음 날 이후 다시 확인 필요.'
     }
   };
 
   var DEFAULT_ACTIONS = [
-    { id: 'txg_interview', ord: 1, group: 'soon', badge: '12/30(수) 15:00', tone: 'plum', label: '티엑스글로벌 대면 면접', detail: '송도 스마트스퀘어 A동 1318호 · 11:30 리마인드 + 역질문 체크리스트 자동 발송' },
-    { id: 'fujitech_review', ord: 2, group: 'soon', badge: '검토 대기', tone: 'amber', label: '후지테크코리아 확인본 검토', detail: '맞춤 이력서·지원 확인본 검토 후 제출 여부 결정 · 12/30 면접 뒤 처리' },
-    { id: 'fukuoka_fuel', ord: 3, group: 'soon', badge: '1/1 재확인', tone: 'amber', label: '후쿠오카·유후인 유류할증료 재확인', detail: '5/21~23 3주년 여행 · 1/1 유류할증료 인하 반영 후 항공권·료칸 예약' },
-    { id: 'kove_beauty_1229', ord: 4, group: 'money', badge: '승인 대기', tone: 'rose', label: 'kove 뷰티 4세트(16종) 승인', detail: '12/29 탐색 보드 4장 · 쿠팡 링크 변환·발행 사전 승인 대기' },
-    { id: 'youtube_link_auth', ord: 5, group: 'money', badge: '1분 컷', tone: 'green', label: '유튜브 2채널 외부 링크 일회성 인증', detail: '@onebite_fin · @berealty.96 · 폰 인증 1분' },
-    { id: 'panelnow_account', ord: 6, group: 'money', badge: '2,193P', tone: 'gold', label: '패널나우 정산 계좌 등록', detail: '보유 2,193P · 계좌 등록 후 출금 가능' }
+    { id: 'fukuoka_fuel', ord: 1, group: 'soon', badge: '1/1 14:00', tone: 'amber', label: '후쿠오카·유후인 유류할증료 재확인', detail: '5/21~23 3주년 여행 · 1/1 14:00 자동 조회 예약 · 25→17단계 인하 후 항공권·료칸 예약' },
+    { id: 'transfer_0105', ord: 2, group: 'soon', badge: '1/5 09:00', tone: 'plum', label: '월급날 지인 이체 125,999원', detail: '에스파 연습실·스튜 55,125원 · 에스파 감독님 37,500원 · 매니악 연습실·스튜 33,374원' },
+    { id: 'txg_result', ord: 3, group: 'soon', badge: '결과 대기', tone: 'amber', label: '티엑스글로벌 면접 결과·면접비 대기', detail: '12/30 15:00 송도 면접 완료 · 연봉 3,100만·퇴직금 별도·연말 보너스 200만 구두 · 면접비 지급 대기' },
+    { id: 'kove_fashion_1230', ord: 4, group: 'money', badge: '승인 대기', tone: 'rose', label: 'kove 겨울 패션 4세트(20종) 승인', detail: '12/30 탐색 보드 4장(661,070원) · 쿠팡 링크 변환·발행 사전 승인 대기' },
+    { id: 'kove_beauty_1229', ord: 5, group: 'money', badge: '승인 대기', tone: 'rose', label: 'kove 뷰티 4세트(16종) 승인', detail: '12/29 탐색 보드 4장 · 쿠팡 링크 변환·발행 사전 승인 대기' },
+    { id: 'youtube_link_auth', ord: 6, group: 'money', badge: '1분 컷', tone: 'green', label: '유튜브 2채널 외부 링크 일회성 인증', detail: '@onebite_fin · @berealty.96 · 폰 인증 1분' },
+    { id: 'panelnow_account', ord: 7, group: 'money', badge: '2,302P', tone: 'gold', label: '패널나우 정산 계좌 등록', detail: '보유 2,302P · 유료 설문 중단 · 계좌 등록 후 출금 가능' }
   ];
 
-  var DDAY_SUMMARY = '티엑스글로벌 대면 면접 12/30 15:00 → 애드센스 4곳 결과 대기(준비 중) · 후쿠오카·유후인 유류할증료 1/1 재확인 · 포스코와이드 서류 발표 대기(수험번호 100077) · ㈜리탈 1월 1차 면접 대기';
+  var DDAY_SUMMARY = '티엑스글로벌 면접 완료(12/30 15:00) → 결과·면접비 대기 · 애드센스 4곳 결과 대기(준비 중) · 후쿠오카·유후인 유류할증료 1/1 14:00 재확인 · 1/5 09:00 지인 이체 125,999원 · 포스코와이드 서류 발표 대기(수험번호 100077) · ㈜리탈 1월 1차 면접 대기';
   var DEFAULT_DDAYS = [
-    { id: 'txg_interview', date: '2026-12-30', kind: '면접', label: '티엑스글로벌 대면 면접', where: '15:00 · 송도 스마트스퀘어 A동 1318호' },
+    { id: 'txg_interview', date: '2026-12-30', kind: '면접', label: '티엑스글로벌 송도 면접 · 완료', where: '15:00 완료 · 결과·면접비 대기 (연봉 3,100만·수습 100%)' },
     { id: 'adsense_review', date: '2026-12-29', kind: '심사', label: '애드센스 4곳 재검토 · 준비 중', where: '4곳 모두 준비 중 · be-reality66 12/28 21:07 재요청 · 정책 위반 0건' },
-    { id: 'fukuoka_fuel', date: '2027-01-01', kind: '여행', label: '후쿠오카·유후인 유류할증료 재확인', where: '5/21~23 3주년 · 1/1 유류할증료 반영 후 항공권·료칸 예약' },
+    { id: 'fukuoka_fuel', date: '2027-01-01', kind: '여행', label: '후쿠오카·유후인 유류할증료 재확인', where: '14:00 자동 재확인 예약 · 5/21~23 3주년 · 1/1 25→17단계 인하 후 항공권·료칸 예약' },
+    { id: 'transfer_0105', date: '2027-01-05', kind: '이체', label: '지인 이체 125,999원', where: '09:00 알림 예약 · 에스파 연습실·스튜 55,125원 · 에스파 감독님 37,500원 · 매니악 연습실·스튜 33,374원' },
     { id: 'posco_final', date: '2026-12-25', kind: '구직', label: '포스코와이드 최종지원 · 제출 완료', where: '수험번호 100077 · 12/25 13:18 제출 · 서류 발표 대기' },
     { id: 'lital_aptitude', date: '2026-12-24', kind: '구직', label: '㈜리탈 BOM 인적성검사 · 제출 완료', where: 'KHAI-P·KHAI-O 제출 완료 (12/24) · 1월 중 1차 면접 대기' }
   ];
@@ -384,6 +419,7 @@
     renderKpis();
     renderTracks();
     renderFunnel();
+    renderSearchIndex();
     renderAdsense();
     updateSyncLabel();
   }
@@ -596,7 +632,7 @@
       h('span', { text: 'CTR' })
     ));
     ((f && f.rows) || []).forEach(function (r) {
-      var mute = (r.views === '미노출' || r.views === '미확인');
+      var mute = (r.views === '통계 미제공' || r.views === '미확인');
       wrap.appendChild(h('div', { class: 'fn-row' },
         h('div', { class: 'fn-main' },
           h('div', { class: 'fn-title' },
@@ -625,6 +661,70 @@
 
     var note = $('funnel-note');
     if (note) note.textContent = (f && f.note) || '';
+  }
+
+  function renderSearchIndex() {
+    var s = (state.board && state.board.searchIndex) || DEFAULT_BOARD.searchIndex;
+    if (!s) return;
+    var sub = $('search-sub');
+    if (sub) sub.textContent = s.method || '구글 site: 검색 · 네이버 검색 직접 확인 (읽기 전용)';
+    var upd = $('search-updated');
+    if (upd) upd.textContent = s.updated ? (s.updated + ' 확인') : '—';
+
+    var sum = $('search-summary');
+    if (sum) {
+      sum.textContent = '';
+      (s.summary || []).forEach(function (it) {
+        sum.appendChild(h('div', { class: 'si-stat' },
+          h('div', { class: 'si-stat-k', text: it.k }),
+          h('div', { class: 'si-stat-v', text: it.v }),
+          h('div', { class: 'si-stat-s', text: it.s })
+        ));
+      });
+    }
+
+    var wrap = $('search-table');
+    if (!wrap) return;
+    wrap.textContent = '';
+    wrap.appendChild(h('div', { class: 'si-head' },
+      h('span', { text: '블로그' }),
+      h('span', { text: '구글 노출' }),
+      h('span', { text: '대표 노출' }),
+      h('span', { text: '네이버' })
+    ));
+    (s.rows || []).forEach(function (r) {
+      var links = h('div', { class: 'si-links' },
+        h('a', { class: 'tlink', href: 'https://www.google.com/search?q=' + encodeURIComponent('site:' + r.host) }, '구글 site: 검색', h('span', { html: ICONS.ext })),
+        h('a', { class: 'tlink', href: 'https://search.naver.com/search.naver?query=' + encodeURIComponent(r.host) }, '네이버 검색', h('span', { html: ICONS.ext }))
+      );
+      wrap.appendChild(h('div', { class: 'si-row', 'data-id': r.id },
+        h('div', { class: 'si-main' },
+          h('div', { class: 'si-title' },
+            h('span', { class: 'si-name', text: r.name }),
+            r.state ? h('span', { class: 'pill ' + (r.tone || 'amber') }, h('span', { class: 'dot' }), r.state) : null
+          ),
+          h('span', { class: 'si-host', text: r.host }),
+          links
+        ),
+        h('div', { class: 'si-cell' },
+          h('span', { class: 'cell-k', text: '구글 노출' }),
+          h('span', { class: 'cell-v', text: r.google }),
+          h('span', { class: 'cell-s', text: r.googleNote })
+        ),
+        h('div', { class: 'si-cell' },
+          h('span', { class: 'cell-k', text: '대표 노출' }),
+          h('span', { class: 'cell-v sm', text: r.googleRep })
+        ),
+        h('div', { class: 'si-cell mute' },
+          h('span', { class: 'cell-k', text: '네이버' }),
+          h('span', { class: 'cell-v', text: r.naver }),
+          h('span', { class: 'cell-s', text: r.naverNote })
+        )
+      ));
+    });
+
+    var note = $('search-note');
+    if (note) note.textContent = s.note || '';
   }
 
   function asCell(label, ok, value, cls) {
@@ -789,8 +889,41 @@
     refreshTimer = setTimeout(refresh, 350);
   }
 
+  /* ---------------- 탭 전환 ---------------- */
+  function initTabs() {
+    var btns = document.querySelectorAll('.tab-btn');
+    var panels = document.querySelectorAll('.tab-panel');
+    if (!btns.length || !panels.length) return;
+    var saved = null;
+    try { saved = sessionStorage.getItem('haren:tab'); } catch (e) { /* 저장소 막힘 무시 */ }
+    function activate(name) {
+      var found = false;
+      panels.forEach(function (p) {
+        if (p.getAttribute('data-tab-panel') === name) found = true;
+      });
+      if (!found) name = 'ops';
+      btns.forEach(function (b) {
+        var on = b.getAttribute('data-tab') === name;
+        b.setAttribute('aria-selected', on ? 'true' : 'false');
+        b.classList.toggle('is-active', on);
+      });
+      panels.forEach(function (p) {
+        p.hidden = p.getAttribute('data-tab-panel') !== name;
+      });
+    }
+    btns.forEach(function (b) {
+      b.addEventListener('click', function () {
+        var name = b.getAttribute('data-tab');
+        activate(name);
+        try { sessionStorage.setItem('haren:tab', name); } catch (e) { /* 저장소 막힘 무시 */ }
+      });
+    });
+    activate(saved === 'perf' ? 'perf' : 'ops');
+  }
+
   /* ---------------- 시작 ---------------- */
   function boot() {
+    initTabs();
     if (window.HB && window.HB.initial) {
       applyPayload(window.HB.initial);
     } else {

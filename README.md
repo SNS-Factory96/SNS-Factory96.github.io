@@ -1,6 +1,6 @@
 # 하렌 | 수익보드
 
-정시우님의 **1인 수익화 대시보드** — 내가 직접 해야 할 일(수익화·이직 6건, 2그룹)과 다가오는 일정·발표 D-day, 핵심 숫자 4칸, 수익 트랙 파이프라인(콘텐츠 4트랙 + 설문 패널 · 사람인 구직), **전환 퍼널(조회수 → 클릭 → 수익)**, 구글 애드센스 현황을 한 화면에서 봅니다. (2026-12-29 23:50 KST 전환 퍼널 추가·동기화)
+정시우님의 **1인 수익화 대시보드** — 상단 헤더 아래 **2탭**으로 나뉩니다: **탭 1 「운영 · 할 일」**(내가 직접 해야 할 일·D-day, 핵심 숫자 4칸, 수익 트랙 파이프라인 6장)과 **탭 2 「성과 · 퍼널 · 검색」**(전환 퍼널, 실제 검색 노출(색인) 현황, 구글 애드센스 현황). (2026-12-31 00:30 KST 개편 · 2탭 분리 · 검색 색인 실측 · 문구 정리)
 
 - 🌐 라이브: **https://sns-factory96.github.io/** (GitHub Pages · `SNS-Factory96/SNS-Factory96.github.io` `main` 브랜치 루트)
 - 📱 미니앱: `haren-revenue-board/` — `pickle://mini-app?id=53224a8c-1681-4338-bd29-a262956cdfe0` (제목 `하렌 | 수익보드`, 아이콘 📊)
@@ -13,14 +13,16 @@
 | # | 영역 | 내용 |
 | --- | --- | --- |
 | 헤더 | `하렌 \| 수익보드` | 로고 + 아바타 + 오늘 날짜 · 자동 스케줄 7개 시간표(`05:00 아침 출석·설문` · `07:30 무역사 퀴즈` · `09:00 한입 브리핑` · `13:00 오토파일럿` · `17:00 국제무역사` · `21:00 kove 추천` · `21:30 무역사 퀴즈`, 다음 차례 강조) |
-| 1 | **내가 직접 해야 할 일** | 수익화·이직 관련 **6건을 2그룹**으로 묶음. 각 항목 = 완료 체크박스 + **날짜/상태 배지** + 짧은 굵은 제목 + 1줄 메모 + 상태 버튼(대기→하는 중→완료). **모든 변경은 Firebase RTDB `/studio/haren` 에 바로 저장** |
-| | 🔥 곧 다가오는 일정 (3) | ① `12/30(수) 15:00` **티엑스글로벌 대면 면접** (송도 스마트스퀘어 A동 1318호 · 11:30 리마인드 + 역질문 체크리스트 자동 발송) ② `검토 대기` **후지테크코리아 확인본 검토** (맞춤 이력서·지원 확인본 검토 후 제출 여부 결정 · 12/30 면접 뒤 처리) ③ `1/1 재확인` **후쿠오카·유후인 유류할증료 재확인** (5/21~23 3주년 여행 · 1/1 유류할증료 인하 반영 후 항공권·료칸 예약) |
-| | 💰 수익화 · 설정 (3) | ④ `승인 대기` **kove 뷰티 4세트(16종) 승인** (12/29 탐색 보드 4장 · 쿠팡 링크 변환·발행 사전 승인 대기) ⑤ `1분 컷` **유튜브 2채널 외부 링크 일회성 인증** (`@onebite_fin` · `@berealty.96` · 폰 인증 1분) ⑥ `2,193P` **패널나우 정산 계좌 등록** (보유 2,193P · 계좌 등록 후 출금 가능) |
-| | 다가오는 일정 · 발표 D-day (5) | `txg_interview` 12/30 D-1 · `adsense_review` 12/29 D-DAY(4곳 모두 준비 중 · be-reality66 12/28 21:07 재요청) · `fukuoka_fuel` 2027-01-01 D-3 · `posco_final` 12/25 제출 완료(확인함 · 수험번호 100077 · 서류 발표 대기) · `lital_aptitude` 12/24 인적성 제출 완료(확인함 · 1월 중 1차 면접 대기). 카드를 누르면 ‘확인함’으로 체크 |
-| 2 | **핵심 숫자 4칸 (KPI)** | ① 오늘 4트랙 발행 `4/4` (한입 2편 · 오토 2편 · 무역사 3채널 · kove 2편 공개, 12/30 3편 예약) ② 애드센스 심사 `4/4` (4곳 모두 준비 중 · 정책 위반 0건 · GSC 3곳 등록·색인 요청 · 누적 74편) ③ Gumroad 상품 `5종` (`mrmxrw` · `exdcfg` · `otwpwl` · `notion-money-tracker` · `notion-study-planner`, 누적 판매 0건 · $0 · 조회 38 · 12/29 23:45 기준) ④ 사람인 구직 `24건` (내일 12/30 15:00 티엑스글로벌 면접 · 포스코와이드 서류 발표 대기 · ㈜리탈 1월 면접 대기) |
-| 3 | **수익 트랙 파이프라인** | ① `kove`(12/29 겨울 뷰티 4세트(16종) 보드 전달 · 겨울 모노톤 코디(12:00)·뷰티 글램 케어 13종(18:00) 공개 · 12/30 3편 예약 · 4곳 프사·문구 리브랜딩) ② `한입 브리핑`(12/29 이직·퇴사 체크리스트(12:00) + 2027 최저임금 10,700원(05:41) · X·카톡·쇼츠 3채널 · 인스타는 하지 않음) ③ `AI 오토파일럿`(12/29 신년사(05:38) + 거래처 미수금 독촉·연체 안내 메일(13:21) + 노션 「AI 미수금 회수·거래처 정산 추적 보드」 DB 3개·샘플 33행 · 누적 21편) 04 `하루 1개념 · 국제무역사 공부방`(12/29 스레드 14일차 해상보험증권 · 인스타 11일차 국제운송규칙 · 쇼츠 10일차 국제복합운송 · 퀴즈 17회차 누적 95문제·105단어) ⑤ `설문 패널`(파우더룸 35P · 패널나우 2,193P · r122559 670P 조기 마감(22:30) · 퀵폴 6P 대기 · 엠브레인 제외) ⑥ `사람인 구직`(총 24건 지원 · 15곳 열람 · 티엑스글로벌 면접 확정 12/30 · 포스코와이드 최종지원 완료 · ㈜리탈 인적성 제출 완료 · 후지테크 확인본 검토 대기) — 모든 계정·채널은 바로 누를 수 있는 `<a>` 링크(`target="_blank"` 없음), 수익원 · 스케줄 · 상태 · 병목 · 4단계 |
-| 4 | **전환 퍼널 — 조회수 → 클릭 → 수익** | 12/29 23:50 KST 읽기 전용 실측. 요약 4칸(블로그 4곳 조회 877 · 스레드 조회 946 · 링크트리 CTR 4% · Gumroad 전환 0%) + 채널 10줄(블로그 4곳: 오토 92·한입 260·kove 148(05:15)·무역사 377 / 스레드 @berealty.96 946(최근 30일·조회한 사람 603) · @ko.ve_ 미확인 / 인스타 @berealty.96 미노출(조회수 "--", 프로필 방문·외부 링크 누름 0) · @ko.ve_ 미확인 / 링크트리 누적 25뷰·1클릭·4%·7일 8뷰 0클릭 / Gumroad 38뷰·0판매·0%·상품별 스터디 18·트래커 9·체크리스트 7·AI 4·7일 리셋 0). 앱·웹에 수치가 없으면 **미노출**, 이번에 로그인 세션을 못 열면 **미확인**으로 표시. 데이터는 `app.js` `DEFAULT_BOARD.funnel` 및 `/studio/haren/board/funnel` |
-| 5 | **구글 애드센스 현황** | 마스터 `un.realty.96@gmail.com` (`pub-4368809160373435`, 표준 사용자 수락 — 루나 `siu.luna.sns1@gmail.com`) + `https://adsense.google.com/` 링크. 블로그 4곳 표: **4곳 모두 준비 중**(`be-reality66`은 12/28 21:07 재요청 · 정책 위반 0건 · `ai-autopilot-kr`·`kove-archive`는 ads.txt 200 라이브로 재크롤 대기) · ads.txt 200 라이브 · 필수 페이지 3종 완료 · GSC 3곳 등록·소유 확인·sitemap 제출·홈 색인 요청 완료(12/29) |
+| 탭 바 | **운영 · 할 일** (기본) / **성과 · 퍼널 · 검색** | 헤더 아래 2개 탭 버튼(순수 CSS/JS `role="tab"` 전환 · 고른 탭은 `sessionStorage` 에 기억). 탭 1 = 1~3번 영역, 탭 2 = 4~6번 영역 |
+| 1 (탭 1) | **내가 직접 해야 할 일** | 수익화·이직 관련 **7건을 2그룹**으로 묶음. 각 항목 = 완료 체크박스 + **날짜/상태 배지** + 짧은 굵은 제목 + 1줄 메모 + 상태 버튼(대기→하는 중→완료). **모든 변경은 Firebase RTDB `/studio/haren` 에 바로 저장** |
+| | 🔥 곧 다가오는 일정 (3) | ① `1/1 14:00` **후쿠오카·유후인 유류할증료 재확인** (5/21~23 3주년 여행 · 1/1 14:00 자동 조회 예약 · 25→17단계 인하 후 항공권·료칸 예약) ② `1/5 09:00` **월급날 지인 이체 125,999원** (에스파 연습실·스튜 55,125원 · 에스파 감독님 37,500원 · 매니악 연습실·스튜 33,374원) ③ `결과 대기` **티엑스글로벌 면접 결과·면접비 대기** (12/30 15:00 송도 면접 완료 · 연봉 3,100만·퇴직금 별도·연말 보너스 200만 구두 · 면접비 지급 대기) |
+| | 💰 수익화 · 설정 (4) | ④ `승인 대기` **kove 겨울 패션 4세트(20종) 승인** (12/30 탐색 보드 4장(661,070원) · 쿠팡 링크 변환·발행 사전 승인 대기) ⑤ `승인 대기` **kove 뷰티 4세트(16종) 승인** (12/29 탐색 보드 4장 · 쿠팡 링크 변환·발행 사전 승인 대기) ⑥ `1분 컷` **유튜브 2채널 외부 링크 일회성 인증** (`@onebite_fin` · `@berealty.96` · 폰 인증 1분) ⑦ `2,302P` **패널나우 정산 계좌 등록** (보유 2,302P · 유료 설문 중단 · 계좌 등록 후 출금 가능) |
+| | 다가오는 일정 · 발표 D-day (6) | `txg_interview` 12/30 **확인함**(면접 완료 · 결과·면접비 대기) · `adsense_review` 12/29 D+1(4곳 모두 준비 중 · be-reality66 12/28 21:07 재요청) · `fukuoka_fuel` 2027-01-01 D-2(14:00 자동 재확인 예약) · `transfer_0105` 2027-01-05 D-6(09:00 알림 예약 · 지인 이체 125,999원) · `posco_final` 12/25 제출 완료(확인함 · 수험번호 100077 · 서류 발표 대기) · `lital_aptitude` 12/24 인적성 제출 완료(확인함 · 1월 중 1차 면접 대기). 카드를 누르면 ‘확인함’으로 체크 |
+| 2 (탭 1) | **핵심 숫자 4칸 (KPI)** | ① 오늘 4트랙 발행 `4/4` (한입 자동차세 연납 4채널 · 오토 연말정산 · 무역사 3채널 · kove 7번 글+첫 릴스, 패션 4세트(20종)·뷰티 4세트(16종) 링크 변환 대기) ② 애드센스 심사 `4/4` (4곳 모두 준비 중 · 정책 위반 0건 · GSC 3곳 등록·색인 요청 · 누적 80편) ③ Gumroad 상품 `5종` (`mrmxrw` · `exdcfg` · `otwpwl` · `notion-money-tracker` · `notion-study-planner`, 누적 판매 0건 · $0 · 조회 41 · 12/30 23:36 기준) ④ 사람인 구직 `25건` (25건 지원 · 15곳 열람 · 티엑스글로벌 면접 완료 결과 대기 · 후지테크코리아 지원 완료 12/30 12:29 · 포스코와이드·㈜리탈 결과 대기) |
+| 3 (탭 1) | **수익 트랙 파이프라인** | ① `kove`(12/30 7번 「겨울 패션 클래식 20종」(12:00) 공개 · 첫 3D 캐릭터 릴스 @ko.ve_ 업로드(124회 조회) · 겨울 패션 4세트(20종) 보드 전달 · 누적 11편) ② `한입 브리핑`(12/30 자동차세 연납 신청·할인율·카드 혜택 계산법(09:30) · 블로그·X·카톡·쇼츠 4채널 발행 완료 · 누적 22편) ③ `AI 오토파일럿`(12/30 2026 귀속 연말정산·증빙 서류 정리 5분 컷(13:21) + 노션 「AI 연말정산·증빙·절세 체크리스트 보드」 DB 3개·샘플 34행 · 누적 22편) 04 `하루 1개념 · 국제무역사 공부방`(12/30 스레드 15일차 · 인스타 12일차 해상보험계약 · 쇼츠 11일차 국제운송규칙 · 블로그 18차 추심결제방식 공개(25편) · 퀴즈 19회차 반영 누적 105문제·115단어) ⑤ `설문 패널`(파우더룸 36점 · 패널나우 2,302P(출석 4/10 · 퀵폴 +9P · 보너스 +100P) · 유료 설문 진행 중단) ⑥ `사람인 구직`(총 25건 지원 · 15곳 열람 · 후지테크코리아 지원 완료(12/30 12:29, 사본 40873890) · 티엑스글로벌 송도 면접 완료(15:00, 결과·면접비 대기) · 포스코와이드·㈜리탈 결과 대기) — 모든 계정·채널은 바로 누를 수 있는 `<a>` 링크(`target="_blank"` 없음), 수익원 · 스케줄 · 상태 · 병목 · 4단계 |
+| 4 (탭 2) | **전환 퍼널 — 조회수 → 클릭 → 수익** | 12/30 23:45 KST 읽기 전용 실측. 요약 4칸(블로그 4곳 조회 991 · 스레드 조회 988 · 링크트리 CTR 4% · Gumroad 전환 0%) + 채널 10줄(블로그 4곳: 오토 96·한입 334·kove 176·무역사 385 / 스레드 @berealty.96 988(최근 30일·조회한 사람 627) · @ko.ve_ 미확인(웹 계정 전환 미지원) / 인스타 @berealty.96 통계 미제공(조회수 "--", 프로필 방문·외부 링크 누름 0) · @ko.ve_ 첫 릴스 124회·조회한 사람 105(좋아요·댓글·저장·공유 0) / 링크트리 누적 25뷰·1클릭·4%·7일 7뷰 0클릭 / Gumroad 41뷰·0판매·0%·상품별 스터디 18·트래커 9·체크리스트 8·AI 5·7일 리셋 1). 앱·웹에 수치가 없으면 **통계 미제공**, 이번에 로그인 세션을 못 열면 **미확인**으로 표시(검색 누락과 헷갈리던 예전 표현은 보드 전체에서 제거). 데이터는 `app.js` `DEFAULT_BOARD.funnel` 및 `/studio/haren/board/funnel` |
+| 5 (탭 2) | **실제 검색 노출(색인) 현황** | 2026-12-31 00:29 KST 직접 검색 실측(읽기 전용). 요약 4칸: 구글 노출 블로그 `4 / 4` · 구글 확인 결과 `12건`(생략 결과 포함 · 홈 4 · 글·페이지 8) · 네이버 노출 `0 / 4` · 12/30 글 노출 `0 / 4`. 블로그 4곳 각각 구글 `site:` 결과(기본/생략 포함)·대표 노출·네이버 0건과 한계 메모, 구글 `site:`·네이버 검색로 바로 가는 정적 `<a>` 링크. 데이터는 `app.js` `DEFAULT_BOARD.searchIndex` 및 `/studio/haren/board/searchIndex` |
+| 6 (탭 2) | **구글 애드센스 현황** | 마스터 `un.realty.96@gmail.com` (`pub-4368809160373435`, 표준 사용자 수락 — 루나 `siu.luna.sns1@gmail.com`) + `https://adsense.google.com/` 링크. 블로그 4곳 표: **4곳 모두 준비 중**(`be-reality66`은 12/28 21:07 재요청 · 정책 위반 0건 · `ai-autopilot-kr`·`kove-archive`는 ads.txt 200 라이브로 재크롤 대기) · ads.txt 200 라이브 · 필수 페이지 3종 완료 · GSC 3곳 등록·소유 확인·sitemap 제출·홈 색인 요청 완료(12/30 확인) |
 
 ### 제외한 항목 (2026-12-28 저녁 정리)
 - 시우님이 접기로 한 것 — **체험단 전부**(파우더룸 GBH·에이지투웨니스·더페이스샵, 공팔리터 티켓·바디로그·모공세럼, 레뷰 등), **엠브레인 설문·계좌**, **한입 브리핑 인스타그램(@onebite.fin) 개설/가입**, **사람인 12/24 기존 추천 공고 6선**, **생활 항목(1000일 기념일 · 기아 모닝 당근 직거래)**.
@@ -28,23 +30,23 @@
 
 ### 트랙별 링크
 
-- **kove** — `https://kove-archive.blogspot.com/` · `https://kove-archive.blogspot.com/p/winter-lookbook-4.html` · `https://kove-archive.blogspot.com/p/winter-beauty-4.html` · `https://kove-archive.blogspot.com/p/4.html` · `https://linktr.ee/ko.ve_` · `https://www.instagram.com/ko.ve_/` · `https://www.threads.com/@ko.ve_`
+- **kove** — `https://kove-archive.blogspot.com/` · `https://kove-archive.blogspot.com/p/winter-lookbook-4.html` · `https://kove-archive.blogspot.com/p/winter-beauty-4.html` · `https://kove-archive.blogspot.com/p/4.html` · `https://linktr.ee/ko.ve_` · `https://www.instagram.com/ko.ve_/` · `https://www.threads.com/@ko.ve_` · `https://kove-archive.blogspot.com/2026/12/winter-classic-layers-20.html` (12/30 겨울 패션 클래식 20종) · `https://www.instagram.com/ko.ve_/reel/DhjGMSHg4iz/` (첫 3D 캐릭터 릴스)
 - **한입 브리핑** — `https://onebite-briefing.blogspot.com/` · `https://x.com/onebite_fin` · `https://pf.kakao.com/_xkInDX` · `https://www.youtube.com/@onebite_fin` · `https://solasfactory.gumroad.com/l/exdcfg` · `https://solasfactory.gumroad.com/l/notion-money-tracker`
-- **AI 오토파일럿** — `https://ai-autopilot-kr.blogspot.com/` · `https://solasfactory.gumroad.com/l/mrmxrw` (AI 오토파일럿 프롬프트 팩 $9) · `https://solasfactory.gumroad.com/l/otwpwl` (7일 생활 리셋 플래너 $9) · `https://sky-elm-fce.notion.site/AI-44457fa177b98181bed4cf46171e7230?source=copy_link` (AI 경비·지출결의·예실 마감 보드 · DB 3개·샘플 31행) · `https://sky-elm-fce.notion.site/AI-43e57fa177b981479ceef7517f2f96f8?source=copy_link` (업무 인수인계 노션 템플릿) · `https://sky-elm-fce.notion.site/AI-43f57fa177b98131ace0e015f714e7ce?source=copy_link` (연말 성과평가 노션 템플릿) · `https://sky-elm-fce.notion.site/AI-44057fa177b981679a34e599947c901e?source=copy_link` (연봉 협상·면접 노션 템플릿) · `https://sky-elm-fce.notion.site/2027-AI-OKR-44157fa177b9817a998fd046f9dbbd1e?source=copy_link` (2027 신년 목표·OKR 노션 템플릿) · `https://sky-elm-fce.notion.site/AI-CS-FAQ-44257fa177b98106bdd5c521268578a4?source=copy_link` (AI CS 응대·클레임·FAQ 매크로 보드) · `https://sky-elm-fce.notion.site/AI-WBS-44357fa177b981d4a37ac9ec052e3da8?source=copy_link` (AI 프로젝트 WBS·리스크·마일스톤 보드)
+- **AI 오토파일럿** — `https://ai-autopilot-kr.blogspot.com/` · `https://solasfactory.gumroad.com/l/mrmxrw` (AI 오토파일럿 프롬프트 팩 $9) · `https://solasfactory.gumroad.com/l/otwpwl` (7일 생활 리셋 플래너 $9) · `https://sky-elm-fce.notion.site/AI-44457fa177b98181bed4cf46171e7230?source=copy_link` (AI 경비·지출결의·예실 마감 보드 · DB 3개·샘플 31행) · `https://sky-elm-fce.notion.site/AI-43e57fa177b981479ceef7517f2f96f8?source=copy_link` (업무 인수인계 노션 템플릿) · `https://sky-elm-fce.notion.site/AI-43f57fa177b98131ace0e015f714e7ce?source=copy_link` (연말 성과평가 노션 템플릿) · `https://sky-elm-fce.notion.site/AI-44057fa177b981679a34e599947c901e?source=copy_link` (연봉 협상·면접 노션 템플릿) · `https://sky-elm-fce.notion.site/2027-AI-OKR-44157fa177b9817a998fd046f9dbbd1e?source=copy_link` (2027 신년 목표·OKR 노션 템플릿) · `https://sky-elm-fce.notion.site/AI-CS-FAQ-44257fa177b98106bdd5c521268578a4?source=copy_link` (AI CS 응대·클레임·FAQ 매크로 보드) · `https://sky-elm-fce.notion.site/AI-WBS-44357fa177b981d4a37ac9ec052e3da8?source=copy_link` (AI 프로젝트 WBS·리스크·마일스톤 보드) · `https://sky-elm-fce.notion.site/AI-44657fa177b981d19a88c51dcf80427f?source=copy_link` (AI 연말정산·증빙·절세 체크리스트 보드)
 - **하루 1개념 · 국제무역사 공부방** — `https://be-reality66.blogspot.com/` · `https://www.threads.com/@berealty.96` · `https://www.instagram.com/berealty.96/` · `https://www.youtube.com/@berealty.96` · `https://ogqmarket.naver.com/` (OGQ 마켓 `국제무역사공부방` 심사 중 2건: 12/20 · 12/22 코발트 에디션) · `https://creators.ogq.me/` · `https://solasfactory.gumroad.com/l/notion-study-planner`
-- **설문 패널** — `https://www.panelnow.co.kr/` (패널나우 `시우75` 2,131P)
-- **사람인 구직** — `https://www.saramin.co.kr/` · `https://www.saramin.co.kr/zf_user/persons/apply-status-list` (`realstory06` · 총 24건 지원 · 15곳 열람) · `https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55922070` (티엑스글로벌 공고) · `https://poscowide.applyin.co.kr/jobs/24057` (포스코와이드 공고) · `https://poscowide.applyin.co.kr/jobs/24057/applications/check-status` (지원확인·수정)
+- **설문 패널** — `https://www.panelnow.co.kr/` (패널나우 `시우75` 2,302P)
+- **사람인 구직** — `https://www.saramin.co.kr/` · `https://www.saramin.co.kr/zf_user/persons/apply-status-list` (`realstory06` · 총 25건 지원 · 15곳 열람) · `https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55922070` (티엑스글로벌 공고) · `https://poscowide.applyin.co.kr/jobs/24057` (포스코와이드 공고) · `https://poscowide.applyin.co.kr/jobs/24057/applications/check-status` (지원확인·수정) · `https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55820583` (후지테크코리아 공고)
 
 ## 파일 구조
 
 | 파일 | 설명 |
 | --- | --- |
 | `index.html` | 정적 웹 페이지 (미니앱 `haren-revenue-board/index.html` 에서 웹 폰트 링크와 `data-firebase.js` 만 바꿔 만든 것) |
-| `style.css` | 화면 스타일 (미니앱과 공용) — 12/28 그룹 헤더·배지(`action-group`, `action-badge.ab-*`) + 12/29 전환 퍼널(`funnel-panel`, `fn-*`) 추가 |
+| `style.css` | 화면 스타일 (미니앱과 공용) — 12/28 그룹 헤더·배지(`action-group`, `action-badge.ab-*`) + 12/29 전환 퍼널(`funnel-panel`, `fn-*`) + 12/30 D-day `k-이체` 추가 |
 | `app.js` | 화면 로직 + 기본 데이터(`DEFAULT_BOARD` — kpis · tracks · adsense · funnel · `ACTION_GROUPS` · `DEFAULT_ACTIONS` · `DDAY_SUMMARY` · `DEFAULT_DDAYS`) (미니앱과 공용) |
 | `data-firebase.js` | 정적 웹용 Firebase JS SDK 어댑터 (`/studio/haren` 실시간 구독 + `update`) |
 | `assets/siu_sd_profile.png` · `assets/favicon.png` | 프로필 SD 캐릭터(384×384) · 파비콘 |
-| `firebase-seed-haren.json` | `/studio/haren` 초기 시드 (v2 · 보드 스냅샷(전환 퍼널 포함) · 할 일 6건 · D-day 5건 `todo`/`false`) |
+| `firebase-seed-haren.json` | `/studio/haren` 초기 시드 (v2 · 보드 스냅샷(전환 퍼널 포함) · 할 일 7건 · D-day 6건 `todo`/`false`) |
 | `deploy.sh` | 재배포 스크립트 |
 
 미니앱(`haren-revenue-board/`)은 같은 `index.html` 에 `data-api.js`(Flask 백엔드 `api/...` 호출)를 붙인 것이다. 미니앱 페이지는 바깥 네트워크가 막혀 있어서 `app.py` 가 Firebase RTDB 와 대신 통신한다.
@@ -62,11 +64,11 @@
 /studio/haren
   v        2
   updated  <ms>
-  board          DEFAULT_BOARD 와 같은 v=2 스냅샷 (12/29 23:50 KST 동기화 · funnel 포함)
+  board          DEFAULT_BOARD 와 같은 v=2 스냅샷 (12/30 23:45 KST 동기화 · funnel 포함)
   actions/{id}  { state: "todo|doing|done", ts }
-                id: txg_interview · fujitech_review · fukuoka_fuel · kove_beauty_1229 · youtube_link_auth · panelnow_account (6건)
+                id: fukuoka_fuel · transfer_0105 · txg_result · kove_fashion_1230 · kove_beauty_1229 · youtube_link_auth · panelnow_account (7건)
   ddays/{id}    { checked: true|false, result, ts }
-                id: txg_interview · adsense_review · fukuoka_fuel · posco_final(checked·done) · lital_aptitude(checked·done) (5건)
+                id: txg_interview(checked·done) · adsense_review · fukuoka_fuel · transfer_0105 · posco_final(checked·done) · lital_aptitude(checked·done) (6건)
   archive/      actions/x_chat_pin(done·12/26 17:58) · ddays_1227(제거된 D-day 14건 기록) · archived_at
 ```
 
