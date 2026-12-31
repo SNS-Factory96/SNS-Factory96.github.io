@@ -1,0 +1,231 @@
+<div class="separator" style="clear: both; text-align: center;"><a href="https://sns-factory96.github.io/blogger-thumbs/20261231/autopilot_1231_onboarding.png" style="display: block; padding: 1em 0; text-align: center;"><img alt="입사·온보딩 첫 달 체크리스트 &amp; 30-60-90일 적응 플랜 5분 컷 — 신규 입사자·이직자·사수용 ChatGPT 프롬프트 4종" border="0" data-original-height="675" data-original-width="1200" src="https://sns-factory96.github.io/blogger-thumbs/20261231/autopilot_1231_onboarding.png" width="600"/></a></div>
+<p style="color: #334155; font-size: 17px; line-height: 1.8;">새 회사에 첫 출근한 날, 가장 먼저 드는 생각은 “오늘 뭐부터 하지?”입니다. 계정은 아직 안 열렸고, 사수는 회의 중이고, 팀 위키는 어디에 있는지도 모릅니다. 그런데 일주일만 지나면 “이번 달까지 뭘 보여 줘야 하지?”, “수습 평가는 어떻게 보지?”라는 질문이 또 따라옵니다. <strong>첫 달을 어떻게 보내느냐</strong>가 90일 뒤의 나를 거의 결정합니다.</p>
+<p style="color: #334155; font-size: 17px; line-height: 1.8;">이 글에서는 <strong>입사·온보딩 첫 달</strong>을 <strong>5분 만에</strong> 설계하는 <strong>ChatGPT 프롬프트 4종</strong>을 정리했습니다. <strong>① 입사 전~첫 주 필수 질문·환경 세팅 체크리스트 → ② 직무별 30-60-90일 적응 플랜 자동 설계 → ③ 사수·팀장님께 보내는 첫 주 인사·업무 파악 요청 메일/슬랙 → ④ 1주차·1개월차 회고 및 질문 리스트 정리</strong> 순서입니다. 신규 입사자·이직자는 물론, <strong>사수·팀장</strong>이 신입을 받을 때 쓰는 체크리스트로도 그대로 쓸 수 있습니다.</p>
+<div style="background: #ECFDF5; border-left: 5px solid #10B981; border-radius: 14px; border: 1px solid #A7F3D0; margin: 24px 0; padding: 20px 24px;">
+<p style="color: #047857; font-size: 12px; font-weight: 800; letter-spacing: 1.5px; margin: 0 0 10px;">한눈에 요약</p>
+<ul style="color: #111827; line-height: 1.8; margin: 0; padding-left: 20px;">
+<li><strong>Before “첫날부터 하나씩 물어보며 2~4주가 그냥 지나감” → After 첫 주 세팅부터 30·60·90일 목표까지 5분 만에 표로 정리.</strong></li>
+<li><strong>① 첫 주 세팅 체크리스트 → ② 30-60-90일 적응 플랜 → ③ 첫 주 인사·업무 파악 요청 메일/슬랙 → ④ 1주차·1개월차 회고·질문 리스트</strong> 프롬프트 4종을 그대로 복사해 붙여 넣습니다.</li>
+<li>결과는 노션 표 4개(30-60-90일 마일스톤 · 첫 주 체크리스트 · 질문·용어 정리표 · 주간·월간 회고)에 한 행씩 쌓습니다.</li>
+<li><strong>⚠️ 이 글은 일반적인 온보딩 참고 정보입니다.</strong> 실제 회사 규정·복지·평가 기준은 <strong>회사 인사 담당자 안내와 취업규칙</strong>을 우선 확인하세요. 회사 내부 기밀, 고객 정보, 사번·계약 금액·계정 비밀번호는 AI에 그대로 올리지 말고 <strong>마스킹·가명 처리</strong>하세요.</li>
+</ul>
+</div>
+<p style="background: #FEF2F2; border: 1px solid #FECACA; border-radius: 10px; color: #7F1D1D; font-size: 14px; line-height: 1.7; margin: 0 0 20px; padding: 12px 16px;"><strong>먼저 확인하세요.</strong> 회사마다 온보딩 절차·평가 방식·복지 제도가 다릅니다. 이 글의 체크리스트는 출발점일 뿐이니, 실제 일정과 기준은 <strong>회사 인사 담당자 안내와 취업규칙</strong>을 우선 확인하세요.</p>
+<h2>1단계. 입사 첫 달·온보딩 Before/After</h2>
+<table style="border-collapse: collapse; margin: 10px 0 22px; width: 100%;">
+<thead>
+<tr>
+<th style="background: #ECFDF5; border: 1px solid #A7F3D0; color: #065F46; font-size: 14px; padding: 10px; text-align: left;">구분</th>
+<th style="background: #ECFDF5; border: 1px solid #A7F3D0; color: #065F46; font-size: 14px; padding: 10px; text-align: left;">Before — 하나씩 물어보며 첫 달 보내기</th>
+<th style="background: #ECFDF5; border: 1px solid #A7F3D0; color: #065F46; font-size: 14px; padding: 10px; text-align: left;">After — 온보딩 5분 컷</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="border: 1px solid #E2E8F0; color: #111827; font-size: 14px; padding: 10px; font-weight: 700;">첫 주 세팅</td>
+<td style="border: 1px solid #E2E8F0; color: #334155; font-size: 14px; padding: 10px;">계정·장비·출입증을 하나씩 물어보며 놓친 항목이 뒤늦게 발견됨</td>
+<td style="border: 1px solid #E2E8F0; color: #334155; font-size: 14px; padding: 10px;">입사 전·첫날·첫 주·첫 달 체크리스트로 빠진 세팅 없이 닫음</td>
+</tr>
+<tr>
+<td style="border: 1px solid #E2E8F0; color: #111827; font-size: 14px; padding: 10px; font-weight: 700;">첫 인사·질문</td>
+<td style="border: 1px solid #E2E8F0; color: #334155; font-size: 14px; padding: 10px;">“뭘 여쭤봐야 하지?” 고민하다 첫 주를 그냥 보냄</td>
+<td style="border: 1px solid #E2E8F0; color: #334155; font-size: 14px; padding: 10px;">인사·업무 파악 요청 메일/슬랙 초안과 질문 5개가 1분 만에</td>
+</tr>
+<tr>
+<td style="border: 1px solid #E2E8F0; color: #111827; font-size: 14px; padding: 10px; font-weight: 700;">목표·기대치</td>
+<td style="border: 1px solid #E2E8F0; color: #334155; font-size: 14px; padding: 10px;">30·60·90일을 어떻게 보내야 할지 감으로만 감</td>
+<td style="border: 1px solid #E2E8F0; color: #334155; font-size: 14px; padding: 10px;">직무별 30·60·90일 목표·성과 지표·보고 시점을 표로 합의</td>
+</tr>
+<tr>
+<td style="border: 1px solid #E2E8F0; color: #111827; font-size: 14px; padding: 10px; font-weight: 700;">용어·질문 관리</td>
+<td style="border: 1px solid #E2E8F0; color: #334155; font-size: 14px; padding: 10px;">같은 걸 여러 번 묻고, 물어본 것도 또 잊어버림</td>
+<td style="border: 1px solid #E2E8F0; color: #334155; font-size: 14px; padding: 10px;">질문·용어 정리표에 모아 두고 주 1회 묶어서 질문</td>
+</tr>
+<tr>
+<td style="border: 1px solid #E2E8F0; color: #111827; font-size: 14px; padding: 10px; font-weight: 700;">회고·평가</td>
+<td style="border: 1px solid #E2E8F0; color: #334155; font-size: 14px; padding: 10px;">수습·90일 리뷰 때 “뭘 했더라?” 하며 기록을 뒤짐</td>
+<td style="border: 1px solid #E2E8F0; color: #334155; font-size: 14px; padding: 10px;">주간·월간 회고가 쌓여 90일 리뷰 자료가 그대로 완성</td>
+</tr>
+</tbody>
+</table>
+<h3>온보딩이 첫 달에 꼬이는 이유</h3>
+<ul style="color: #334155; line-height: 1.8;">
+<li><strong>첫 주는 “세팅”과 “업무 파악”이 뒤섞입니다</strong>: 계정·장비·출입증 같은 세팅과, 담당 업무·보고 라인·용어 파악이 동시에 몰립니다. 머릿속으로만 하면 반드시 하나씩 빠집니다.</li>
+<li><strong>사수도 바쁩니다</strong>: 사수가 “뭐 궁금한 거 있으면 물어봐”라고 해도, 물어볼 질문을 정리해 두지 않으면 타이밍을 놓칩니다. 질문은 <strong>모아서 한 번에</strong> 묻는 쪽이 서로 편합니다.</li>
+<li><strong>30-60-90일은 “합의”가 핵심입니다</strong>: 내가 생각하는 기대치와 팀장이 기대하는 기대치가 다르면 90일 리뷰에서 어긋납니다. 첫 달에 목표·성과 지표를 문서로 맞춰 두면 흔들리지 않습니다.</li>
+<li><strong>인수인계 문서와 이어집니다</strong>: 이직·부서 이동이라면 이어받는 업무와 진행 중인 건을 먼저 정리해야 합니다. <a href="https://ai-autopilot-kr.blogspot.com/2026/12/work-handover-doc-ai-prompts-2026.html" rel="noopener" style="color: #047857; font-weight: 700; text-decoration: underline;" target="_blank">업무 인수인계 문서 30분 컷</a> 글의 보드에 진행 건·연락처를 먼저 옮겨 두면 첫 주가 훨씬 빨라집니다.</li>
+</ul>
+<h2>2단계. 바로 쓰는 복붙 ChatGPT 프롬프트 4종</h2>
+<p style="color: #334155; font-size: 17px; line-height: 1.8;">아래 프롬프트를 ① → ④ 순서로 붙여 넣으면 온보딩 준비가 <strong>첫 주 세팅 체크리스트 → 30-60-90일 적응 플랜 → 첫 주 인사·업무 파악 요청 → 회고·질문 리스트</strong>로 바뀝니다. 프롬프트마다 <strong>역할·맥락·금지사항·출력 형식</strong>을 넣었고, <strong>입력·출력 예시</strong>를 함께 적었으니 <strong>[대괄호] 안을 내 값</strong>으로 바꿔 쓰세요.</p>
+<h3>① 입사 전~첫 주 필수 질문·환경 세팅 체크리스트</h3>
+<div style="background: #F8FAFC; border-radius: 12px; border: 1px solid #E2E8F0; margin: 8px 0 14px; padding: 14px 18px;">
+<p style="color: #047857; font-size: 12px; font-weight: 800; letter-spacing: 1px; margin: 0 0 6px;">입력 예시</p>
+<p style="color: #334155; font-size: 14px; line-height: 1.75; margin: 0;">입사일: 2027-01-04 / 회사·팀: [회사A] [물류운영팀] / 직무: [발주·재고 관리] / 근무 형태: 출근(하이브리드) / 사수: [김OO 차장] / 팀장: [이OO 부장] / 입사 전 받은 안내: 입사 서류 안내 메일 1통 / 아직 모르는 것: 계정 발급 시점, 첫 주 일정, 보고 방식</p>
+</div>
+<pre><code>너는 신규 입사자의 온보딩을 돕는 HR·실무 보조야. 아래 내 입사 정보를 보고 입사 전~첫 주에 할 일 체크리스트와 사수·팀장에게 물어볼 질문을 만들어 줘.
+
+[입사일] 2027-01-04 / [회사·팀] [회사A] [물류운영팀] / [직무] [발주·재고 관리]
+[근무 형태] 출근(하이브리드) / [사수] [김OO 차장] / [팀장] [이OO 부장]
+[입사 전 받은 안내] 입사 서류 안내 메일 1통
+[아직 모르는 것] 계정 발급 시점, 첫 주 일정, 보고 방식
+
+- 표로: 할 일 | 구분(입사 전·첫날·첫 주·첫 달) | 주체(본인·사수·팀장·인사·IT) | 필수 여부 | 마감 시점 | 확인 방법
+- 세팅 항목(계정·장비·출입증·필수 교육), 업무 파악 항목(담당 업무·보고 라인·주간보고 양식), 사람 항목(사수·팀장 1:1, 협업 부서)을 고루 넣을 것
+- 사수·팀장에게 첫 주에 물어볼 질문 Top 5를 \"질문 → 왜 묻는지\" 형식으로
+- 내가 준 값만 쓰고 모르는 값은 [확인 필요]로 표시. 회사 규정·일정은 지어내지 말 것
+- 개인정보 안내: 사번·계정 비밀번호·계약 금액·고객 정보는 넣지 말고 [사번 ****]·[회사A]처럼 마스킹하라고 첫 줄에 1줄
+- 출력: ① 마스킹 안내 1줄 ② 체크리스트 표 ③ 질문 Top 5 ④ 오늘 바로 할 일 3개</code></pre>
+<div style="background: #ECFDF5; border-radius: 12px; border: 1px solid #A7F3D0; margin: 10px 0 22px; padding: 14px 18px;">
+<p style="color: #047857; font-size: 12px; font-weight: 800; letter-spacing: 1px; margin: 0 0 6px;">출력 예시</p>
+<p style="color: #111827; font-size: 14px; line-height: 1.75; margin: 0;"><strong>마스킹 안내</strong> 사번·계정 비밀번호·계약 금액·고객 정보는 [사번 ****]·[회사A]처럼 가려서 넣으세요.<br/><strong>체크리스트(요약)</strong> 근로계약서·입사 서류 제출 확인 | 입사 전 | 본인 | 필수 | D-2 | 인사 안내 메일 · 노트북·사내 계정·출입증 수령 | 첫날 | IT·총무 | 필수 | 입사일 | 수령 확인서 · 사수·팀장 1:1 일정 잡기 | 첫날 | 본인 | 필수 | D+1 | 캘린더 초대 · 온보딩 문서·팀 위키 읽기 | 첫 주 | 본인 | 필수 | D+5 | 1장 요약 노트 · 담당 업무·인수인계 받기 | 첫 주 | 사수 | 필수 | D+5 | 인수인계 문서 · 보고 라인·주간보고 양식 확인 | 첫 주 | 사수 | 필수 | D+5 | 기존 주간보고 예시<br/><strong>질문 Top 5</strong> ① 팀의 올해 최우선 목표는? ② 내 담당 업무 우선순위 Top 3는? ③ 주간보고는 언제·어떤 양식으로? ④ 자주 쓰는 팀 용어·약어는? ⑤ 첫 달에 기대하는 것은?<br/><strong>오늘 할 일</strong> ☐ 입사 서류 제출 확인 ☐ 출근 시간·출입 등록 안내 확인 ☐ 첫날 1:1 시간 요청<br/>※ 회사 규정·일정은 인사 담당자 안내로 확인하세요.</p>
+</div>
+<h3>② 직무별 30-60-90일 적응 플랜 자동 설계 — 성과 지표·보고 시점 포함</h3>
+<div style="background: #F8FAFC; border-radius: 12px; border: 1px solid #E2E8F0; margin: 8px 0 14px; padding: 14px 18px;">
+<p style="color: #047857; font-size: 12px; font-weight: 800; letter-spacing: 1px; margin: 0 0 6px;">입력 예시</p>
+<p style="color: #334155; font-size: 14px; line-height: 1.75; margin: 0;">직무: [발주·재고 관리] / 팀 목표: [결품률 줄이기, 재고 회전율 개선] / 내 담당 범위: [국내 거래처 발주·입고 확인] / 첫 달에 배울 것: [ERP 발주 화면, 거래처 연락처, 주간 재고 보고] / 60일까지 보여 줄 것: [발주 누락 줄이는 점검표 1개] / 보고 방식: 주간보고(금), 팀장 1:1 격주 / 수습 기간: 3개월</p>
+</div>
+<pre><code>너는 신입·이직자의 30-60-90일 온보딩 플랜을 설계하는 실무 코치야. 아래 내 직무 정보를 보고 30일·60일·90일 적응 플랜을 표로 만들어 줘.
+
+[직무] [발주·재고 관리] / [팀 목표] [결품률 줄이기, 재고 회전율 개선]
+[내 담당 범위] [국내 거래처 발주·입고 확인]
+[첫 달에 배울 것] [ERP 발주 화면, 거래처 연락처, 주간 재고 보고]
+[60일까지 보여 줄 것] [발주 누락 줄이는 점검표 1개]
+[보고 방식] 주간보고(금), 팀장 1:1 격주 / [수습 기간] 3개월
+
+- 30일은 \"배우기\", 60일은 \"작은 성과\", 90일은 \"안착\"에 맞춰 표로: 기간 | 목표 | 완료 기준 | 성과 지표(숫자나 산출물) | 보고·점검 시점
+- 각 기간마다 3~4행, 총 10행 이내. 내가 준 값만 쓰고 모르는 값은 [확인 필요]로 표시
+- 성과 지표는 \"문서 1장\", \"주간보고 4주 연속\", \"처리 건수\"처럼 확인 가능한 형태로. 숫자를 지어내지 말 것
+- 첫 달 1:1에서 팀장에게 확인할 질문 3개와, 수습·90일 리뷰에 준비할 자료 목록 3개
+- 금지: 회사 규정·평가 결과 단정, 과장된 성과 약속
+- 출력: ① 30-60-90일 표 ② 첫 달 확인 질문 3개 ③ 90일 리뷰 준비 자료 3개 ④ 이번 주 첫 행동 1줄</code></pre>
+<div style="background: #ECFDF5; border-radius: 12px; border: 1px solid #A7F3D0; margin: 10px 0 22px; padding: 14px 18px;">
+<p style="color: #047857; font-size: 12px; font-weight: 800; letter-spacing: 1px; margin: 0 0 6px;">출력 예시</p>
+<p style="color: #111827; font-size: 14px; line-height: 1.75; margin: 0;"><strong>30-60-90일 표(요약)</strong> 30일 · ERP 발주 화면으로 발주 1회 독립 수행 | 사수 도움 없이 1회 완료 | 독립 수행 1건 | 1주차 1:1 · 60일 · 발주 누락 점검표 1개 공유 | 사수·팀장 피드백 1회 | 점검표 1개 | 60일 리뷰 · 90일 · 담당 거래처 발주·입고를 스스로 관리 | 4주 연속 기한 내 처리 | 주간보고 4주 연속 | 90일 리뷰<br/><strong>첫 달 확인 질문</strong> ① 결품률·재고 회전율은 어디서 보나요? ② 발주 승인 라인은 어떻게 되나요? ③ 첫 달에 기대하는 우선순위는?<br/><strong>90일 리뷰 자료</strong> ☐ 30-60-90일 목표 달성률 1장 ☐ 점검표·주간보고 기록 ☐ 다음 분기 목표 후보 1개<br/><strong>이번 주 첫 행동</strong> ERP 발주 화면 1회 시연 요청 · ※ 평가·제도는 인사 담당자 안내로 확인</p>
+</div>
+<h3>③ 사수·팀장님께 보내는 첫 주 인사·업무 파악 요청 메일/슬랙</h3>
+<div style="background: #F8FAFC; border-radius: 12px; border: 1px solid #E2E8F0; margin: 8px 0 14px; padding: 14px 18px;">
+<p style="color: #047857; font-size: 12px; font-weight: 800; letter-spacing: 1px; margin: 0 0 6px;">입력 예시</p>
+<p style="color: #334155; font-size: 14px; line-height: 1.75; margin: 0;">받는 사람: [김OO 차장(사수)] / 채널: 사내 메신저 또는 메일 / 내 소개: 2027-01-04 입사한 [물류운영팀] [발주·재고 관리] 담당 [정OO] / 요청할 것: 첫 주 일정, 인수인계 문서, 자주 쓰는 시스템, 30분 1:1 / 이미 받은 것: 온보딩 안내 메일 / 톤: 정중한 비즈니스 존댓말</p>
+</div>
+<pre><code>너는 신규 입사자의 첫 주 인사를 돕는 비즈니스 커뮤니케이션 보조야. 사수(또는 팀장)에게 보낼 첫 주 인사·업무 파악 요청 메시지 초안을 써 줘.
+
+[받는 사람] [김OO 차장(사수)] / [채널] 사내 메신저 또는 메일
+[내 소개] 2027-01-04 입사한 [물류운영팀] [발주·재고 관리] 담당 [정OO]
+[요청할 것] 첫 주 일정, 인수인계 문서, 자주 쓰는 시스템, 30분 1:1
+[이미 받은 것] 온보딩 안내 메일 / [톤] 정중한 비즈니스 존댓말
+
+- 메신저용(200자 안팎)과 메일용(제목 후보 2개 + 본문 5문단 이내 250자 안팎) 두 가지로
+- 본문 구성: ① 인사·소개 ② 첫 주에 알아야 할 일정·자료 요청 ③ 30분 1:1 요청(가능한 시간 후보 2개 제시) ④ 업무 파악 질문 5개 ⑤ 감사 인사
+- 질문 5개는 \"팀 목표, 내 담당 범위·우선순위, 보고 방식·주간보고 양식, 자주 쓰는 시스템·용어, 첫 달 기대치\" 중심으로 구체적으로
+- \"반드시·즉시·꼭\" 같은 압박 표현과 과한 이모지·축약어 금지. 상대가 아니면 정중하게 한 번 더 여쭙는 한 줄
+- 내가 준 값만 쓰고 모르는 값은 [확인 필요]로 표시
+- 출력: ① 메신저용 ② 메일 제목 2개 ③ 메일 본문 ④ 회신이 없을 때 2~3일 뒤 후속 한 줄</code></pre>
+<div style="background: #ECFDF5; border-radius: 12px; border: 1px solid #A7F3D0; margin: 10px 0 22px; padding: 14px 18px;">
+<p style="color: #047857; font-size: 12px; font-weight: 800; letter-spacing: 1px; margin: 0 0 6px;">출력 예시</p>
+<p style="color: #111827; font-size: 14px; line-height: 1.75; margin: 0;"><strong>메신저용</strong> 안녕하세요, 김OO 차장님. 1월 4일 입사한 물류운영팀 발주·재고 관리 담당 정OO입니다. 첫 주에 확인해야 할 일정과 인수인계 문서, 자주 쓰는 시스템을 알려 주시면 감사하겠습니다. 편하실 때 30분 1:1을 요청드려도 될까요? 이번 주 ○요일 오전/○요일 오후 중 편하신 시간이 있으실까요? 업무 파악을 위해 여쭐 질문 5가지를 정리해 두었습니다. 잘 부탁드립니다.<br/><strong>메일 제목</strong> 1) “[물류운영팀] 신규 입사 인사 및 첫 주 1:1 요청드립니다” 2) “첫 주 업무 파악 관련 문의드립니다 (발주·재고 관리 담당 정OO)”<br/><strong>메일 본문</strong> 안녕하세요, 김OO 차장님. 1월 4일 입사한 물류운영팀 발주·재고 관리 담당 정OO입니다. 첫 주에 확인해야 할 일정과 인수인계 문서, 자주 쓰는 시스템을 안내해 주시면 감사하겠습니다. 30분 1:1 미팅을 요청드려도 될까요? 이번 주 ○요일 오전 또는 ○요일 오후 중 편하신 시간을 알려 주시면 맞추겠습니다. 팀 목표·담당 범위·보고 방식·자주 쓰는 시스템·첫 달 기대치 순으로 질문 5가지를 준비했습니다. 감사합니다.<br/><strong>후속</strong> 2~3일 회신이 없으면 “바쁘신 중에 죄송합니다. 편하실 때 회신 주시면 감사하겠습니다.” 한 줄을 남깁니다.</p>
+</div>
+<h3>④ 1주차·1개월차 회고 및 질문 리스트 정리 — 모르는 걸 똑똑하게 묻는 법</h3>
+<div style="background: #F8FAFC; border-radius: 12px; border: 1px solid #E2E8F0; margin: 8px 0 14px; padding: 14px 18px;">
+<p style="color: #047857; font-size: 12px; font-weight: 800; letter-spacing: 1px; margin: 0 0 6px;">입력 예시</p>
+<p style="color: #334155; font-size: 14px; line-height: 1.75; margin: 0;">기간: 입사 1주차 / 한 일: 온보딩 문서 읽기, ERP 발주 화면 시연 1회, 거래처 3곳 인수인계 / 배운 것: 발주 승인 라인이 팀장 1단계 / 막힌 것: 재고 조회 메뉴 위치, 결품률 보고 양식 / 아직 모르는 것: 월말 마감 절차 / 다음 주 할 일: 발주 1회 독립 수행</p>
+</div>
+<pre><code>너는 신입·이직자의 회고를 돕는 실무 코치야. 아래 첫 주 기록을 보고 1주차 회고와 질문 리스트를 정리해 줘.
+
+[기간] 입사 1주차
+[한 일] 온보딩 문서 읽기, ERP 발주 화면 시연 1회, 거래처 3곳 인수인계
+[배운 것] 발주 승인 라인이 팀장 1단계
+[막힌 것] 재고 조회 메뉴 위치, 결품률 보고 양식
+[아직 모르는 것] 월말 마감 절차
+[다음 주 할 일] 발주 1회 독립 수행
+
+- ① 3줄 요약: 배운 것 1줄 · 잘한 것 1줄 · 아쉬운 것 1줄
+- ② 질문 리스트 표: 질문 | 왜 묻는지(지금 막힌 일) | 물어볼 사람 | 언제 묻을지
+- 질문은 \"제가 이해한 바로는 A인데, 맞나요?\"처럼 내가 먼저 정리해 보고 확인하는 형식으로 바꿔 줄 것
+- ③ 다음 주 액션 3개: \"언제까지 → 무엇을 → 완료 기준\" 형식
+- ④ 사수·팀장에게 공유할 1주차 진행 요약 (메신저 3~4줄)
+- 내가 준 사실만 쓰고, 추측은 \"확인 필요\"로 표시. 없는 성과를 만들어 내지 말 것
+- 출력: ① 3줄 요약 ② 질문 리스트 표 ③ 다음 주 액션 3개 ④ 진행 요약 메시지</code></pre>
+<div style="background: #ECFDF5; border-radius: 12px; border: 1px solid #A7F3D0; margin: 10px 0 22px; padding: 14px 18px;">
+<p style="color: #047857; font-size: 12px; font-weight: 800; letter-spacing: 1px; margin: 0 0 6px;">출력 예시</p>
+<p style="color: #111827; font-size: 14px; line-height: 1.75; margin: 0;"><strong>3줄 요약</strong> 배운 것: 발주 승인 라인은 팀장 1단계 · 잘한 것: 거래처 3곳 인수인계 내용 정리 · 아쉬운 것: 재고 조회 메뉴를 아직 직접 못 찾음<br/><strong>질문 리스트</strong> 재고 조회 메뉴는 어디에 있나요? | 발주 확인 때마다 막힘 | 사수 | 월요일 오전 · 결품률 보고 양식은 어떤 파일을 쓰나요? | 주간보고에 필요 | 사수 | 월요일 오전 · 월말 마감 절차는 어떻게 되나요? | 다음 달 마감 대비 | 사수 | 수요일 1:1 · “제가 이해한 바로는 발주 승인이 팀장 1단계인데, 맞나요?” | 확인 | 사수 | 월요일<br/><strong>다음 주 액션</strong> ① 월요일까지 → 재고 조회 메뉴 익히기 → 직접 1회 조회 ② 수요일까지 → 결품률 보고 양식 확인 → 주간보고에 반영 ③ 금요일까지 → 발주 1회 독립 수행 → 사수 확인<br/><strong>진행 요약</strong> 차장님, 첫 주에는 온보딩 문서와 ERP 발주 화면, 거래처 3곳 인수인계를 확인했습니다. 다음 주에는 발주 1회 독립 수행을 목표로 하고 있고, 재고 조회 메뉴·결품률 보고 양식·월말 마감 절차를 여쭤보고 싶습니다.</p>
+</div>
+<p style="color: #334155; font-size: 17px; line-height: 1.8;">※ ④에서 뽑은 다음 주 액션은 <a href="https://ai-autopilot-kr.blogspot.com/2026/12/weekly-report-chatgpt-prompts.html" rel="noopener" style="color: #047857; font-weight: 700; text-decoration: underline;" target="_blank">직장인 주간보고 5분 컷</a> 글의 프롬프트와 함께 쓰면 금요일 주간보고가 5분 만에 끝납니다.</p>
+<div style="background: #ECFDF5; border-left: 5px solid #10B981; border-radius: 14px; border: 1px solid #A7F3D0; margin: 32px 0 28px; padding: 24px;">
+<p style="color: #047857; font-size: 12px; font-weight: 700; letter-spacing: 1.5px; margin: 0 0 6px;">NOTION TEMPLATE · PROMPT PACK</p>
+<p style="color: #111827; font-size: 19px; font-weight: 700; line-height: 1.45; margin: 0 0 8px;">AI 신규 입사·온보딩 30-60-90일 적응 보드 + AI 업무 자동화 프롬프트 팩</p>
+<p style="color: #374151; font-size: 14px; line-height: 1.75; margin: 0 0 18px;">이 글의 프롬프트 4종과 <strong>30-60-90일 마일스톤 / 첫 주 온보딩 체크리스트 / 질문·용어 정리표 / 주간·월간 회고 표(샘플 50행)</strong>를 노션 템플릿으로 만들었습니다. 복제 링크로 바로 쓰고, PDF 15페이지 프롬프트 팩은 $9입니다.</p>
+<p style="margin: 0 0 10px; text-align: center;"><a href="https://solasfactory.gumroad.com/l/mrmxrw" rel="noopener" style="background: #10B981; border-radius: 9999px; color: white; display: inline-block; font-size: 15px; font-weight: 700; padding: 14px 26px; text-decoration: none;" target="_blank">프롬프트 팩 구매하기 · $9 →</a></p>
+<p style="margin: 0; text-align: center;"><a href="https://sky-elm-fce.notion.site/AI-44757fa177b98175b849f27dece7b089?source=copy_link" rel="noopener" style="background: #111827; border: 1.5px solid #111827; border-radius: 9999px; color: #FFFFFF; display: inline-block; font-size: 14px; font-weight: 700; padding: 11px 22px; text-decoration: none;" target="_blank">노션 템플릿 복제하기 →</a></p>
+</div>
+<h2>3단계. 노션 ‘AI 신규 입사·온보딩 30-60-90일 적응 보드’로 정리하기</h2>
+<p style="color: #334155; font-size: 17px; line-height: 1.8;">프롬프트 결과를 노션 표 4개에 한 행씩 옮겨 적습니다. 표가 채워지면 “첫 주에 뭘 해야 하지?”, “이번 달에 뭘 보여 줘야 하지?”라는 질문에 보드만 열면 답이 나옵니다.</p>
+<table style="border-collapse: collapse; margin: 10px 0 22px; width: 100%;">
+<thead>
+<tr>
+<th style="background: #ECFDF5; border: 1px solid #A7F3D0; color: #065F46; font-size: 14px; padding: 10px; text-align: left;">노션 표</th>
+<th style="background: #ECFDF5; border: 1px solid #A7F3D0; color: #065F46; font-size: 14px; padding: 10px; text-align: left;">핵심 속성</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="border: 1px solid #E2E8F0; color: #111827; font-size: 14px; padding: 10px; font-weight: 700;">30-60-90일 마일스톤</td>
+<td style="border: 1px solid #E2E8F0; color: #334155; font-size: 14px; padding: 10px;">마일스톤 · 기간(1주차·30일·60일·90일·상시) · 구분(첫 주 세팅·업무 파악·성과·기여·관계·피드백·제도·복지·사수·매니저) · 목표 · 완료 기준 · 성과 지표 · 점검 시점 · 상태(예정·진행 중·완료·확인 필요) · 증빙·기록 · 비고</td>
+</tr>
+<tr>
+<td style="border: 1px solid #E2E8F0; color: #111827; font-size: 14px; padding: 10px; font-weight: 700;">첫 주 온보딩 체크리스트</td>
+<td style="border: 1px solid #E2E8F0; color: #334155; font-size: 14px; padding: 10px;">할 일 · 구분(입사 전·첫날·첫 주·첫 달) · 주체(본인·사수·팀장·인사·총무·IT) · 필수 · 마감일 · 상태(예정·진행 중·완료·확인 필요·해당 없음) · 확인 방법 · 비고</td>
+</tr>
+<tr>
+<td style="border: 1px solid #E2E8F0; color: #111827; font-size: 14px; padding: 10px; font-weight: 700;">질문·용어 정리표</td>
+<td style="border: 1px solid #E2E8F0; color: #334155; font-size: 14px; padding: 10px;">항목 · 구분(질문·용어·시스템·툴·사람·연락처·회사 규칙) · 답·정의 · 출처(사수·동료·팀 문서·위키·공지·내 추정) · 물어볼 사람 · 질문 시점 · 답변 확인 · 비고</td>
+</tr>
+<tr>
+<td style="border: 1px solid #E2E8F0; color: #111827; font-size: 14px; padding: 10px; font-weight: 700;">주간·월간 회고</td>
+<td style="border: 1px solid #E2E8F0; color: #334155; font-size: 14px; padding: 10px;">회고 · 시점(1주차~4주차·30일·60일·90일) · 주제(배운 것·잘한 것·아쉬운 것·질문·막힘·다음 주 액션) · 내용 · 다음 행동 · 마감일 · 상태(작성 전·작성 중·완료)</td>
+</tr>
+</tbody>
+</table>
+<ul style="color: #334155; line-height: 1.8;">
+<li><strong>상태 흐름</strong>: 첫 주 체크리스트는 예정 → 진행 중 → 완료 순으로 바꾸고, 담당자 확인이 필요하면 <strong>확인 필요</strong>, 해당 없으면 <strong>해당 없음</strong>으로 둡니다.</li>
+<li><strong>마일스톤 점검</strong>: 30·60·90일 행의 <strong>점검 시점</strong>에 1:1 날짜를 넣어 두면 “이번 주에 뭘 보여 주지?”가 보드에서 바로 보입니다.</li>
+<li><strong>질문은 모아서</strong>: 질문·용어 정리표에서 <strong>내 추정(확인 필요)</strong>으로 남긴 행만 골라 주 1회 사수·팀장에게 묶어서 묻습니다. 답을 들으면 답·정의를 고치고 <strong>답변 확인</strong>을 체크합니다.</li>
+<li><strong>5분 루틴</strong>: 첫 주 체크리스트에서 오늘 끝낸 항목 표시(2분) → 프롬프트 ② 결과를 마일스톤 표에 한 행씩 입력(2분) → 질문·회고 표에 막힌 것 3개와 금요일 회고 한 줄(1분).</li>
+<li><strong>개인정보</strong>: 사번·계정 비밀번호·계약 금액·고객사명은 표에 적지 말고, 필요하면 [사번 ****]·[고객사B]처럼 가려서 메모합니다.</li>
+</ul>
+<h2>실전 체크리스트 6가지</h2>
+<div style="background: #F8FAFC; border-radius: 14px; border: 1px solid #E2E8F0; margin: 8px 0 24px; padding: 20px 24px;">
+<p style="color: #047857; font-size: 13px; font-weight: 800; letter-spacing: 0.06em; margin: 0 0 12px;">CHECKLIST · 첫 달·90일 전에 확인 6가지</p>
+<p style="color: #111827; font-size: 15px; line-height: 1.6; margin: 0 0 10px;"><span style="color: #10b981; font-weight: 800;">☐</span> <strong>첫날 3종 세팅</strong>(계정·장비·출입증)을 받고, 안 되는 것은 IT·인사 담당자에게 바로 요청했는가</p>
+<p style="color: #111827; font-size: 15px; line-height: 1.6; margin: 0 0 10px;"><span style="color: #10b981; font-weight: 800;">☐</span> <strong>사수·팀장 1:1 일정</strong>을 잡고, 첫 달에 기대하는 것·보고 방식을 질문 3개로 확인했는가</p>
+<p style="color: #111827; font-size: 15px; line-height: 1.6; margin: 0 0 10px;"><span style="color: #10b981; font-weight: 800;">☐</span> <strong>담당 업무 범위·인수인계·보고 라인</strong>을 문서로 확인했는가 (구두 설명만으로 넘기지 않기)</p>
+<p style="color: #111827; font-size: 15px; line-height: 1.6; margin: 0 0 10px;"><span style="color: #10b981; font-weight: 800;">☐</span> <strong>30-60-90일 목표·성과 지표</strong>를 표로 만들고 팀장·사수와 한 번 맞췄는가</p>
+<p style="color: #111827; font-size: 15px; line-height: 1.6; margin: 0 0 10px;"><span style="color: #10b981; font-weight: 800;">☐</span> <strong>질문·용어 정리표</strong>에 모르는 것을 적고, 주 1회 묶어서 질문했는가</p>
+<p style="color: #111827; font-size: 15px; line-height: 1.6; margin: 0 0 10px;"><span style="color: #10b981; font-weight: 800;">☐</span> <strong>회사 내부 기밀·고객 정보·계정 비밀번호·사번</strong>은 AI에 그대로 올리지 않고 마스킹했는가</p>
+</div>
+<h2>주의사항 &amp; 보안 팁</h2>
+<p style="color: #334155; font-size: 17px; line-height: 1.8;"><strong>보안·개인정보</strong>: 사번, 계정 비밀번호, 주민등록번호, 급여·계약 금액, 고객사명, 회사 내부 기밀 문서는 AI에 그대로 올리지 마세요. 프롬프트에는 <strong>[회사A]·[사번 ****]·[고객사B]·[금액]·[김OO 차장]</strong>처럼 마스킹·가명 처리한 값만 넣고, 원본 문서는 사내 시스템에만 보관하세요. 외부 AI 입력이 금지된 자료는 사내 승인 도구만 쓰세요.</p>
+<p style="color: #334155; font-size: 17px; line-height: 1.8;"><strong>참고 안내</strong>: 이 글과 프롬프트는 일반적인 온보딩 참고 정보입니다. 회사마다 온보딩 절차·수습·평가·복지 제도가 다르므로, 실제 일정과 기준은 <strong>회사 인사 담당자 안내와 취업규칙</strong>을 우선 확인하세요.</p>
+<h2>자주 묻는 질문 (FAQ)</h2>
+<h3>30-60-90일 플랜은 누가 만드나요?</h3>
+<p style="color: #334155; font-size: 17px; line-height: 1.8;">처음에는 내가 초안을 만들고 사수·팀장과 1:1에서 맞추는 방식이 가장 빠릅니다. 프롬프트 ②로 표 초안을 뽑아 “이렇게 이해했습니다. 맞을까요?”라고 확인하고, 팀장이 강조하는 목표를 표에 반영하세요. 합의된 내용은 노션 ‘30-60-90일 마일스톤’ 표에 남겨 두면 90일 리뷰 때 그대로 근거가 됩니다.</p>
+<h3>첫 주에 모르는 게 너무 많은데, 다 물어봐도 되나요?</h3>
+<p style="color: #334155; font-size: 17px; line-height: 1.8;">물어보는 것 자체는 문제가 아닙니다. 다만 그때그때 묻기보다 질문·용어 정리표에 모아 두고 하루 1~2번 정해진 시간에 묶어서 물으면 서로 흐름이 덜 끊깁니다. “제가 이해한 바로는 A인데, 맞나요?”처럼 내가 먼저 정리해 보고 확인하는 형식이 가장 빠릅니다.</p>
+<h3>이직자도 같은 체크리스트를 써도 되나요?</h3>
+<p style="color: #334155; font-size: 17px; line-height: 1.8;">네. 다만 이직자는 전 직장에서 이어받는 인수인계 문서와 진행 중인 건, 관련 연락처를 첫 주에 먼저 정리하는 것이 좋습니다. ‘업무 인수인계 문서 30분 컷’ 글의 보드와 함께 쓰면 첫 주에 파악할 범위가 훨씬 선명해집니다.</p>
+<h3>사수가 바쁠 때는 어떻게 물어보나요?</h3>
+<p style="color: #334155; font-size: 17px; line-height: 1.8;">질문을 3개 이내로 추려서 “지금 여쭤봐도 될까요? 아니면 ○시에 다시 여쭙겠습니다”처럼 시간을 제안하세요. 급하지 않은 질문은 질문·용어 정리표에 남겨 두고 정기 1:1이나 주 1회 질문 시간에 묶어서 묻습니다. 프롬프트 ③의 메신저·메일 초안을 그대로 써도 됩니다.</p>
+<h3>수습·90일 리뷰 자료는 언제부터 준비하나요?</h3>
+<p style="color: #334155; font-size: 17px; line-height: 1.8;">첫 주부터 매주 금요일 5분 회고를 남기면 90일 리뷰 자료가 따로 필요 없습니다. 프롬프트 ④로 주간 회고를 쌓고, 60일쯤에 담당 업무 산출물 1건을 공유해 두면 90일에는 달성률 요약과 다음 분기 목표만 정리하면 됩니다.</p>
+<h3>AI에 회사 자료를 넣어도 되나요?</h3>
+<p style="color: #334155; font-size: 17px; line-height: 1.8;">안 됩니다. 회사 내부 기밀, 고객 정보, 계약 금액, 사번, 계정 비밀번호는 그대로 넣지 말고 [회사A]·[고객사B]·[사번 ****]처럼 마스킹·가명 처리하세요. 외부 AI 입력이 금지된 자료는 사내 승인 도구만 사용하고, 실제 회사 규정은 인사·보안 담당자 안내를 우선 확인하세요.</p>
+<h3>사수·팀장 입장에서도 쓸 수 있나요?</h3>
+<p style="color: #334155; font-size: 17px; line-height: 1.8;">네. 신입을 받는 사수·팀장은 프롬프트 ①로 첫 주 체크리스트를 만들어 신입에게 전달하고, 프롬프트 ②의 30-60-90일 표를 1:1에서 함께 채우면 됩니다. 같은 보드를 신입과 사수가 함께 보면 기대치가 어긋날 일이 줄어듭니다.</p>
+<p style="color: #334155; font-size: 17px; line-height: 1.8;">오늘 5분만 내세요. 노션 보드를 복제해 ‘첫 주 온보딩 체크리스트’에 오늘 할 일 3개를 넣고, 프롬프트 ②에 내 직무와 팀 목표를 붙여 넣어 30-60-90일 표를 만들어 보세요. 입사·온보딩 첫 달 설계는 5분이면 끝납니다.</p>
+<div style="background: #ECFDF5; border-left: 5px solid #10B981; border-radius: 14px; border: 1px solid #A7F3D0; margin: 36px 0 8px; padding: 26px 24px;">
+<p style="color: #047857; font-size: 12px; font-weight: 700; letter-spacing: 1.5px; margin: 0 0 6px;">PROMPT PACK · $9</p>
+<p style="color: #111827; font-size: 19px; font-weight: 700; line-height: 1.45; margin: 0 0 8px;">AI 오토파일럿 · 노션 루틴 &amp; AI 업무 자동화 프롬프트 팩</p>
+<p style="color: #374151; font-size: 14px; line-height: 1.75; margin: 0 0 18px;">이 글의 프롬프트와 온보딩·회고 루틴을 PDF 15페이지 + 노션 템플릿으로 정리했습니다.</p>
+<p style="margin: 0 0 12px; text-align: center;"><a href="https://solasfactory.gumroad.com/l/mrmxrw" rel="noopener" style="background: #10B981; border-radius: 9999px; color: white; display: inline-block; font-size: 15px; font-weight: 700; padding: 14px 26px; text-decoration: none;" target="_blank">프롬프트 팩 구매하기 · $9 →</a></p>
+<p style="color: #374151; font-size: 13px; line-height: 1.7; margin: 0; text-align: center;">노션 템플릿만 먼저 써보기 → <a href="https://sky-elm-fce.notion.site/AI-44757fa177b98175b849f27dece7b089?source=copy_link" rel="noopener" style="color: #047857; font-weight: 700; text-decoration: underline;" target="_blank">AI 신규 입사·온보딩 30-60-90일 적응 보드 템플릿 복제하기</a></p>
+</div>
+<p style="color: #64748B; font-size: 13px; line-height: 1.7; margin: 16px 0 0;">※ 이 글은 일반적인 입사·온보딩 참고 정보입니다. 실제 회사 규정·복지·평가 기준은 회사 인사 담당자 안내와 취업규칙을 확인하세요. 회사 내부 기밀·계정 정보는 마스킹·가명 처리해 주세요.<br/>© 2026 AI 오토파일럿</p>
