@@ -155,7 +155,7 @@
 <p style="color: #111827; font-size: 19px; font-weight: 700; line-height: 1.45; margin: 0 0 8px;">AI 신규 입사·온보딩 30-60-90일 적응 보드 + AI 업무 자동화 프롬프트 팩</p>
 <p style="color: #374151; font-size: 14px; line-height: 1.75; margin: 0 0 18px;">이 글의 프롬프트 4종과 <strong>30-60-90일 마일스톤 / 첫 주 온보딩 체크리스트 / 질문·용어 정리표 / 주간·월간 회고 표(샘플 50행)</strong>를 노션 템플릿으로 만들었습니다. 복제 링크로 바로 쓰고, PDF 15페이지 프롬프트 팩은 $9입니다.</p>
 <p style="margin: 0 0 10px; text-align: center;"><a href="https://solasfactory.gumroad.com/l/mrmxrw" rel="noopener" style="background: #10B981; border-radius: 9999px; color: white; display: inline-block; font-size: 15px; font-weight: 700; padding: 14px 26px; text-decoration: none;" target="_blank">프롬프트 팩 구매하기 · $9 →</a></p>
-<p style="margin: 0; text-align: center;"><a href="https://sky-elm-fce.notion.site/AI-44757fa177b98175b849f27dece7b089?source=copy_link" rel="noopener" style="background: #111827; border: 1.5px solid #111827; border-radius: 9999px; color: #FFFFFF; display: inline-block; font-size: 14px; font-weight: 700; padding: 11px 22px; text-decoration: none;" target="_blank">노션 템플릿 복제하기 →</a></p>
+<p style="margin: 0; text-align: center;"><a href="https://sky-elm-fce.notion.site/AI-30-60-90-44757fa177b98175b849f27dece7b089?source=copy_link" rel="noopener" style="background: #111827; border: 1.5px solid #111827; border-radius: 9999px; color: #FFFFFF; display: inline-block; font-size: 14px; font-weight: 700; padding: 11px 22px; text-decoration: none;" target="_blank">노션 템플릿 복제하기 →</a></p>
 </div>
 <h2>3단계. 노션 ‘AI 신규 입사·온보딩 30-60-90일 적응 보드’로 정리하기</h2>
 <p style="color: #334155; font-size: 17px; line-height: 1.8;">프롬프트 결과를 노션 표 4개에 한 행씩 옮겨 적습니다. 표가 채워지면 “첫 주에 뭘 해야 하지?”, “이번 달에 뭘 보여 줘야 하지?”라는 질문에 보드만 열면 답이 나옵니다.</p>
@@ -226,6 +226,6 @@
 <p style="color: #111827; font-size: 19px; font-weight: 700; line-height: 1.45; margin: 0 0 8px;">AI 오토파일럿 · 노션 루틴 &amp; AI 업무 자동화 프롬프트 팩</p>
 <p style="color: #374151; font-size: 14px; line-height: 1.75; margin: 0 0 18px;">이 글의 프롬프트와 온보딩·회고 루틴을 PDF 15페이지 + 노션 템플릿으로 정리했습니다.</p>
 <p style="margin: 0 0 12px; text-align: center;"><a href="https://solasfactory.gumroad.com/l/mrmxrw" rel="noopener" style="background: #10B981; border-radius: 9999px; color: white; display: inline-block; font-size: 15px; font-weight: 700; padding: 14px 26px; text-decoration: none;" target="_blank">프롬프트 팩 구매하기 · $9 →</a></p>
-<p style="color: #374151; font-size: 13px; line-height: 1.7; margin: 0; text-align: center;">노션 템플릿만 먼저 써보기 → <a href="https://sky-elm-fce.notion.site/AI-44757fa177b98175b849f27dece7b089?source=copy_link" rel="noopener" style="color: #047857; font-weight: 700; text-decoration: underline;" target="_blank">AI 신규 입사·온보딩 30-60-90일 적응 보드 템플릿 복제하기</a></p>
+<p style="color: #374151; font-size: 13px; line-height: 1.7; margin: 0; text-align: center;">노션 템플릿만 먼저 써보기 → <a href="https://sky-elm-fce.notion.site/AI-30-60-90-44757fa177b98175b849f27dece7b089?source=copy_link" rel="noopener" style="color: #047857; font-weight: 700; text-decoration: underline;" target="_blank">AI 신규 입사·온보딩 30-60-90일 적응 보드 템플릿 복제하기</a></p>
 </div>
 <p style="color: #64748B; font-size: 13px; line-height: 1.7; margin: 16px 0 0;">※ 이 글은 일반적인 입사·온보딩 참고 정보입니다. 실제 회사 규정·복지·평가 기준은 회사 인사 담당자 안내와 취업규칙을 확인하세요. 회사 내부 기밀·계정 정보는 마스킹·가명 처리해 주세요.<br/>© 2026 AI 오토파일럿</p>
