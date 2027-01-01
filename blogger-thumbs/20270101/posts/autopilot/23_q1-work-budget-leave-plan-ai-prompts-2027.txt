@@ -1,0 +1,237 @@
+<div class="separator" style="clear: both; text-align: center;"><a href="https://sns-factory96.github.io/blogger-thumbs/20270101/autopilot_0101_q1plan.png" style="display: block; padding: 1em 0; text-align: center;"><img alt="1분기(Q1) 업무·예산·연차 계획표 5분 컷 — 팀별 목표 배분부터 설 연휴 일정 조율까지 ChatGPT 프롬프트 4종" border="0" data-original-height="675" data-original-width="1200" src="https://sns-factory96.github.io/blogger-thumbs/20270101/autopilot_0101_q1plan.png" width="600"/></a></div>
+<p style="color: #334155; font-size: 17px; line-height: 1.8;">새해 첫 주에 가장 많이 미루는 일이 <strong>1분기(Q1) 계획표</strong>입니다. “1월엔 대충 달리다가 2월 설 연휴 지나고, 3월 마지막 주에 부랴부랴 분기 리뷰 자료를 만들지” 하는 패턴은 매년 반복됩니다. 팀별 목표는 말로만 정해지고, 예산은 결재 요청이 들어올 때마다 급하게 확인하고, 설 연휴 연차는 같은 주에 두 명이 겹칩니다.</p>
+<p style="color: #334155; font-size: 17px; line-height: 1.8;">이 글에서는 <strong>2027년 1분기 업무·예산·연차 계획표</strong>를 <strong>5분 만에</strong> 끝내는 <strong>ChatGPT 프롬프트 4종</strong>을 정리했습니다. <strong>① Q1 핵심 업무·우선순위 배분 → ② Q1 분기 예산·집행 일정 초안 → ③ 설 연휴·공휴일 반영 업무 공백/백업 조율 → ④ 월말·분기말 리스크 점검·재조정</strong> 순서입니다. 팀장·PL·사무직 실무자는 물론, 1인 사업자도 그대로 응용할 수 있습니다.</p>
+<div style="background: #ECFDF5; border-left: 5px solid #10B981; border-radius: 14px; border: 1px solid #A7F3D0; margin: 24px 0; padding: 20px 24px;">
+<p style="color: #047857; font-size: 12px; font-weight: 800; letter-spacing: 1.5px; margin: 0 0 10px;">한눈에 요약</p>
+<ul style="color: #111827; line-height: 1.8; margin: 0; padding-left: 20px;">
+<li><strong>Before “연초엔 ‘열심히 하자’, 3월 마지막 주엔 부랴부랴” → After 팀별 목표·예산·설 연휴·리스크까지 5분 만에 표 4개로 정리.</strong></li>
+<li><strong>① Q1 핵심 업무·우선순위 배분 → ② 분기 예산·집행 일정 → ③ 설 연휴·공휴일 업무 공백/백업 → ④ 월말·분기말 리스크 점검</strong> 프롬프트 4종을 그대로 복사해 붙여 넣습니다.</li>
+<li>결과는 노션 표 4개(Q1 핵심 목표·우선순위 · Q1 예산·집행 일정 · 2027 Q1 공휴일·연차 캘린더 · 월말·분기말 리스크 점검)에 한 행씩 쌓습니다.</li>
+<li><strong>2027년 1분기 공휴일</strong>: 1월 1일(금) 신정, <strong>설 연휴 2월 6일(토)~2월 9일(화) 4일</strong>(설날 2월 7일·대체공휴일 2월 9일), 3월 1일(월) 삼일절. 2027년 월력요항(우주항공청) 기준입니다.</li>
+<li><strong>⚠️ 이 글은 일반적인 분기 계획 참고 정보입니다.</strong> 실제 근무 달력·예산 규정·결재선은 <strong>회사 인사·재무 담당자 안내와 취업규칙·사규</strong>를 우선 확인하세요. 회사 내부 기밀, 계약 금액, 계좌번호, 고객사명·인명은 AI에 그대로 올리지 말고 <strong>마스킹·가명 처리</strong>하세요.</li>
+</ul>
+</div>
+<p style="background: #FEF2F2; border: 1px solid #FECACA; border-radius: 10px; color: #7F1D1D; font-size: 14px; line-height: 1.7; margin: 0 0 20px; padding: 12px 16px;"><strong>먼저 확인하세요.</strong> 2027년 1분기는 90일, 주 5일제 기준 평일 64일 중 공휴일 4일(1/1·2/8·2/9·3/1)을 빼면 <strong>근무일은 60일</strong>(1월 20일·2월 18일·3월 22일)입니다. 2월은 설 연휴로 영업일이 가장 적으니, 2월에 몰아 둔 목표는 1월과 3월로 나눠 배분하세요. 공휴일 날짜는 2027년 월력요항 기준이며, 회사 근무 달력이 우선입니다.</p>
+<h2>1단계. 1분기 계획 Before/After</h2>
+<table style="border-collapse: collapse; margin: 10px 0 22px; width: 100%;">
+<thead>
+<tr>
+<th style="background: #ECFDF5; border: 1px solid #A7F3D0; color: #065F46; font-size: 14px; padding: 10px; text-align: left;">구분</th>
+<th style="background: #ECFDF5; border: 1px solid #A7F3D0; color: #065F46; font-size: 14px; padding: 10px; text-align: left;">Before — 말로만 계획, 3월에 후회</th>
+<th style="background: #ECFDF5; border: 1px solid #A7F3D0; color: #065F46; font-size: 14px; padding: 10px; text-align: left;">After — Q1 계획 5분 컷</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="border: 1px solid #E2E8F0; color: #111827; font-size: 14px; padding: 10px; font-weight: 700;">1분기 목표</td>
+<td style="border: 1px solid #E2E8F0; color: #334155; font-size: 14px; padding: 10px;">전사 목표 숫자만 정하고 팀별로 어떻게 나눌지는 말로만</td>
+<td style="border: 1px solid #E2E8F0; color: #334155; font-size: 14px; padding: 10px;">전사 목표를 팀별 목표·우선순위(P1~P3)·1·2·3월 마일스톤으로 표에 배분 (프롬프트 ①)</td>
+</tr>
+<tr>
+<td style="border: 1px solid #E2E8F0; color: #111827; font-size: 14px; padding: 10px; font-weight: 700;">예산 집행</td>
+<td style="border: 1px solid #E2E8F0; color: #334155; font-size: 14px; padding: 10px;">결재 요청이 올 때마다 급하게 확인, 월말에 초과·누락 발견</td>
+<td style="border: 1px solid #E2E8F0; color: #334155; font-size: 14px; padding: 10px;">항목·금액·집행 예정일·결재선까지 1분기 예산표로 미리 잡음 (프롬프트 ②)</td>
+</tr>
+<tr>
+<td style="border: 1px solid #E2E8F0; color: #111827; font-size: 14px; padding: 10px; font-weight: 700;">설 연휴 일정</td>
+<td style="border: 1px solid #E2E8F0; color: #334155; font-size: 14px; padding: 10px;">연휴 3일 전에야 “납기 언제까지였지?” 하고 부랴부랴 확인</td>
+<td style="border: 1px solid #E2E8F0; color: #334155; font-size: 14px; padding: 10px;">2/6~2/9 설 연휴·3/1 삼일절 전후 마감·백업 담당·당직을 캘린더에 선반영 (프롬프트 ③)</td>
+</tr>
+<tr>
+<td style="border: 1px solid #E2E8F0; color: #111827; font-size: 14px; padding: 10px; font-weight: 700;">월말·분기말 점검</td>
+<td style="border: 1px solid #E2E8F0; color: #334155; font-size: 14px; padding: 10px;">분기 마지막 주에 밀린 일을 몰아서 처리하고 리뷰 자료를 밤샘 작성</td>
+<td style="border: 1px solid #E2E8F0; color: #334155; font-size: 14px; padding: 10px;">1월 말·2월 말·3월 말에 리스크 점검표로 지연 항목만 골라 바로 보정 (프롬프트 ④)</td>
+</tr>
+<tr>
+<td style="border: 1px solid #E2E8F0; color: #111827; font-size: 14px; padding: 10px; font-weight: 700;">팀별 공유</td>
+<td style="border: 1px solid #E2E8F0; color: #334155; font-size: 14px; padding: 10px;">팀마다 다른 양식, 메신저로 “그거 됐어요?” 묻기</td>
+<td style="border: 1px solid #E2E8F0; color: #334155; font-size: 14px; padding: 10px;">노션 보드 4개 표로 목표·예산·연차·리스크를 한 화면에서 확인</td>
+</tr>
+</tbody>
+</table>
+<h3>1분기 계획이 1월에 무너지는 이유</h3>
+<ul style="color: #334155; line-height: 1.8;">
+<li><strong>2027년 1분기는 근무일이 60일뿐입니다</strong>: 90일 중 평일 64일에서 공휴일 4일(1/1·2/8·2/9·3/1)을 뺀 숫자입니다. 특히 2월은 설 연휴(2/6~2/9)로 근무일이 18일이라, 2월에 몰아 둔 목표는 대부분 3월로 밀립니다.</li>
+<li><strong>목표를 “전사 숫자”로만 두면 담당이 사라집니다</strong>: “매출 15% 성장”만 있으면 팀별로 무엇을 얼마나 해야 하는지 보이지 않습니다. 팀별 목표·우선순위(P1~P3)·측정 지표를 한 표에 적어야 중간에 조정할 수 있습니다.</li>
+<li><strong>예산은 결재 요청이 들어올 때 비로소 보게 됩니다</strong>: 항목·집행 예정일·결재선을 미리 적어 두면 “이번 달에 뭘 결재받지?”라는 질문이 사라지고, 설 연휴(2/6~2/9)와 겹치는 집행일도 앞당겨 잡을 수 있습니다.</li>
+<li><strong>공휴일·연차를 한 표에 두지 않으면 같은 주에 두 명이 빠집니다</strong>: 설 연휴 다음 날(2/10)과 2월 말(2/26)은 연차가 몰리는 주입니다. 백업 담당을 미리 정해 두면 연휴 전후 업무 공백이 줄어듭니다.</li>
+<li><strong>연간 목표와 분기 계획이 따로 놀면</strong>: 1분기 끝에 “연간 목표는 어디서 이어지지?”가 됩니다. 먼저 <a href="https://ai-autopilot-kr.blogspot.com/2026/12/2027-annual-goal-okr-ai-prompts.html" rel="noopener" style="color: #047857; font-weight: 700; text-decoration: underline;" target="_blank">2027 신년 목표·연간 계획 20분 컷</a> 글의 역산 로드맵으로 1년 목표를 세우고, 이 글의 1분기 표에 내려받으세요.</li>
+</ul>
+<h2>2단계. 바로 쓰는 복붙 ChatGPT 프롬프트 4종</h2>
+<p style="color: #334155; font-size: 17px; line-height: 1.8;">아래 프롬프트를 ① → ④ 순서로 붙여 넣으면 1분기 계획이 <strong>팀별 목표 배분 → 분기 예산·집행 일정 → 설 연휴·공휴일 업무 공백/백업 → 월말·분기말 리스크 점검</strong>으로 바뀝니다. 프롬프트마다 <strong>역할·맥락·금지사항·출력 형식</strong>을 넣었고, <strong>입력·출력 예시</strong>를 함께 적었으니 <strong>[대괄호] 안을 내 값</strong>으로 바꿔 쓰세요.</p>
+<h3>① Q1 핵심 업무·우선순위 배분 — 팀별 목표를 P1~P3로 나누기</h3>
+<div style="background: #F8FAFC; border-radius: 12px; border: 1px solid #E2E8F0; margin: 8px 0 14px; padding: 14px 18px;">
+<p style="color: #047857; font-size: 12px; font-weight: 800; letter-spacing: 1px; margin: 0 0 6px;">입력 예시</p>
+<p style="color: #334155; font-size: 14px; line-height: 1.75; margin: 0;">전사 목표: 1분기 매출 전년 대비 15% 성장, 신규 고객 12건 / 우리 팀: 영업·BD팀 5명 / 팀 역할: 신규 계약·거래처 관리 / 지난 분기 실적: 계약 8건, 매출 [금액] / 팀 제약: 2월 설 연휴(2/6~2/9), 인원 변동 없음 / 확정 일정: 1월 파트너 제안 20건, 2월 프로모션 2회</p>
+</div>
+<pre><code>너는 중소기업 팀장을 돕는 분기 계획 코치야. 아래 전사 목표와 팀 정보를 보고 1분기(Q1) 팀별 목표 배분표와 우선순위를 만들어 줘.
+
+[전사 목표] 1분기 매출 전년 대비 15% 성장, 신규 고객 12건 / [팀] 영업·BD팀 5명
+[팀 역할] 신규 계약·거래처 관리 / [지난 분기 실적] 계약 8건, 매출 [금액]
+[팀 제약] 2월 설 연휴(2/6~2/9), 인원 변동 없음 / [확정 일정] 1월 파트너 제안 20건, 2월 프로모션 2회
+
+- 표로: 목표 | 구분(팀 목표·핵심 프로젝트·운영 루틴·개인 목표) | 담당팀·담당자 | 우선순위(P1~P3) | 핵심 결과 | 측정 지표 | 1월 | 2월 | 3월 | 점검 시점
+- 전사 목표를 팀별 목표로 쪼개고, 팀별 목표의 합이 전사 목표를 넘지 않게 숫자를 맞춰 줄 것
+- P1은 팀당 2개 이내, P2는 3개 이내로 제한하고 나머지는 P3로. 우선순위를 정한 이유를 한 줄씩
+- 1·2·3월 칸에는 그 달에 “무엇을 끝내는지” 마일스톤 한 줄. 2월은 설 연휴(2/6~2/9)로 영업일이 적은 점을 반영
+- 성과 지표는 “계약 12건”, “리드 300건”처럼 숫자나 산출물로 확인 가능한 형태. 내가 준 값만 쓰고 모르는 값은 [확인 필요]로 표시
+- 금지: 없는 실적·수치를 지어내기, 회사 기밀·계약 금액·고객사명·인명을 그대로 쓰기
+- 출력: ① 목표 배분표 ② 우선순위를 정한 이유 3줄 ③ 이번 주에 착수할 일 3개 ④ 1월 말에 확인할 질문 3개</code></pre>
+<div style="background: #ECFDF5; border-radius: 12px; border: 1px solid #A7F3D0; margin: 10px 0 22px; padding: 14px 18px;">
+<p style="color: #047857; font-size: 12px; font-weight: 800; letter-spacing: 1px; margin: 0 0 6px;">출력 예시</p>
+<p style="color: #111827; font-size: 14px; line-height: 1.75; margin: 0;"><strong>목표 배분표(요약)</strong> 1분기 신규 고객 계약 12건 확보 | 팀 목표 | 영업·BD팀 | P1 | 1월 제안 20건 → 2월 4건 → 3월 12건 | 계약 건수·전환율 | 제안 파이프라인 20건 정리 | 설 연휴 전후 계약 4건 | 누적 12건 점검 | 2027-03-31 · 신규 리드 300건·전환율 15% | 팀 목표 | 마케팅팀 | P1 | 월 리드 100건 | 리드 건수 | 채널 세팅·리드 100건 | 프로모션 2회 | 300건 점검 | 2027-03-31 · 출고 리드타임 3일 → 2일 | 핵심 프로젝트 | 운영·물류팀 | P1 | 2영업일 달성 | 평균 리드타임 | 병목 측정 2주 | 2/4 납기 마감 | 2일 확인 | 2027-03-31<br/><strong>우선순위 이유</strong> ① 계약·리드는 매출 직결 ② 리드타임은 2월 연휴에 무너지기 쉬움 ③ 나머지 루틴은 P2~P3로 조정<br/><strong>이번 주 착수</strong> ☐ 1월 제안 파이프라인 20건 정리 ☐ 팀별 목표 배분표 팀장 확인 ☐ 1월 말 점검 날짜 캘린더 등록<br/><strong>1월 말 확인 질문</strong> ① 2월 설 연휴 전 계약 몇 건을 앞당길 수 있나요? ② 리드 질은 채널별로 얼마인가요? ③ P1끼리 자원이 겹치지 않나요?</p>
+</div>
+<h3>② Q1 분기 예산·집행 일정 초안 — 공휴일 반영 집행일 포함</h3>
+<div style="background: #F8FAFC; border-radius: 12px; border: 1px solid #E2E8F0; margin: 8px 0 14px; padding: 14px 18px;">
+<p style="color: #047857; font-size: 12px; font-weight: 800; letter-spacing: 1px; margin: 0 0 6px;">입력 예시</p>
+<p style="color: #334155; font-size: 14px; line-height: 1.75; margin: 0;">분기 예산 총액: [금액] / 항목별 예산: 인건비 7,700만 원, 운영비 740만 원, 마케팅비 950만 원, 교육·복리 330만 원, 장비·SW 520만 원, 외주·용역 180만 원 / 고정 지출: 급여 매월 25일, 임차료 매월 5일 / 예비비: 200만 원 / 결재선: 팀장 → 대표 / 주의할 일정: 설 연휴 2/6~2/9, 삼일절 3/1, 1월 말 마감 1/28~1/29 / 집행 방식: 정기 이체·카드 결제·세금계산서·단건 결재</p>
+</div>
+<pre><code>너는 중소기업 재무·운영을 돕는 예산 담당 보조야. 아래 1분기(Q1) 예산 항목을 보고 월별 집행 일정과 결재 계획 초안을 표로 만들어 줘.
+
+[분기 예산 총액] [금액]
+[항목별 예산] 인건비 7,700만 원 / 운영비 740만 원 / 마케팅비 950만 원 / 교육·복리 330만 원 / 장비·SW 520만 원 / 외주·용역 180만 원
+[고정 지출] 급여 매월 25일, 임차료 매월 5일 / [예비비] 200만 원 / [결재선] 팀장 → 대표
+[주의할 일정] 설 연휴 2/6~2/9, 삼일절 3/1, 1월 말 마감 1/28~1/29
+[집행 방식] 정기 이체·카드 결제·세금계산서·단건 결재
+
+- 표로: 항목 | 구분(인건비·운영비·마케팅비·외주·용역·교육·복리·장비·SW·예비비) | 예산(원) | 집행 예정일 | 집행 방식 | 담당 | 결재선 | 상태 | 증빙·비고
+- 1·2·3월로 나눠 월별 집행 합계와 분기 합계가 내가 준 총액과 맞는지 계산해 검산 줄을 붙일 것 (숫자를 지어내지 말고 모르면 [확인 필요])
+- 설 연휴(2/6~2/9)·삼일절(3/1)과 겹치거나 바로 뒤에 붙는 집행일은 연휴 전으로 앞당기고, 왜 앞당겼는지 비고에 적을 것
+- 예비비는 3월 말에 남으면 이월 또는 재배분안을 1줄. 고정 지출은 매달 같은 날 반복으로 표시
+- 금지: 계좌번호·사업자번호·개인 급여·카드번호 등 민감정보를 쓰지 말 것. [금액]·[김OO]처럼 마스킹
+- 출력: ① 월별 집행 일정표 ② 월별 합계·검산 ③ 연휴 전 앞당길 집행 3개 ④ 3월 말 재조정 체크 3개</code></pre>
+<div style="background: #ECFDF5; border-radius: 12px; border: 1px solid #A7F3D0; margin: 10px 0 22px; padding: 14px 18px;">
+<p style="color: #047857; font-size: 12px; font-weight: 800; letter-spacing: 1px; margin: 0 0 6px;">출력 예시</p>
+<p style="color: #111827; font-size: 14px; line-height: 1.75; margin: 0;"><strong>월별 집행 일정표(요약)</strong> 1월 급여·4대보험 | 인건비 | 25,600,000 | 2027-01-25 | 정기 이체 | 재무·회계팀 김OO | 팀장 → 대표 | 계획 · 2월 급여 | 인건비 | 25,600,000 | 2027-02-25 | 정기 이체 · 디지털 광고비(2월) | 마케팅비 | 3,000,000 | 2027-02-10 | 카드 결제 | 설 연휴(2/6~2/9) 전 집행 · 설 선물·명절 복리후생 | 교육·복리 | 1,500,000 | 2027-01-22 | 카드 결제 · 예비비 | 예비비 | 2,000,000 | 2027-03-31 | 단건 결재 | 미집행 시 이월<br/><strong>월별 합계·검산</strong> 1월 합계 [금액] · 2월 합계 [금액] · 3월 합계 [금액] → 분기 합계 = [금액] (총액과 일치 여부 확인)<br/><strong>연휴 전 앞당길 집행</strong> ☐ 2월 임차료(2/5 → 2/4) ☐ 2월 광고비(2/10 → 2/4) ☐ 거래처 결제일 2/7 → 2/4 선결제 안내<br/><strong>3월 말 재조정 체크</strong> ☐ 예비비 잔액 확인 ☐ 집행률 95~100%인지 ☐ 미집행 항목 이월·재배분 결정</p>
+</div>
+<h3>③ 설 연휴·공휴일 반영 업무 공백/백업 조율 — 2027년 설 연휴는 2/6~2/9 4일</h3>
+<div style="background: #F8FAFC; border-radius: 12px; border: 1px solid #E2E8F0; margin: 8px 0 14px; padding: 14px 18px;">
+<p style="color: #047857; font-size: 12px; font-weight: 800; letter-spacing: 1px; margin: 0 0 6px;">입력 예시</p>
+<p style="color: #334155; font-size: 14px; line-height: 1.75; margin: 0;">팀: 운영·물류팀 5명 + 영업 2명 / 2027 Q1 팀 연차: 1/22 반차(오후), 1/29 연차, 2/10 연차, 2/19 반차(오전), 2/26 연차, 3/12 연차 / 2027 Q1 공휴일: 1/1(금) 신정, 설 연휴 2/6(토)~2/9(화) 4일(설날 2/7, 대체공휴일 2/9), 3/1(월) 삼일절 / 연휴 전에 끝내야 할 일: 납기 마감 2/4, 세금계산서 발행 2/4, 월말 마감 1/28~1/29·2/26 / 당직: 운영·물류팀 2명 / 거래처 일정: [고객사B] 등 3곳 결제일이 2/7</p>
+</div>
+<pre><code>너는 팀 일정·업무 공백을 조율하는 운영 보조야. 아래 2027년 1분기 공휴일과 팀 연차를 보고 연휴 전후 업무 공백과 백업 계획을 정리해 줘.
+
+[팀] 운영·물류팀 5명 + 영업 2명
+[2027 Q1 팀 연차] 1/22 반차(오후), 1/29 연차, 2/10 연차, 2/19 반차(오전), 2/26 연차, 3/12 연차
+[2027 Q1 공휴일] 1/1(금) 신정, 설 연휴 2/6(토)~2/9(화) 4일(설날 2/7, 대체공휴일 2/9), 3/1(월) 삼일절
+[연휴 전에 끝내야 할 일] 납기 마감 2/4, 세금계산서 발행 2/4, 월말 마감 1/28~1/29·2/26
+[당직] 운영·물류팀 2명 / [거래처 일정] [고객사B] 등 3곳 결제일이 2/7
+
+- 표로: 날짜 | 일정 | 유형(공휴일·설 연휴·대체공휴일·연차·반차·업무 마감) | 근무 여부 | 신청·승인 상태 | 백업 담당 | 업무 공백 대비 | 비고
+- 2/6~2/9 설 연휴 4일과 삼일절(3/1) 전후로 “연휴 전에 끝내야 할 일”(2/4까지)과 “연휴 첫날 확인할 일”을 시간순 체크리스트로
+- 같은 주에 연차·반차가 2명 이상 겹치는 곳을 찾아 [조정 필요]로 표시하고 대안(날짜 변경·반차 전환·백업 지정)을 1줄씩
+- 거래처 결제일·납기일이 연휴와 겹치면 연휴 전 처리 방안을 제안
+- 비상 연락망(직책만, 개인 연락처 금지)과 연휴 중 자동응답 문구 1개
+- 내가 준 값만 쓰고 모르는 값은 [확인 필요]로 표시. 공휴일 날짜는 내가 준 목록만 쓸 것
+- 출력: ① 공휴일·연차 캘린더 표 ② 연휴 전 체크리스트(2/4까지) ③ 겹침·조정 필요 3개 이내 ④ 연휴 첫날 확인 목록 3개</code></pre>
+<div style="background: #ECFDF5; border-radius: 12px; border: 1px solid #A7F3D0; margin: 10px 0 22px; padding: 14px 18px;">
+<p style="color: #047857; font-size: 12px; font-weight: 800; letter-spacing: 1px; margin: 0 0 6px;">출력 예시</p>
+<p style="color: #111827; font-size: 14px; line-height: 1.75; margin: 0;"><strong>공휴일·연차 캘린더(요약)</strong> 2027-02-06 | 설 연휴 시작(설 전날) | 설 연휴 | 휴무 | 해당 없음 | 당직 조 | 2/4까지 납기·배송 마감 | 4일 연휴 · 2027-02-07 | 설날 | 설 연휴 | 휴무 | 비상 연락망 사용 · 2027-02-09 | 대체공휴일(설날) | 대체공휴일 | 휴무 · 2027-02-10 | 연차 | 연차 | 휴무 | 승인 완료 | 박OO·이OO | 급한 건 메신저 확인 · 2027-03-01 | 삼일절 | 공휴일 | 휴무 | 2/27~3/1 3일 연휴<br/><strong>연휴 전 체크리스트(2/4까지)</strong> ☐ 2/3 납기·배송 마감 확정 ☐ 2/4 세금계산서 발행 ☐ 거래처 3곳 결제일 2/7 → 2/4 선결제 안내 ☐ 당직표·비상 연락망 공유<br/><strong>겹침·조정 필요</strong> ① 1/29 연차가 1월 월말 마감(1/28)과 겹침 → 오전 반차로 변경 협의 ② 2/26 연차 1건 미신청 → 2월 월말 마감과 겹치지 않는지 확인 후 신청 ③ 2/10 연차 → 백업 담당 2명 지정 완료<br/><strong>연휴 첫날 확인</strong> ☐ 긴급 주문·문의 접수 확인 ☐ 당직 인원 출근 확인 ☐ 자동응답·부재중 안내 문구 점검</p>
+</div>
+<h3>④ 월말·분기말 리스크 점검·재조정 — 1월 말·2월 말·3월 말 5분 점검</h3>
+<div style="background: #F8FAFC; border-radius: 12px; border: 1px solid #E2E8F0; margin: 8px 0 14px; padding: 14px 18px;">
+<p style="color: #047857; font-size: 12px; font-weight: 800; letter-spacing: 1px; margin: 0 0 6px;">입력 예시</p>
+<p style="color: #334155; font-size: 14px; line-height: 1.75; margin: 0;">시점: 1월 말 / 팀별 목표: 영업 12건(P1), 리드 300건(P1), 출고 리드타임 2일(P1), 예산 집행률 95~100%(P1) / 1월 진행: 계약 1건(목표 2건), 리드 80건, 출고 3.2일, 집행률 82% / 남은 일정: 설 연휴 2/6~2/9, 팀 연차 2/10·2/26, 2월 프로모션 2회, 3월 분기 마감 3/29~3/31</p>
+</div>
+<pre><code>너는 팀의 월말·분기말 점검을 돕는 PM 보조야. 아래 1월 진행 현황을 보고 1분기 리스크 점검표와 재조정안을 만들어 줘.
+
+[시점] 1월 말 / [팀별 목표] 영업 12건(P1), 리드 300건(P1), 출고 리드타임 2일(P1), 예산 집행률 95~100%(P1)
+[1월 진행] 계약 1건(목표 2건), 리드 80건, 출고 3.2일, 집행률 82%
+[남은 일정] 설 연휴 2/6~2/9, 팀 연차 2/10·2/26, 2월 프로모션 2회, 3월 분기 마감 3/29~3/31
+
+- 표로: 점검 항목 | 구분(일정 리스크·예산 리스크·인력 공백·거래처·공급 리스크·법무·계약·데이터·시스템·목표·성과) | 리스크 내용 | 영향도(높음·중간·낮음) | 대응 방안 | 담당 | 마감일 | 상태
+- 1월 진행을 목표와 비교해 “달성 / 지연 / 위험”으로 1줄 진단하고, 지연 항목은 원인 1가지와 보정 액션을 숫자로 제시 (예: 2월 계약 5건 → 3월 6건)
+- 영향도 “높음”은 3개 이내로 추리고, 각각 담당·마감일·다음 점검일을 반드시 채울 것
+- 조정안은 “목표 조정 / 예산 재배분 / 일정 변경” 세 가지로 나눠 제안하고, 각각의 부작용 1줄
+- 내가 준 숫자만으로 계산하고, 없는 수치는 [확인 필요]로 표시. 달성하지 못한 일을 달성했다고 쓰지 말 것
+- 출력: ① 1월 진단 3줄 ② 리스크 점검표 ③ 조정안 3가지(목표·예산·일정) ④ 2월 첫 주에 할 일 3개</code></pre>
+<div style="background: #ECFDF5; border-radius: 12px; border: 1px solid #A7F3D0; margin: 10px 0 22px; padding: 14px 18px;">
+<p style="color: #047857; font-size: 12px; font-weight: 800; letter-spacing: 1px; margin: 0 0 6px;">출력 예시</p>
+<p style="color: #111827; font-size: 14px; line-height: 1.75; margin: 0;"><strong>1월 진단 3줄</strong> 계약 1/2건은 지연 — 제안 20건 중 미회신 8건 정리가 원인 · 리드 80/100건은 지연 — 설 연휴 전 프로모션 1회 추가로 보정 · 집행률 82%는 지연 — 1월 미집행 광고비·장비 구매를 2월 첫 주로 이동<br/><strong>리스크 점검표(요약)</strong> 설 연휴 4일 공백으로 납기·배송 지연 | 일정 리스크 | 높음 | 2/4까지 납기 마감, 거래처 사전 공지 | 운영·물류팀 이OO | 2027-02-04 | 조치 중 · 2월 영업일 감소로 월 목표 미달 | 일정 리스크 | 높음 | 1월 말 계약 앞당기기, 주간 파이프라인 점검 | 영업·BD팀 | 2027-02-26 | 점검 전 · 예산 집행률 과소 | 예산 리스크 | 중간 | 월별 예산표 갱신·3월 초 재조정 | 재무·회계팀 김OO | 2027-02-05 | 점검 전<br/><strong>조정안 3가지</strong> ① 목표: 2월 계약 목표 4건 → 3건, 그만큼 3월 5건으로 이동 (부작용: 3월 마감에 몰림) ② 예산: 미집행 광고비 [금액]을 2월로 이월 (부작용: 1월 실적 지표 하락) ③ 일정: 2월 프로모션 1차를 2/4까지 앞당김 (부작용: 준비 기간 1주 부족)<br/><strong>2월 첫 주 할 일</strong> ☐ 미회신 8건 재접촉 ☐ 설 연휴 전 마감 체크리스트 확정 ☐ 1월 예산표 상태 갱신</p>
+</div>
+<p style="color: #334155; font-size: 17px; line-height: 1.8;">※ ④에서 나온 2월 보정 액션은 프로젝트 일정으로 쪼개 <a href="https://ai-autopilot-kr.blogspot.com/2026/12/ai-project-wbs-risk-delay-prompts.html" rel="noopener" style="color: #047857; font-weight: 700; text-decoration: underline;" target="_blank">프로젝트 일정·WBS 관리 5분 컷</a> 글의 WBS·마일스톤 표에 옮기면 담당·마감일이 자연스럽게 연결됩니다.</p>
+<div style="background: #ECFDF5; border-left: 5px solid #10B981; border-radius: 14px; border: 1px solid #A7F3D0; margin: 32px 0 28px; padding: 24px;">
+<p style="color: #047857; font-size: 12px; font-weight: 700; letter-spacing: 1.5px; margin: 0 0 6px;">NOTION TEMPLATE · PROMPT PACK</p>
+<p style="color: #111827; font-size: 19px; font-weight: 700; line-height: 1.45; margin: 0 0 8px;">AI 2027 1분기(Q1) 업무·예산·연차 계획 보드 + AI 업무 자동화 프롬프트 팩</p>
+<p style="color: #374151; font-size: 14px; line-height: 1.75; margin: 0 0 18px;">이 글의 프롬프트 4종과 <strong>Q1 핵심 목표·우선순위 / Q1 예산·집행 일정 / 2027 Q1 공휴일·연차 캘린더 / 월말·분기말 리스크 점검 표(샘플 59행)</strong>를 노션 템플릿으로 만들었습니다. 복제 링크로 바로 쓰고, PDF 15페이지 프롬프트 팩은 $9입니다.</p>
+<p style="margin: 0 0 10px; text-align: center;"><a href="https://solasfactory.gumroad.com/l/mrmxrw" rel="noopener" style="background: #10B981; border-radius: 9999px; color: white; display: inline-block; font-size: 15px; font-weight: 700; padding: 14px 26px; text-decoration: none;" target="_blank">프롬프트 팩 구매하기 · $9 →</a></p>
+<p style="margin: 0; text-align: center;"><a href="https://sky-elm-fce.notion.site/AI-2027-1-Q1-44857fa177b9814391cee5664102ffa3?source=copy_link" rel="noopener" style="background: #111827; border: 1.5px solid #111827; border-radius: 9999px; color: #FFFFFF; display: inline-block; font-size: 14px; font-weight: 700; padding: 11px 22px; text-decoration: none;" target="_blank">노션 템플릿 복제하기 →</a></p>
+</div>
+<h2>3단계. 노션 ‘AI 2027 1분기(Q1) 업무·예산·연차 계획 보드’로 정리하기</h2>
+<p style="color: #334155; font-size: 17px; line-height: 1.8;">프롬프트 결과를 노션 표 4개에 한 행씩 옮겨 적습니다. 표가 채워지면 “1분기에 뭘 먼저 하지?”, “이번 달에 뭘 결재받지?”, “이 주는 누가 비지?”라는 질문에 보드만 열면 답이 나옵니다.</p>
+<table style="border-collapse: collapse; margin: 10px 0 22px; width: 100%;">
+<thead>
+<tr>
+<th style="background: #ECFDF5; border: 1px solid #A7F3D0; color: #065F46; font-size: 14px; padding: 10px; text-align: left;">노션 표</th>
+<th style="background: #ECFDF5; border: 1px solid #A7F3D0; color: #065F46; font-size: 14px; padding: 10px; text-align: left;">핵심 속성</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="border: 1px solid #E2E8F0; color: #111827; font-size: 14px; padding: 10px; font-weight: 700;">Q1 핵심 목표·우선순위</td>
+<td style="border: 1px solid #E2E8F0; color: #334155; font-size: 14px; padding: 10px;">목표 · 구분(팀 목표·핵심 프로젝트·운영 루틴·개인 목표) · 담당팀 · 우선순위(P1~P3) · 핵심 결과 · 측정 지표 · 1월·2월·3월 · 점검 시점 · 상태 · 비고</td>
+</tr>
+<tr>
+<td style="border: 1px solid #E2E8F0; color: #111827; font-size: 14px; padding: 10px; font-weight: 700;">Q1 예산·집행 일정</td>
+<td style="border: 1px solid #E2E8F0; color: #334155; font-size: 14px; padding: 10px;">항목 · 구분(인건비·운영비·마케팅비·외주·용역·교육·복리·장비·SW·예비비) · 예산(원) · 집행 예정일 · 집행 방식 · 담당 · 결재선 · 상태 · 증빙·비고</td>
+</tr>
+<tr>
+<td style="border: 1px solid #E2E8F0; color: #111827; font-size: 14px; padding: 10px; font-weight: 700;">2027 Q1 공휴일·연차 캘린더</td>
+<td style="border: 1px solid #E2E8F0; color: #334155; font-size: 14px; padding: 10px;">일정 · 날짜 · 유형(공휴일·설 연휴·대체공휴일·연차·반차·업무 마감) · 근무 · 신청·승인 · 백업 담당 · 업무 공백 대비 · 비고</td>
+</tr>
+<tr>
+<td style="border: 1px solid #E2E8F0; color: #111827; font-size: 14px; padding: 10px; font-weight: 700;">월말·분기말 리스크 점검</td>
+<td style="border: 1px solid #E2E8F0; color: #334155; font-size: 14px; padding: 10px;">점검 항목 · 점검 시점(1월 말·2월 말·3월 말·상시) · 구분 · 리스크 내용 · 영향도 · 대응 방안 · 담당 · 마감일 · 상태 · 비고</td>
+</tr>
+</tbody>
+</table>
+<ul style="color: #334155; line-height: 1.8;">
+<li><strong>상태 흐름</strong>: 목표는 예정 → 진행 중 → 완료(보류·확인 필요), 예산은 계획 → 결재 요청 → 집행 완료(이월·보류), 연차는 미신청 → 승인 요청 → 승인 완료(조정 필요), 리스크는 점검 전 → 조치 중 → 완료 순으로 바꿉니다.</li>
+<li><strong>점검 시점</strong>: 1월 말(1/28~1/29)·2월 말(2/26)·3월 말(3/29~3/31)에 캘린더에 점검 일정을 넣어 두면 “이번 주에 뭘 확인하지?”가 보드에서 바로 보입니다.</li>
+<li><strong>5분 루틴</strong>: 목표 배분표의 이번 달 마일스톤 확인(2분) → 예산표·연차 캘린더의 이번 달 행 상태 바꾸기(2분) → 리스크 점검표에서 영향도 높은 1~2행 대응 방안·마감일 갱신(1분).</li>
+<li><strong>주간·월간 연결</strong>: ④에서 뽑은 조정안은 <a href="https://ai-autopilot-kr.blogspot.com/2026/12/ai-project-wbs-risk-delay-prompts.html" rel="noopener" style="color: #047857; font-weight: 700; text-decoration: underline;" target="_blank">프로젝트 일정·WBS 관리 5분 컷</a> 글의 WBS 표로 쪼개면 담당·마감일이 자연스럽게 이어집니다.</li>
+<li><strong>개인정보</strong>: 계약 금액·급여·계좌번호·사업자번호·인명·연락처는 표에 적지 말고, 필요하면 [금액]·[김OO]·[회사A]처럼 가려서 메모합니다.</li>
+</ul>
+<h2>실전 체크리스트 6가지</h2>
+<div style="background: #F8FAFC; border-radius: 14px; border: 1px solid #E2E8F0; margin: 8px 0 24px; padding: 20px 24px;">
+<p style="color: #047857; font-size: 13px; font-weight: 800; letter-spacing: 0.06em; margin: 0 0 12px;">CHECKLIST · 1분기 첫 주에 확인 6가지</p>
+<p style="color: #111827; font-size: 15px; line-height: 1.6; margin: 0 0 10px;"><span style="color: #10b981; font-weight: 800;">☐</span> <strong>전사 목표 → 팀별 목표 배분</strong>: 2027 전사 목표 1~3개를 팀별 목표로 나누고, 팀별 합이 전사 목표를 넘지 않는지 확인했는가</p>
+<p style="color: #111827; font-size: 15px; line-height: 1.6; margin: 0 0 10px;"><span style="color: #10b981; font-weight: 800;">☐</span> <strong>우선순위 P1~P3 표시</strong>: 분기 안에 반드시 끝낼 P1을 팀당 2개 이내로 정하고, P3는 분기 중 조정할 수 있게 남겼는가</p>
+<p style="color: #111827; font-size: 15px; line-height: 1.6; margin: 0 0 10px;"><span style="color: #10b981; font-weight: 800;">☐</span> <strong>1·2·3월 마일스톤·점검 시점</strong>: 목표마다 월별 마일스톤 1줄과 점검 날짜(1:1·월말 회의)를 넣었는가</p>
+<p style="color: #111827; font-size: 15px; line-height: 1.6; margin: 0 0 10px;"><span style="color: #10b981; font-weight: 800;">☐</span> <strong>1분기 예산·집행 일정</strong>: 항목별 금액·집행 예정일·집행 방식·결재선을 적고, 설 연휴(2/6~2/9)·삼일절(3/1)과 겹치는 집행일은 앞당겼는가</p>
+<p style="color: #111827; font-size: 15px; line-height: 1.6; margin: 0 0 10px;"><span style="color: #10b981; font-weight: 800;">☐</span> <strong>설 연휴·삼일절 업무 공백·백업</strong>: 2/4까지 마감할 일(납기·배송·세금계산서·월말 마감)을 정하고, 일정별 백업 담당과 비상 연락망을 지정했는가</p>
+<p style="color: #111827; font-size: 15px; line-height: 1.6; margin: 0 0 10px;"><span style="color: #10b981; font-weight: 800;">☐</span> <strong>월말·분기말 리스크 점검</strong>: 1월 말·2월 말·3월 말에 영향도 높은 리스크를 골라 대응 방안·담당·마감일을 채웠는가 (회사 기밀·계약 금액·인명은 마스킹)</p>
+</div>
+<h2>주의사항 &amp; 보안 팁</h2>
+<p style="color: #334155; font-size: 17px; line-height: 1.8;"><strong>보안·개인정보</strong>: 계약 금액, 급여·인건비, 계좌번호, 사업자번호, 고객사명, 인명·연락처, 회사 내부 기밀 문서는 AI에 그대로 올리지 마세요. 프롬프트에는 <strong>[회사A]·[금액]·[김OO]·[고객사B]</strong>처럼 마스킹·가명 처리한 값만 넣고, 원본 문서는 사내 시스템에만 보관하세요. 외부 AI 입력이 금지된 자료는 사내 승인 도구만 쓰세요.</p>
+<p style="color: #334155; font-size: 17px; line-height: 1.8;"><strong>참고 안내</strong>: 이 글과 프롬프트는 일반적인 분기 계획 참고 정보입니다. 2027년 1분기 공휴일(1/1 신정, 설 연휴 2/6~2/9, 3/1 삼일절)은 2027년 월력요항(우주항공청) 기준이며, 회사마다 근무 달력·예산 규정·결재선이 다르므로 실제 일정과 기준은 <strong>회사 인사·재무 담당자 안내와 취업규칙·사규</strong>를 우선 확인하세요.</p>
+<h2>자주 묻는 질문 (FAQ)</h2>
+<h3>1분기 계획표는 언제 만들어야 하나요?</h3>
+<p style="color: #334155; font-size: 17px; line-height: 1.8;">1월 첫 주에 전사 목표·팀별 목표·예산을 한 번에 잡는 것이 가장 좋습니다. 이미 1월이 지났다면 오늘 5분만 써서 남은 분기 기준으로 다시 배분하세요. 프롬프트 ①에 남은 기간과 확정 일정을 넣으면 그대로 다시 계산해 줍니다.</p>
+<h3>2027년 설 연휴는 며칠인가요?</h3>
+<p style="color: #334155; font-size: 17px; line-height: 1.8;">2027년 설날은 2월 7일(일)이고, 설 전날 2월 6일(토)부터 대체공휴일 2월 9일(화)까지 <strong>4일 연휴</strong>입니다. 3월 1일(월) 삼일절은 2/27(토)~3/1(월) 3일 연휴입니다(2027년 월력요항 기준). 회사 근무 달력이 다르면 회사 기준을 우선하세요.</p>
+<h3>팀별 목표가 서로 겹치거나 과해질 때는요?</h3>
+<p style="color: #334155; font-size: 17px; line-height: 1.8;">팀별 목표의 합이 전사 목표를 넘지 않는지 먼저 확인하고, 겹치는 목표는 주관 부서를 한 곳으로 정해 중복 행을 지우세요. 우선순위는 P1을 팀당 2개 이내로 제한하면 “다 중요한 일”이 되는 것을 막을 수 있습니다.</p>
+<h3>1분기 예산은 얼마나 자세히 잡아야 하나요?</h3>
+<p style="color: #334155; font-size: 17px; line-height: 1.8;">항목·금액·집행 예정일·집행 방식·결재선 5가지만 적으면 충분합니다. 예비비는 분기 예산의 5~10% 범위에서 따로 두고, 3월 말에 남은 금액은 이월하거나 재배분합니다. 설 연휴(2/6~2/9)·삼일절(3/1)과 겹치는 집행일은 앞당겨 잡으세요.</p>
+<h3>설 연휴 전에는 무엇을 미리 마감해야 하나요?</h3>
+<p style="color: #334155; font-size: 17px; line-height: 1.8;">납기·배송 마감, 세금계산서 발행, 거래처 결제 안내, 당직표·비상 연락망 공유, 자동응답 문구 설정을 연휴 전 마지막 영업일(2/4)까지 끝내는 것이 안전합니다. 프롬프트 ③이 이 목록을 날짜별 체크리스트로 만들어 줍니다.</p>
+<h3>2027년 신년 목표·연간 계획과 어떻게 연결하나요?</h3>
+<p style="color: #334155; font-size: 17px; line-height: 1.8;">먼저 <a href="https://ai-autopilot-kr.blogspot.com/2026/12/2027-annual-goal-okr-ai-prompts.html" rel="noopener" style="color: #047857; font-weight: 700; text-decoration: underline;" target="_blank">2027 신년 목표·연간 계획 20분 컷</a> 글의 역산 로드맵으로 1년 목표와 분기 마일스톤을 잡고, 이 글의 프롬프트 ①로 1분기 목표를 팀별로 내려받으세요. 연간 목표의 1분기 몫이 이 보드의 첫 행이 됩니다.</p>
+<h3>프로젝트 일정·WBS 관리와 어떻게 같이 쓰나요?</h3>
+<p style="color: #334155; font-size: 17px; line-height: 1.8;">프롬프트 ④에서 나온 2월·3월 보정 액션은 <a href="https://ai-autopilot-kr.blogspot.com/2026/12/ai-project-wbs-risk-delay-prompts.html" rel="noopener" style="color: #047857; font-weight: 700; text-decoration: underline;" target="_blank">프로젝트 일정·WBS 관리 5분 컷</a> 글의 WBS·마일스톤 표에 옮겨 담당·마감일·의존 관계를 붙이면 됩니다. 분기 목표는 이 글에서, 개별 과제 일정은 WBS 글에서 관리하는 식입니다.</p>
+<h3>월말·분기말 점검은 무엇을 보나요?</h3>
+<p style="color: #334155; font-size: 17px; line-height: 1.8;">1월 말·2월 말·3월 말에 목표 대비 진행(달성·지연·위험), 예산 집행률, 연차·공휴일로 인한 인력 공백, 거래처·법무·시스템 리스크를 봅니다. 영향도 높은 항목 3개 이내만 골라 담당·마감일을 채우고, 필요하면 목표·예산·일정 조정안을 한 줄씩 적습니다.</p>
+<h3>AI에 회사 자료를 넣어도 되나요?</h3>
+<p style="color: #334155; font-size: 17px; line-height: 1.8;">안 됩니다. 회사 내부 기밀, 계약 금액, 급여, 계좌번호, 고객사명, 인명·연락처는 그대로 넣지 말고 [회사A]·[고객사B]·[금액]·[김OO]처럼 마스킹·가명 처리하세요. 외부 AI 입력이 금지된 자료는 사내 승인 도구만 사용하고, 실제 회사 규정은 인사·보안 담당자 안내를 우선 확인하세요.</p>
+<h3>팀장·대표 입장에서도 쓸 수 있나요?</h3>
+<p style="color: #334155; font-size: 17px; line-height: 1.8;">네. 팀장은 프롬프트 ①로 팀별 목표 배분표를 만들어 팀원에게 공유하고, 대표·재무는 프롬프트 ②로 분기 예산표를 먼저 잡아 두면 결재 요청이 몰리는 일이 줄어듭니다. 같은 노션 보드를 팀장과 실무자가 함께 보면 목표·예산·연차가 어긋날 일이 줄어듭니다.</p>
+<p style="color: #334155; font-size: 17px; line-height: 1.8;">오늘 5분만 내세요. 노션 보드를 복제해 ‘Q1 핵심 목표·우선순위’에 팀별 P1 목표 2개를 넣고, 프롬프트 ②에 1분기 예산 항목을 붙여 넣어 집행 일정을 만들어 보세요. 2027년 1분기 계획표는 5분이면 끝납니다.</p>
+<div style="background: #ECFDF5; border-left: 5px solid #10B981; border-radius: 14px; border: 1px solid #A7F3D0; margin: 36px 0 8px; padding: 26px 24px;">
+<p style="color: #047857; font-size: 12px; font-weight: 700; letter-spacing: 1.5px; margin: 0 0 6px;">PROMPT PACK · $9</p>
+<p style="color: #111827; font-size: 19px; font-weight: 700; line-height: 1.45; margin: 0 0 8px;">AI 오토파일럿 · 노션 루틴 &amp; AI 업무 자동화 프롬프트 팩</p>
+<p style="color: #374151; font-size: 14px; line-height: 1.75; margin: 0 0 18px;">이 글의 프롬프트와 분기 계획·예산·연차·리스크 루틴을 PDF 15페이지 + 노션 템플릿으로 정리했습니다.</p>
+<p style="margin: 0 0 12px; text-align: center;"><a href="https://solasfactory.gumroad.com/l/mrmxrw" rel="noopener" style="background: #10B981; border-radius: 9999px; color: white; display: inline-block; font-size: 15px; font-weight: 700; padding: 14px 26px; text-decoration: none;" target="_blank">프롬프트 팩 구매하기 · $9 →</a></p>
+<p style="color: #374151; font-size: 13px; line-height: 1.7; margin: 0; text-align: center;">노션 템플릿만 먼저 써보기 → <a href="https://sky-elm-fce.notion.site/AI-2027-1-Q1-44857fa177b9814391cee5664102ffa3?source=copy_link" rel="noopener" style="color: #047857; font-weight: 700; text-decoration: underline;" target="_blank">AI 2027 1분기(Q1) 업무·예산·연차 계획 보드 템플릿 복제하기</a></p>
+</div>
+<p style="color: #64748B; font-size: 13px; line-height: 1.7; margin: 16px 0 0;">※ 이 글은 일반적인 분기 계획 참고 정보입니다. 2027년 1분기 공휴일은 2027년 월력요항 기준이며, 실제 회사 근무 달력·예산 규정·결재선은 회사 인사·재무 담당자 안내와 취업규칙·사규를 확인하세요. 회사 내부 기밀·계약 금액·개인정보는 마스킹·가명 처리해 주세요.<br/>© 2026 AI 오토파일럿</p>
