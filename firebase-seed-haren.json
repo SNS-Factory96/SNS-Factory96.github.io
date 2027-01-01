@@ -1,5 +1,8 @@
 {
   "actions": {
+    "adsense_onebite_fix": {
+      "state": "todo"
+    },
     "fukuoka_fuel": {
       "state": "todo"
     },
@@ -7,6 +10,9 @@
       "state": "todo"
     },
     "kove_beauty_1231": {
+      "state": "todo"
+    },
+    "kove_fashion_0101": {
       "state": "todo"
     },
     "kove_fashion_1230": {
@@ -32,14 +38,14 @@
     "adsense": {
       "master": {
         "email": "un.realty.96@gmail.com",
-        "note": "표준 사용자 수락 — 루나 siu.luna.sns1@gmail.com · 12/31 GSC 4곳 소유자 확인·사이트맵 성공",
+        "note": "표준 사용자 수락 — 루나 siu.luna.sns1@gmail.com · 1/1 10:29~10:44 정밀 진단 · 정책 위반 0건 · 잔액 $6.06 · onebite-briefing만 주의 필요(가치가 별로 없는 콘텐츠·게시자 콘텐츠가 없는 화면에 Google 게재 광고) · GSC 한입 검색 노출 12/30부터 수집 시작",
         "pub": "pub-4368809160373435",
         "url": "https://adsense.google.com/"
       },
       "sites": [
         {
           "added": true,
-          "adsTxt": "200 라이브",
+          "adsTxt": "승인됨",
           "host": "be-reality66.blogspot.com",
           "id": "be-reality66",
           "name": "하루 1개념 · 국제무역사 공부방",
@@ -49,32 +55,32 @@
         },
         {
           "added": true,
-          "adsTxt": "200 라이브",
+          "adsTxt": "승인됨",
           "host": "onebite-briefing.blogspot.com",
           "id": "onebite-briefing",
           "name": "한입 브리핑",
-          "pages": "3종 완료",
-          "review": "준비 중",
-          "reviewTone": "amber"
+          "pages": "3종 완료 · 점검 선택 대기",
+          "review": "주의 필요 · 1/1 03:36",
+          "reviewTone": "rose"
         },
         {
           "added": true,
-          "adsTxt": "200 라이브",
+          "adsTxt": "200 라이브 (HTTP)",
           "host": "ai-autopilot-kr.blogspot.com",
           "id": "ai-autopilot-kr",
           "name": "AI 오토파일럿",
           "pages": "3종 완료",
-          "review": "준비 중 · ads.txt 재크롤 대기",
+          "review": "준비 중 · 화면상 ads.txt 없음",
           "reviewTone": "amber"
         },
         {
           "added": true,
-          "adsTxt": "200 라이브",
+          "adsTxt": "200 라이브 (HTTP)",
           "host": "kove-archive.blogspot.com",
           "id": "kove-archive",
           "name": "kove",
           "pages": "3종 완료",
-          "review": "준비 중 · ads.txt 재크롤 대기",
+          "review": "준비 중 · 화면상 ads.txt 없음",
           "reviewTone": "amber"
         }
       ]
@@ -86,7 +92,7 @@
       "title": "하렌 | 수익보드"
     },
     "funnel": {
-      "note": "통계 미제공 = 앱·웹에 수치가 없음 · 미확인 = 이번에 로그인 세션을 못 열음 · 블로그 트래픽 소스·검색어는 Blogger 통계에서 제공하지 않음 · @ko.ve_ 스레드 인사이트는 웹 계정 전환 미지원으로 미확인 · 인스타는 게시 직후 집계 전 조회수 \"--\" · 기준 12/31 23:45 KST",
+      "note": "통계 미제공 = 앱·웹에 수치가 없음 · 미확인 = 이번에 로그인 세션을 못 열음 · 블로그 트래픽 소스·검색어는 Blogger 통계에서 제공하지 않음 · @ko.ve_ 스레드 인사이트는 웹 계정 전환 미지원으로 미확인 · 인스타는 게시 직후 집계 전 조회수 \"--\" · 기준 1/1 23:45 KST",
       "rows": [
         {
           "clicks": "통계 미제공",
@@ -95,9 +101,9 @@
           "group": "블로그",
           "handle": "ai-autopilot-kr.blogspot.com",
           "name": "AI 오토파일럿",
-          "note": "글 23편(12/31 입사·온보딩 30-60-90 공개) · 검색어·리퍼러 통계 미제공",
-          "views": "98",
-          "viewsSub": "7일 37 · 오늘 1"
+          "note": "글 24편(1/1 Q1 업무·예산·연차 계획 공개) · 검색어·리퍼러 통계 미제공",
+          "views": "108",
+          "viewsSub": "7일 45 · 오늘 9"
         },
         {
           "clicks": "통계 미제공",
@@ -106,9 +112,9 @@
           "group": "블로그",
           "handle": "onebite-briefing.blogspot.com",
           "name": "한입 브리핑",
-          "note": "글 23편(12/31 4대보험 요율 인상 공개) · 검색어·리퍼러 통계 미제공",
-          "views": "354",
-          "viewsSub": "7일 152 · 오늘 12"
+          "note": "글 24편(1/1 건강보험 피부양자 공개) · 검색어·리퍼러 통계 미제공",
+          "views": "385",
+          "viewsSub": "7일 173 · 오늘 9"
         },
         {
           "clicks": "통계 미제공",
@@ -118,8 +124,8 @@
           "handle": "kove-archive.blogspot.com",
           "name": "kove 아카이브",
           "note": "글 11편(최근 12/30 겨울 패션 클래식 20종) · 검색어·리퍼러 통계 미제공",
-          "views": "183",
-          "viewsSub": "7일 58 · 오늘 2"
+          "views": "184",
+          "viewsSub": "7일 55 · 오늘 1"
         },
         {
           "clicks": "통계 미제공",
@@ -128,9 +134,9 @@
           "group": "블로그",
           "handle": "be-reality66.blogspot.com",
           "name": "하루 1개념 · 국제무역사 공부방",
-          "note": "글 26편(19차 5절 신용장결제방식 12/31 공개) · 검색어·리퍼러 통계 미제공",
-          "views": "395",
-          "viewsSub": "7일 102 · 오늘 6"
+          "note": "글 27편(20차 6절 기타특수결제방식 1/1 공개) · 검색어·리퍼러 통계 미제공",
+          "views": "440",
+          "viewsSub": "7일 116 · 오늘 13"
         },
         {
           "clicks": "통계 미제공",
@@ -139,9 +145,9 @@
           "group": "스레드",
           "handle": "threads.com/@berealty.96",
           "name": "스레드 @berealty.96",
-          "note": "순 팔로워 +2 · 반응 4 · 상위 글 12차 해상보험계약 41회 · 14차 39회 · 13차 운송규칙 37회",
-          "views": "1,030",
-          "viewsSub": "최근 30일 · 조회한 사람 643"
+          "note": "순 팔로워 +2 · 반응 4 · 상위 글 14차 해상보험증권 48회 · 12차 해상보험계약 41회 · 운송규칙 37회 · 17차(1/1) 14회",
+          "views": "1,052",
+          "viewsSub": "최근 30일 · 조회한 사람 647"
         },
         {
           "clicks": "미확인",
@@ -161,9 +167,9 @@
           "group": "인스타",
           "handle": "instagram.com/berealty.96",
           "name": "인스타 @berealty.96",
-          "note": "13일차 게시물(12/31) 조회수·조회한 사람 \"--\" · 게시물 반응 0",
+          "note": "14일차 게시물(1/1) 조회수·조회한 사람 \"--\" · 게시물 반응 0",
           "views": "통계 미제공",
-          "viewsSub": "게시물 13 · 팔로워 0"
+          "viewsSub": "게시물 14 · 팔로워 0"
         },
         {
           "clicks": "0",
@@ -172,9 +178,9 @@
           "group": "인스타",
           "handle": "instagram.com/ko.ve_",
           "name": "인스타 @ko.ve_",
-          "note": "게시물 10 · 팔로워 0 · 릴스 1번 125회(12/30) · 2번 4회 · 3번 4회 · 4번 0회(12/31 공개) · 비팔로워 100%",
-          "views": "78",
-          "viewsSub": "최근 30일 계정 · 조회한 사람 67 · 릴스 100%"
+          "note": "게시물 12 · 팔로워 0 · 릴스 1번 125회(12/30) · 2번 7회 · 3번 6회 · 4번 1회 · 5번 10회(1/1 09:00) · 6번 35회(1/1 15:00) · 비팔로워 100%",
+          "views": "129",
+          "viewsSub": "최근 30일 계정 · 조회한 사람 111 · 릴스 100%"
         },
         {
           "clicks": "3",
@@ -194,21 +200,21 @@
           "group": "Gumroad",
           "handle": "solasfactory.gumroad.com",
           "name": "Gumroad 5종 상품",
-          "note": "12/30 대비 조회 변동 없음(상품별 12/30 내역 유지: 스터디 18 · 트래커 9 · 한입 체크리스트 8 · AI 프롬프트 5 · 7일 리셋 1) · 유입 Direct 28 · solasfactory 5 · Facebook 4 · l.threads.com 2 · m.facebook.com 2",
-          "views": "41",
-          "viewsSub": "11/30~12/31 · 판매 0 · $0"
+          "note": "12/31 대비 +1뷰(Facebook 4→5) · 상품별 12/30 내역 유지: 스터디 18 · 트래커 9 · 한입 체크리스트 8 · AI 프롬프트 5 · 7일 리셋 1 · 유입 Direct 28 · solasfactory 5 · Facebook 5 · l.threads.com 2 · m.facebook.com 2",
+          "views": "42",
+          "viewsSub": "12/1~1/1 · 판매 0 · $0"
         }
       ],
       "summary": [
         {
           "k": "블로그 4곳 조회",
-          "s": "무역사 395 · 한입 354 · kove 183 · 오토 98",
-          "v": "1,030"
+          "s": "무역사 440 · 한입 385 · kove 184 · 오토 108",
+          "v": "1,117"
         },
         {
           "k": "스레드 조회",
-          "s": "@berealty.96 최근 30일 · 조회한 사람 643",
-          "v": "1,030"
+          "s": "@berealty.96 최근 30일 · 조회한 사람 647",
+          "v": "1,052"
         },
         {
           "k": "링크트리 CTR",
@@ -217,35 +223,35 @@
         },
         {
           "k": "Gumroad 전환",
-          "s": "조회 41 → 판매 0건 · $0",
+          "s": "조회 42 → 판매 0건 · $0",
           "v": "0%"
         }
       ],
-      "updated": "2026-12-31 23:45 KST"
+      "updated": "2027-01-01 23:45 KST"
     },
     "kpis": [
       {
-        "badge": "kove 뷰티 4세트(16종)·패션 4세트(20종) 링크 변환 대기",
+        "badge": "kove 뷰티 4세트(16종)·겨울 패션 4세트(20종) 링크 변환 대기",
         "id": "publish",
-        "sub": "한입 4대보험 요율 인상 4채널 · 오토 온보딩 30-60-90 · 무역사 3채널 · kove 릴스 2·3·4번 공개",
+        "sub": "한입 건강보험 피부양자 4채널 · 오토 Q1 업무·예산·연차 계획 · 무역사 3채널 · kove 릴스 5·6번 공개",
         "theme": "plum",
         "title": "오늘 4트랙 발행",
         "tone": "amber",
         "value": "4/4"
       },
       {
-        "badge": "누적 83편 (무역사 26 · 한입 23 · 오토 23 · kove 11)",
+        "badge": "누적 86편 (무역사 27 · 한입 24 · 오토 24 · kove 11)",
         "id": "adsense",
-        "sub": "4곳 모두 준비 중 (정책 위반 0건) · GSC 4곳 소유자 확인·사이트맵 성공",
+        "sub": "3곳 준비 중 · onebite-briefing만 주의 필요(1/1 03:36) · 정책 위반 0건",
         "theme": "rose",
         "title": "애드센스 심사",
-        "tone": "amber",
-        "value": "4/4"
+        "tone": "rose",
+        "value": "3/4"
       },
       {
-        "badge": "누적 판매 0건 · $0 (12/31 23:40 기준)",
+        "badge": "누적 판매 0건 · $0 (1/1 23:40 기준)",
         "id": "gumroad",
-        "sub": "$7~$9 PDF·노션 템플릿 게시 · 조회 41 · 판매 0",
+        "sub": "$7~$9 PDF·노션 템플릿 게시 · 조회 42 · 판매 0",
         "theme": "paper",
         "title": "Gumroad 상품",
         "tone": "rose",
@@ -307,11 +313,11 @@
     ],
     "searchIndex": {
       "method": "구글 site:도메인 검색 · 네이버 site:도메인 검색 직접 확인 (읽기 전용)",
-      "note": "확인 시각 2026-12-31 23:55 KST · 구글은 로그인(un.realty.96@gmail.com) · KR 검색 환경 기준 site:도메인 검색(filter=0), 네이버는 site:도메인 검색. 구글은 전체 색인 건수를 표시하지 않아 화면에 실제로 표시된 결과 수만 셈. be-reality66은 청소년에게 유해한 결과 제외 안내로 일부 결과가 보이지 않음. 네이버는 blogspot.com 결과에 robots.txt로 인해 정보를 수집할 수 없습니다 라고 표시하며 4곳 모두 결과가 없음. 12/31 새 글 3편(한입 4대보험·오토 온보딩·무역사 19차)은 구글·네이버 결과에 아직 없음. GSC 4곳 모두 소유자 확인·사이트맵 성공(12/31 08:15 진단) · 페이지 리포트 26.12.28 지연 · 속성 4개 계정 분산(한 계정으로 모으기 vs 유지 시우님 선택 대기).",
+      "note": "확인 시각 2027-01-01 23:55 KST · 구글은 로그인(un.realty.96@gmail.com) · KR 검색 환경 기준 site:도메인 검색(filter=0), 네이버는 site:도메인 검색. 구글은 전체 색인 건수를 표시하지 않아 화면에 실제로 표시된 결과 수만 셈. be-reality66은 청소년에게 유해한 결과 제외 안내로 일부 결과가 보이지 않음. 네이버는 blogspot.com 결과에 robots.txt로 인해 정보를 수집할 수 없습니다 라고 표시하며 4곳 모두 결과가 없음. 1/1 새 글 3편(한입 피부양자·오토 Q1 계획·무역사 20차)은 구글·네이버 결과에 아직 없음(한입 유튜브 쇼츠는 제목 검색에 노출). GSC 4곳 소유자 확인·사이트맵 성공(12/31 08:15 진단) · 한입 브리핑 구글 검색 노출수 2026-12-30부터 수집 시작(1/1 08:22 알림) · 페이지 리포트 26.12.28 지연 · 속성 4개 계정 분산(한 계정으로 모으기 vs 유지 시우님 선택 대기).",
       "rows": [
         {
           "google": "2건",
-          "googleNote": "기본 2건 · 12/31 글 없음",
+          "googleNote": "기본 2건 · 1/1 글 없음",
           "googleRep": "홈 + 12/20 주간보고 요약 글 1편",
           "host": "ai-autopilot-kr.blogspot.com",
           "id": "ai-autopilot-kr",
@@ -323,19 +329,19 @@
         },
         {
           "google": "2건",
-          "googleNote": "기본 2건 · 12/31 글 없음",
+          "googleNote": "기본 2건 · 1/1 글 없음",
           "googleRep": "홈 + 12/20 신용점수제 글 1편",
           "host": "onebite-briefing.blogspot.com",
           "id": "onebite-briefing",
           "name": "한입 브리핑",
           "naver": "0건",
-          "naverNote": "site: 결과 없음 · 4대보험 제목 검색에도 없음",
+          "naverNote": "site: 결과 없음 · 피부양자 제목 검색엔 블로그 글 없음(글 내 쇼츠 링크만)",
           "state": "일부 노출",
           "tone": "amber"
         },
         {
           "google": "4건",
-          "googleNote": "기본 4건 · 12/31 새 글 없음",
+          "googleNote": "기본 4건 · 1/1 새 글 없음",
           "googleRep": "홈 + 12/19 뷰티 글 + Monotone Winter·Winter Beauty Edit 페이지",
           "host": "kove-archive.blogspot.com",
           "id": "kove-archive",
@@ -347,7 +353,7 @@
         },
         {
           "google": "3건",
-          "googleNote": "성인인증 제외 안내로 일부 비표시 · 12/31 글 없음",
+          "googleNote": "성인인증 제외 안내로 일부 비표시 · 1/1 글 없음",
           "googleRep": "홈 + 2025/02 글 + 12/13 해외 토픽 글",
           "host": "be-reality66.blogspot.com",
           "id": "be-reality66",
@@ -375,12 +381,12 @@
           "v": "0 / 4"
         },
         {
-          "k": "12/31 글 노출",
-          "s": "구글 결과에 12/31 새 글 없음",
+          "k": "1/1 글 노출",
+          "s": "구글 결과에 1/1 새 글 없음",
           "v": "0 / 4"
         }
       ],
-      "updated": "2026-12-31 23:55 KST"
+      "updated": "2027-01-01 23:55 KST"
     },
     "tracks": [
       {
@@ -388,7 +394,7 @@
           "text": "심사 중",
           "tone": "amber"
         },
-        "bottleneck": "쿠팡 파트너스 사이트 등록 심사 중 · 12/29 뷰티 4세트(16종)·12/30 패션 4세트(20종)·12/31 뷰티 4세트(16종) 링크 변환 대기(시우님 변환 후 발행)",
+        "bottleneck": "쿠팡 파트너스 사이트 등록 심사 중 · 12/29·12/31 뷰티 4세트(16종)·12/30·1/1 겨울 패션 4세트(20종) 링크 변환 대기(시우님 변환 후 발행)",
         "id": "kove",
         "links": [
           {
@@ -432,8 +438,16 @@
             "url": "https://www.instagram.com/ko.ve_/reel/DhmiKK7sovu/"
           },
           {
-            "label": "릴스 4번 겨울 뷰티 글램 케어 13종 (12/31 21:00)",
+            "label": "릴스 4번 겨울 뷰티 4세트 13종 (12/31 21:00)",
             "url": "https://www.instagram.com/ko.ve_/reel/DhnLavxs53l/"
+          },
+          {
+            "label": "릴스 5번 겨울 스타일 4세트 17종 (1/1 09:00)",
+            "url": "https://www.instagram.com/ko.ve_/reel/DhodynQs3BS/"
+          },
+          {
+            "label": "릴스 6번 겨울 뷰티 4세트 16종 (1/1 15:00)",
+            "url": "https://www.instagram.com/ko.ve_/reel/DhpG7vrMZxU/"
           },
           {
             "label": "스레드 @ko.ve_",
@@ -465,15 +479,15 @@
             "state": "todo"
           }
         ],
-        "status": "12/31 릴스 2번 뷰티 9종(09:00·4회)·3번 패션 4세트(15:00·4회)·4번 뷰티 13종(21:00·0회) 공개 · 1번 릴스 125회 · 겨울 뷰티 4세트(16종) 보드·원본 URL 전달 · 누적 11편",
+        "status": "1/1 릴스 5번 겨울 스타일 4세트 17종(09:00·10회)·6번 겨울 뷰티 4세트 16종(15:00·35회) 공개 · 1~4번 125·7·6·1회 · 겨울 패션 4세트(20종·404,910원) 원본 URL 전달 · 누적 11편",
         "tagline": "뷰티·패션 2카테고리 고정"
       },
       {
         "badge": {
-          "text": "심사 중",
-          "tone": "amber"
+          "text": "주의 필요",
+          "tone": "rose"
         },
-        "bottleneck": "애드센스 심사 중 · 블로그·X·카톡·쇼츠 4채널 발행 중",
+        "bottleneck": "애드센스 주의 필요(1/1 03:36 · 가치가 별로 없는 콘텐츠·게시자 콘텐츠가 없는 화면에 Google 게재 광고) — 필수 페이지 점검 vs 글 쌓으며 대기 선택 대기",
         "id": "onebite",
         "links": [
           {
@@ -481,8 +495,20 @@
             "url": "https://onebite-briefing.blogspot.com/"
           },
           {
-            "label": "12/31 4대보험 요율 인상 계산법",
-            "url": "https://onebite-briefing.blogspot.com/2026/12/2027-4-insurance-rates-net-pay-calc.html"
+            "label": "1/1 건강보험 피부양자 자격 조건·탈락 기준 계산법",
+            "url": "https://onebite-briefing.blogspot.com/2027/01/2027-nhis-dependent-qualification-calc.html"
+          },
+          {
+            "label": "1/1 X 게시물 @onebite_fin",
+            "url": "https://x.com/onebite_fin/status/2138796039742361607"
+          },
+          {
+            "label": "1/1 카카오톡 채널 게시물",
+            "url": "https://pf.kakao.com/_xkInDX/contents/posts/115836916"
+          },
+          {
+            "label": "1/1 유튜브 쇼츠 Ep3IFxl9-sg",
+            "url": "https://www.youtube.com/shorts/Ep3IFxl9-sg"
           },
           {
             "label": "X @onebite_fin",
@@ -530,7 +556,7 @@
             "state": "todo"
           }
         ],
-        "status": "12/31 「2027년 4대보험 요율 인상 계산법 — 월급 260만·300만·400만 원 실수령액 차이와 급여명세서 체크리스트」(09:35~09:54) — 블로그·X·카톡·쇼츠(MUX69iz4hgc) 4채널 발행 완료 · 누적 23편",
+        "status": "1/1 「2027년 건강보험 피부양자 자격 조건·탈락 기준 계산법」(09:33~09:47) — 블로그·X·카톡·쇼츠(Ep3IFxl9-sg) 4채널 발행 완료 · 누적 24편 · GSC 검색 노출 12/30부터 수집 시작",
         "tagline": "금융·IT·부동산"
       },
       {
@@ -544,6 +570,14 @@
           {
             "label": "ai-autopilot-kr.blogspot.com",
             "url": "https://ai-autopilot-kr.blogspot.com/"
+          },
+          {
+            "label": "1/1 1분기(Q1) 업무·예산·연차 계획표 5분 컷",
+            "url": "https://ai-autopilot-kr.blogspot.com/2027/01/q1-work-budget-leave-plan-ai-prompts-2027.html"
+          },
+          {
+            "label": "AI 2027 1분기(Q1) 업무·예산·연차 계획 보드",
+            "url": "https://sky-elm-fce.notion.site/AI-2027-1-Q1-44857fa177b9814391cee5664102ffa3?source=copy_link"
           },
           {
             "label": "12/31 입사·온보딩 30-60-90일 적응 플랜",
@@ -623,7 +657,7 @@
             "state": "todo"
           }
         ],
-        "status": "12/31 「입사·온보딩 첫 달 체크리스트 & 30-60-90일 적응 플랜 5분 컷」(13:21) 발행 + 전용 노션 「AI 신규 입사·온보딩 30-60-90일 적응 보드」 · 누적 23편",
+        "status": "1/1 「1분기(Q1) 업무·예산·연차 계획표 5분 컷」(13:19) 발행 + 전용 노션 「AI 2027 1분기(Q1) 업무·예산·연차 계획 보드」(DB 4개·샘플 59행) · 누적 24편",
         "tagline": "노션·AI 자동화"
       },
       {
@@ -631,12 +665,28 @@
           "text": "심사 중",
           "tone": "amber"
         },
-        "bottleneck": "애드센스 4곳 준비 중 · GSC 4곳 소유자 확인·사이트맵 성공(12/31 진단, 페이지 리포트 26.12.28 지연) · OGQ 스티커 2세트 심사 중 (12/20·12/22) · 퀴즈 스토어 초안 비공개 보류",
+        "bottleneck": "애드센스 4곳 준비 중(1/1 진단 · onebite-briefing만 주의 필요) · GSC 4곳 소유자 확인·사이트맵 성공(12/31 진단, 페이지 리포트 26.12.28 지연) · OGQ 스티커 2세트 심사 중 (12/20·12/22) · 퀴즈 스토어 초안 비공개 보류",
         "id": "trade",
         "links": [
           {
             "label": "be-reality66.blogspot.com",
             "url": "https://be-reality66.blogspot.com/"
+          },
+          {
+            "label": "1/1 블로그 20차 6절 기타특수결제방식",
+            "url": "https://be-reality66.blogspot.com/2027/01/1-20-6.html"
+          },
+          {
+            "label": "1/1 스레드 17일차 3절 환어음",
+            "url": "https://www.threads.com/@berealty.96/post/DhpVppzH7k2"
+          },
+          {
+            "label": "1/1 인스타 14일차 해상보험증권과 협회적하약관",
+            "url": "https://www.instagram.com/berealty.96/p/DhpWXr-mdeX/"
+          },
+          {
+            "label": "1/1 쇼츠 13일차 해상위험과 해상손해",
+            "url": "https://www.youtube.com/shorts/vyP8sbnDkHo"
           },
           {
             "label": "스레드 @berealty.96",
@@ -689,7 +739,7 @@
             "state": "todo"
           }
         ],
-        "status": "12/31 스레드 16일차(무역결제 일반·송금결제방식) · 인스타 13일차 해상위험과 해상손해 · 쇼츠 12일차 해상보험계약 · 블로그 19차 5절 신용장결제방식 공개(26편) · 퀴즈 21회차 반영(누적 115문제·125단어)",
+        "status": "1/1 스레드 17일차(3절 환어음) · 인스타 14일차 해상보험증권과 협회적하약관 · 쇼츠 13일차 해상위험과 해상손해 · 블로그 20차 6절 기타특수결제방식 공개(27편) · 퀴즈 22회차(UCP 600)·23회차(Incoterms 2020·항해용선계약) 반영(누적 125문제·135단어)",
         "tagline": "국제무역사 1급 · 해외 토픽"
       },
       {
@@ -729,7 +779,7 @@
             "state": "todo"
           }
         ],
-        "status": "파우더룸 42점(+6pp, 12/31 05:10 · 12월 5주차 5일·32pp 연속 5일 보너스) · 패널나우 2,302P(12/30 유료 설문 중단)",
+        "status": "파우더룸 43점(+1pp, 1/1 05:08 · 12월 5주차 6일·33pp, 1/2 토요일 출석 시 7일 보너스 10pp 예정) · 패널나우 2,302P(12/30 유료 설문 중단)",
         "tagline": "패널나우 설문 적립"
       },
       {
